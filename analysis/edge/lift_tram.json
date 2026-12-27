@@ -1,0 +1,354 @@
+{
+ "L_check_H": [
+  46.33185289951458,
+  46.19058559411817
+ ],
+ "L_unshielded_H": 51.15248418595946,
+ "alpha_Am2_per_T": 12500000.0,
+ "equivalent_box_m3": 5.235987755982989,
+ "uniform_field_that_survives": {
+  "shielded": 0.993456351717499,
+  "main_coils_alone": 0.11526876456371904
+ },
+ "tram_1000A": {
+  "20": {
+   "level_nT": 2352.9411764705883,
+   "vertical_nT": 411.76470588235316,
+   "tube_across_rails_Hz": 100.18230239529413,
+   "tube_along_rails_Hz": 8.098069443619609e-05,
+   "open_magnet_vertical_field_Hz": 17.53190291917648
+  },
+  "50": {
+   "level_nT": 396.03960396039605,
+   "vertical_nT": 360.39603960396005,
+   "tube_across_rails_Hz": 16.862367729900992,
+   "tube_along_rails_Hz": 4.069451412149435e-06,
+   "open_magnet_vertical_field_Hz": 15.344754634209886
+  },
+  "100": {
+   "level_nT": 99.7506234413965,
+   "vertical_nT": 195.01246882792992,
+   "tube_across_rails_Hz": 4.247130026733167,
+   "tube_along_rails_Hz": 6.809565142862163e-07,
+   "open_magnet_vertical_field_Hz": 8.303139202263331
+  },
+  "200": {
+   "level_nT": 24.984384759525295,
+   "vertical_nT": 99.37539038101171,
+   "tube_across_rails_Hz": 1.063772105384135,
+   "tube_along_rails_Hz": 1.4901674242922712e-07,
+   "open_magnet_vertical_field_Hz": 4.2311535491653895
+  },
+  "500": {
+   "level_nT": 3.9996000399960008,
+   "vertical_nT": 39.96000399960004,
+   "tube_across_rails_Hz": 0.17029288478352167,
+   "tube_along_rails_Hz": 2.2889634286702416e-08,
+   "open_magnet_vertical_field_Hz": 1.7013962118721646
+  }
+ },
+ "bauer_1906": {
+  "half_gamma_Hz": 0.021288739259,
+  "distance_m": 21000.0,
+  "lost_current_needed_A": 52.5,
+  "field_if_all_came_back_nT": 0.0022675735675978703
+ },
+ "table": {
+  "shielded, beside": [
+   {
+    "distance_m": 4,
+    "stray_uT": 11.926456286999931,
+    "own_field_nT": 232.9385993554674,
+    "earth_nT": -976.5625,
+    "own_with_coils_nT": 232.54323159923484,
+    "earth_with_coils_nT": -974.904975976441,
+    "exponent_own": 6.125844874241356
+   },
+   {
+    "distance_m": 5,
+    "stray_uT": 7.8690295004626485,
+    "own_field_nT": 78.69029500462649,
+    "earth_nT": -500.00000000000006,
+    "own_with_coils_nT": 78.51817919921346,
+    "earth_with_coils_nT": -498.9063720919912,
+    "exponent_own": 4.051309821761889
+   },
+   {
+    "distance_m": 6,
+    "stray_uT": 6.348847778126753,
+    "own_field_nT": 36.74101723452983,
+    "earth_nT": -289.3518518518519,
+    "own_with_coils_nT": 36.628978489536806,
+    "earth_with_coils_nT": -288.4694969040847,
+    "exponent_own": 4.475851851734743
+   },
+   {
+    "distance_m": 8,
+    "stray_uT": 3.792649389249819,
+    "own_field_nT": 9.259397922973191,
+    "earth_nT": -122.0703125,
+    "own_with_coils_nT": 9.219415988860934,
+    "earth_with_coils_nT": -121.54321481697157,
+    "exponent_own": 5.168142611432998
+   },
+   {
+    "distance_m": 10,
+    "stray_uT": 2.2677349962990365,
+    "own_field_nT": 2.8346687453737958,
+    "earth_nT": -62.50000000000001,
+    "own_with_coils_nT": 2.8203744414728957,
+    "earth_with_coils_nT": -62.18483301787405,
+    "exponent_own": 5.4858382392771246
+   },
+   {
+    "distance_m": 15,
+    "stray_uT": 0.778576032091249,
+    "own_field_nT": 0.2883614933671293,
+    "earth_nT": -18.51851851851852,
+    "own_with_coils_nT": 0.2866765687834924,
+    "earth_with_coils_nT": -18.41031299239211,
+    "exponent_own": 5.780614200596031
+   },
+   {
+    "distance_m": 20,
+    "stray_uT": 0.345321714472052,
+    "own_field_nT": 0.05395651788625814,
+    "earth_nT": -7.812500000000001,
+    "own_with_coils_nT": 0.05362506165846772,
+    "earth_with_coils_nT": -7.764507618707506,
+    "exponent_own": 5.87846308017567
+   },
+   {
+    "distance_m": 30,
+    "stray_uT": 0.10598996545032448,
+    "own_field_nT": 0.00490694284492243,
+    "earth_nT": -2.314814814814815,
+    "own_with_coils_nT": 0.004875717452306204,
+    "earth_with_coils_nT": -2.300084461576394,
+    "exponent_own": 5.946580891623332
+   }
+  ],
+  "shielded, end-on": [
+   {
+    "distance_m": 4,
+    "stray_uT": 397.3172704061447,
+    "own_field_nT": 15520.20587523761,
+    "earth_nT": 1953.1249999996332,
+    "own_with_coils_nT": 15081.41933926091,
+    "earth_with_coils_nT": 1897.9063411771672,
+    "exponent_own": 8.037201942272308
+   },
+   {
+    "distance_m": 5,
+    "stray_uT": 134.09685316806645,
+    "own_field_nT": 2681.937063360958,
+    "earth_nT": 999.9999999998797,
+    "own_with_coils_nT": 2631.9548390227283,
+    "earth_with_coils_nT": 981.3633865531885,
+    "exponent_own": 7.602411647996524
+   },
+   {
+    "distance_m": 6,
+    "stray_uT": 59.293823004809994,
+    "own_field_nT": 686.2710995926669,
+    "earth_nT": 578.7037037036554,
+    "own_with_coils_nT": 676.4987878709115,
+    "earth_with_coils_nT": 570.4631221164622,
+    "exponent_own": 7.26357999823183
+   },
+   {
+    "distance_m": 8,
+    "stray_uT": 18.39903063372588,
+    "own_field_nT": 89.83901676620069,
+    "earth_nT": 244.1406249999887,
+    "own_with_coils_nT": 88.89806298554913,
+    "earth_with_coils_nT": 241.58355066443593,
+    "exponent_own": 6.8164126965831295
+   },
+   {
+    "distance_m": 10,
+    "stray_uT": 8.040322853098575,
+    "own_field_nT": 20.10080713271214,
+    "earth_nT": 124.99999999999629,
+    "own_with_coils_nT": 19.921116523004258,
+    "earth_with_coils_nT": 123.88256595542755,
+    "exponent_own": 6.559470584466507
+   },
+   {
+    "distance_m": 15,
+    "stray_uT": 2.0135470776596076,
+    "own_field_nT": 1.491516353779553,
+    "earth_nT": 37.03703703703655,
+    "own_with_coils_nT": 1.4802469229385737,
+    "earth_with_coils_nT": 36.757196774902,
+    "exponent_own": 6.266648587690806
+   },
+   {
+    "distance_m": 20,
+    "stray_uT": 0.7985132425665401,
+    "own_field_nT": 0.2495353881595973,
+    "earth_nT": 15.624999999999883,
+    "own_with_coils_nT": 0.24776306606214615,
+    "earth_with_coils_nT": 15.51402362528458,
+    "exponent_own": 6.153773543562076
+   },
+   {
+    "distance_m": 30,
+    "stray_uT": 0.22614380951489144,
+    "own_field_nT": 0.020939241450595343,
+    "earth_nT": 4.629629629629613,
+    "own_with_coils_nT": 0.020797091139590926,
+    "earth_with_coils_nT": 4.598200445221133,
+    "exponent_own": 6.069578732355576
+   }
+  ],
+  "main coils alone, beside": [
+   {
+    "distance_m": 4,
+    "stray_uT": 4747.560999829048,
+    "own_field_nT": 92725.8007779111,
+    "earth_nT": -976.5625,
+    "own_with_coils_nT": 15275.549090206956,
+    "earth_with_coils_nT": -160.87786013446708,
+    "exponent_own": 5.888181490883472
+   },
+   {
+    "distance_m": 5,
+    "stray_uT": 2482.3564451580182,
+    "own_field_nT": 24823.564451580187,
+    "earth_nT": -500.00000000000006,
+    "own_with_coils_nT": 3649.218152388703,
+    "earth_with_coils_nT": -73.50310547678839,
+    "exponent_own": 5.929468438207386
+   },
+   {
+    "distance_m": 6,
+    "stray_uT": 1452.8391691644024,
+    "own_field_nT": 8407.634080812515,
+    "earth_nT": -289.3518518518519,
+    "own_with_coils_nT": 1154.6486262561723,
+    "earth_with_coils_nT": -39.737661633953124,
+    "exponent_own": 5.95142400544301
+   },
+   {
+    "distance_m": 8,
+    "stray_uT": 619.7664545786475,
+    "own_field_nT": 1513.1016957486513,
+    "earth_nT": -122.0703125,
+    "own_with_coils_nT": 193.21133185926752,
+    "earth_with_coils_nT": -15.587430590336123,
+    "exponent_own": 5.972907881649088
+   },
+   {
+    "distance_m": 10,
+    "stray_uT": 318.94619943072775,
+    "own_field_nT": 398.68274928840975,
+    "earth_nT": -62.50000000000001,
+    "own_with_coils_nT": 49.12688757651667,
+    "earth_with_coils_nT": -7.701437995530437,
+    "exponent_own": 5.98273097272847
+   },
+   {
+    "distance_m": 15,
+    "stray_uT": 94.97873649921891,
+    "own_field_nT": 35.17730981452552,
+    "earth_nT": -18.51851851851852,
+    "own_with_coils_nT": 4.179250706842438,
+    "earth_with_coils_nT": -2.2000980750448274,
+    "exponent_own": 5.992355912553721
+   },
+   {
+    "distance_m": 20,
+    "stray_uT": 40.13949816245738,
+    "own_field_nT": 6.271796587883966,
+    "earth_nT": -7.812500000000001,
+    "own_with_coils_nT": 0.7354202569069155,
+    "earth_with_coils_nT": -0.9160805323604642,
+    "exponent_own": 5.995706355748996
+   },
+   {
+    "distance_m": 30,
+    "stray_uT": 11.908075361660549,
+    "own_field_nT": 0.5512997852620626,
+    "earth_nT": -2.314814814814815,
+    "own_with_coils_nT": 0.06403516908946576,
+    "earth_with_coils_nT": -0.26887287468651117,
+    "exponent_own": 5.998093673913482
+   }
+  ],
+  "main coils alone, end-on": [
+   {
+    "distance_m": 4,
+    "stray_uT": 10812.899695823238,
+    "own_field_nT": 422378.89436804556,
+    "earth_nT": 1953.1249999996332,
+    "own_with_coils_nT": 20619.46826333315,
+    "earth_with_coils_nT": 95.34661766676525,
+    "exponent_own": 6.133483838663022
+   },
+   {
+    "distance_m": 5,
+    "stray_uT": 5396.955922939134,
+    "own_field_nT": 107939.11845877457,
+    "earth_nT": 999.9999999998797,
+    "own_with_coils_nT": 7851.704381243982,
+    "earth_with_coils_nT": 72.74197245035224,
+    "exponent_own": 6.087644655770385
+   },
+   {
+    "distance_m": 6,
+    "stray_uT": 3079.4383319941962,
+    "own_field_nT": 35641.64736104209,
+    "earth_nT": 578.7037037036554,
+    "own_with_coils_nT": 3056.120357180127,
+    "earth_with_coils_nT": 49.62139240503952,
+    "exponent_own": 6.061682013178726
+   },
+   {
+    "distance_m": 8,
+    "stray_uT": 1280.7718975586333,
+    "own_field_nT": 6253.769031047828,
+    "earth_nT": 244.1406249999887,
+    "own_with_coils_nT": 617.0640367819274,
+    "earth_with_coils_nT": 24.08953686281596,
+    "exponent_own": 6.03514623797519
+   },
+   {
+    "distance_m": 10,
+    "stray_uT": 651.40554962633,
+    "own_field_nT": 1628.5138740657933,
+    "earth_nT": 124.99999999999629,
+    "own_with_coils_nT": 170.4228559175333,
+    "earth_with_coils_nT": 13.081163955028131,
+    "exponent_own": 6.022625341163842
+   },
+   {
+    "distance_m": 15,
+    "stray_uT": 191.73691299377884,
+    "own_field_nT": 142.02734295835347,
+    "earth_nT": 37.03703703703655,
+    "own_with_coils_nT": 15.701214038600773,
+    "earth_with_coils_nT": 4.094468246474472,
+    "exponent_own": 6.010113096466432
+   },
+   {
+    "distance_m": 20,
+    "stray_uT": 80.70125642713299,
+    "own_field_nT": 25.219142633478743,
+    "earth_nT": 15.624999999999883,
+    "own_with_coils_nT": 2.8400579949680846,
+    "earth_with_coils_nT": 1.7596120064949585,
+    "exponent_own": 6.005699856413449
+   },
+   {
+    "distance_m": 30,
+    "stray_uT": 23.871755963402286,
+    "own_field_nT": 2.2103477743871016,
+    "earth_nT": 4.629629629629613,
+    "own_with_coils_nT": 0.25217747766072973,
+    "earth_with_coils_nT": 0.5281921406435979,
+    "exponent_own": 6.002536829319124
+   }
+  ]
+ }
+}

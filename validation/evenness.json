@@ -1,0 +1,103 @@
+{
+ "what": "published evenness against ours, ppm over the stated sphere",
+ "found": "The 7 T miss was ours: 24 sample rings on a coil 6.5 radii long. The whole-body misses were a word: the paper heads the row peak to peak, and defines the quantity in its text as the absolute difference from the field at the centre.",
+ "quotes": {
+  "1.5 T and 3 T whole body": "The contours in the field homogeneity plot represent the absolute difference between the z component of the magnetic field and the magnetic field at the center of the DSV, then converted into ppm by dividing by the magnitude of the magnet field at the center of the DSV. (PMC5695883, section 3)",
+  "7 T animal": "central magnetic field homogeneity distribution with \u00b15 ppm contour (PMC12118741, Fig. 1b)"
+ },
+ "still_open": "The whole-body paper also prints 4.8 and 5.5 ppm for the same two designs in its text. We get neither.",
+ "magnets": {
+  "1.5 T whole body": {
+   "published_ppm": 9.6,
+   "printed_as": "peak to peak",
+   "means": "largest distance from the centre field",
+   "ours_ppm": 9.58,
+   "error_pct": -0.3,
+   "peak_to_peak": 16.17,
+   "largest_from_centre": 9.58,
+   "second_route_peak_to_peak": 16.17,
+   "longest_coil_over_radius": 0.61,
+   "fixed_sampling": {
+    "8x16": 16.17,
+    "8x24": 16.17,
+    "8x32": 16.17,
+    "12x64": 16.17,
+    "12x96": 16.17
+   },
+   "range_if_last_printed_digit_is_rounded": [
+    16.08,
+    16.08,
+    16.08
+   ]
+  },
+  "3 T whole body": {
+   "published_ppm": 9.7,
+   "printed_as": "peak to peak",
+   "means": "largest distance from the centre field",
+   "ours_ppm": 9.55,
+   "error_pct": -1.6,
+   "peak_to_peak": 17.44,
+   "largest_from_centre": 9.55,
+   "second_route_peak_to_peak": 17.45,
+   "longest_coil_over_radius": 0.94,
+   "fixed_sampling": {
+    "8x16": 17.44,
+    "8x24": 17.44,
+    "8x32": 17.44,
+    "12x64": 17.44,
+    "12x96": 17.44
+   },
+   "range_if_last_printed_digit_is_rounded": [
+    17.38,
+    17.38,
+    17.38
+   ]
+  },
+  "7 T animal": {
+   "published_ppm": 10.0,
+   "printed_as": "homogeneity",
+   "means": "peak to peak",
+   "ours_ppm": 10.62,
+   "error_pct": 6.2,
+   "peak_to_peak": 10.62,
+   "largest_from_centre": 5.36,
+   "second_route_peak_to_peak": 10.62,
+   "longest_coil_over_radius": 6.54,
+   "fixed_sampling": {
+    "8x16": 889.67,
+    "8x24": 20.99,
+    "8x32": 10.33,
+    "12x64": 10.62,
+    "12x96": 10.62
+   },
+   "range_if_last_printed_digit_is_rounded": [
+    10.62,
+    10.66,
+    10.75
+   ]
+  },
+  "1.5 T finger": {
+   "published_ppm": 4.2,
+   "printed_as": "peak to peak",
+   "means": "peak to peak",
+   "ours_ppm": 4.2,
+   "error_pct": 0.0,
+   "peak_to_peak": 4.2,
+   "largest_from_centre": 2.16,
+   "second_route_peak_to_peak": 4.2,
+   "longest_coil_over_radius": 0.7,
+   "fixed_sampling": {
+    "8x16": 4.2,
+    "8x24": 4.2,
+    "8x32": 4.2,
+    "12x64": 4.2,
+    "12x96": 4.2
+   },
+   "range_if_last_printed_digit_is_rounded": [
+    5.15,
+    10.0,
+    19.58
+   ]
+  }
+ }
+}

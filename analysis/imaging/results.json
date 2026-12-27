@@ -1,0 +1,906 @@
+{
+ "B0_T": 1.5,
+ "tissue_at_B0": {
+  "air": {
+   "PD": 0.0,
+   "T1_ms": 1000,
+   "T2_ms": 100,
+   "T2star_ms": 100
+  },
+  "CSF": {
+   "PD": 1.0,
+   "T1_ms": 2569,
+   "T2_ms": 329,
+   "T2star_ms": 58
+  },
+  "grey matter": {
+   "PD": 0.86,
+   "T1_ms": 833,
+   "T2_ms": 83,
+   "T2star_ms": 69
+  },
+  "white matter": {
+   "PD": 0.77,
+   "T1_ms": 500,
+   "T2_ms": 70,
+   "T2star_ms": 61
+  },
+  "fat": {
+   "PD": 1.0,
+   "T1_ms": 350,
+   "T2_ms": 70,
+   "T2star_ms": 58
+  },
+  "muscle": {
+   "PD": 1.0,
+   "T1_ms": 900,
+   "T2_ms": 47,
+   "T2star_ms": 30
+  },
+  "skin": {
+   "PD": 1.0,
+   "T1_ms": 569,
+   "T2_ms": 47,
+   "T2star_ms": 30
+  },
+  "skull": {
+   "PD": 0.0,
+   "T1_ms": 1000,
+   "T2_ms": 100,
+   "T2star_ms": 100
+  },
+  "vessels": {
+   "PD": 0.0,
+   "T1_ms": 1000,
+   "T2_ms": 100,
+   "T2star_ms": 100
+  },
+  "connective/fat": {
+   "PD": 0.77,
+   "T1_ms": 500,
+   "T2_ms": 70,
+   "T2star_ms": 61
+  },
+  "dura": {
+   "PD": 1.0,
+   "T1_ms": 2569,
+   "T2_ms": 329,
+   "T2star_ms": 58
+  },
+  "marrow": {
+   "PD": 0.77,
+   "T1_ms": 500,
+   "T2_ms": 70,
+   "T2star_ms": 61
+  }
+ },
+ "fat_shift_Hz": -220.0,
+ "note": "Teaching design, not a medical device. Every number here is computed in this folder unless cls says otherwise; \"measured\" in a key means measured in the simulated picture.",
+ "inputs": {
+  "gradients": "analysis/gradient/fields.npz",
+  "main_field": {
+   "file": "analysis/magnet/perturb_page.json",
+   "status": "computed: median and 95th percentile builds of tolerances/mc.py",
+   "ppm_pp_45cm": {
+    "nominal": 7.83,
+    "asbuilt": 555.1359986797997,
+    "shimmed": 9.427412389090591,
+    "asbuilt_p95": 861.0170550300651,
+    "shimmed_p95": 8.814291677107235
+   },
+   "max_difference_from_asbuilt_npz_within_15cm_ppm": {
+    "asbuilt": 0.0738112111020826,
+    "shimmed": 0.031178407811618146
+   }
+  },
+  "gradient_harmonic_fit_worst_relative": {
+   "GX": 0.0007035618765939547,
+   "GY": 0.0011520677983902388,
+   "GZ": 0.0008193284127047708
+  }
+ },
+ "verification": {
+  "fid": {
+   "error": 5.49e-15,
+   "tol": 1e-09,
+   "ok": true
+  },
+  "inversion_recovery": {
+   "error": 8.1e-15,
+   "tol": 1e-06,
+   "ok": true
+  },
+  "spin_echo": {
+   "error": 2.22e-16,
+   "tol": 1e-05,
+   "ok": true
+  },
+  "slice_profile_small_tip": {
+   "error": 0.00127,
+   "tol": 0.004,
+   "ok": true
+  },
+  "slice_profile_90_vs_ODE": {
+   "error": 5.76e-05,
+   "tol": 0.002,
+   "ok": true
+  },
+  "slice_width": {
+   "error": null,
+   "tol": null,
+   "ok": true
+  },
+  "ernst_angle": {
+   "error": 0.00797,
+   "tol": 0.1,
+   "ok": true
+  },
+  "spoiled_gre_signal": {
+   "error": 2.56e-08,
+   "tol": 0.0001,
+   "ok": true
+  },
+  "point_spread_width": {
+   "error": 2.4e-05,
+   "tol": 0.01,
+   "ok": true
+  },
+  "point_position": {
+   "error": 0.00313,
+   "tol": 0.02,
+   "ok": true
+  },
+  "shepp_logan_kspace": {
+   "error": 0.00359,
+   "tol": 0.005,
+   "ok": true
+  },
+  "nufft_vs_direct": {
+   "error": 6.02e-07,
+   "tol": 1e-05,
+   "ok": true
+  },
+  "whole_sequence_one_shot": {
+   "error": 0.00409,
+   "tol": 0.02,
+   "ok": true
+  },
+  "whole_sequence": {
+   "error": 0.0019,
+   "tol": 0.02,
+   "ok": true
+  }
+ },
+ "distortion_mm": {
+  "T1w axial: perfect": {
+   "value": {
+    "picture_max": 0.0,
+    "picture_mean": 0.0,
+    "predicted_max": 0.0,
+    "landmarks": "101/101",
+    "slice_bend_max": 0.0
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w axial: as designed": {
+   "value": {
+    "picture_max": 0.09,
+    "picture_mean": 0.04,
+    "predicted_max": 0.1,
+    "landmarks": "101/101",
+    "slice_bend_max": 0.0
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w axial: as built, unshimmed": {
+   "value": {
+    "picture_max": 29.37,
+    "picture_mean": 11.33,
+    "predicted_max": 29.36,
+    "landmarks": "92/101",
+    "slice_bend_max": 12.3
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w axial: as built, linear shim": {
+   "value": {
+    "picture_max": 8.26,
+    "picture_mean": 2.13,
+    "predicted_max": 8.25,
+    "landmarks": "101/101",
+    "slice_bend_max": 3.4
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w axial: iron shimmed": {
+   "value": {
+    "picture_max": 0.14,
+    "picture_mean": 0.05,
+    "predicted_max": 0.14,
+    "landmarks": "101/101",
+    "slice_bend_max": 0.1
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w axial: iron + linear shim": {
+   "value": {
+    "picture_max": 0.13,
+    "picture_mean": 0.04,
+    "predicted_max": 0.13,
+    "landmarks": "101/101",
+    "slice_bend_max": 0.0
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w axial: M2 0.1 mm along bore": {
+   "value": {
+    "picture_max": 1.55,
+    "picture_mean": 0.75,
+    "predicted_max": 1.55,
+    "landmarks": "101/101",
+    "slice_bend_max": 0.6
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w axial: M2 0.1 mm along bore, linear shim": {
+   "value": {
+    "picture_max": 1.54,
+    "picture_mean": 0.75,
+    "predicted_max": 1.54,
+    "landmarks": "101/101",
+    "slice_bend_max": 0.6
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w axial: M2 1 mm along bore": {
+   "value": {
+    "picture_max": 16.92,
+    "picture_mean": 8.32,
+    "predicted_max": 16.92,
+    "landmarks": "101/101",
+    "slice_bend_max": 7.1
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w axial: M2 1 mm along bore, linear shim": {
+   "value": {
+    "picture_max": 15.44,
+    "picture_mean": 7.6,
+    "predicted_max": 15.44,
+    "landmarks": "101/101",
+    "slice_bend_max": 6.5
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w axial: M2 1 mm sideways": {
+   "value": {
+    "picture_max": 14.35,
+    "picture_mean": 5.78,
+    "predicted_max": 14.35,
+    "landmarks": "101/101",
+    "slice_bend_max": 6.0
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w axial: M2 1 mm sideways, linear shim": {
+   "value": {
+    "picture_max": 3.36,
+    "picture_mean": 0.98,
+    "predicted_max": 3.36,
+    "landmarks": "101/101",
+    "slice_bend_max": 1.4
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w axial: M3 1 mm along bore": {
+   "value": {
+    "picture_max": 12.89,
+    "picture_mean": 6.39,
+    "predicted_max": 12.9,
+    "landmarks": "101/101",
+    "slice_bend_max": 5.4
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w axial: M3 1 mm along bore, linear shim": {
+   "value": {
+    "picture_max": 8.09,
+    "picture_mean": 4.01,
+    "predicted_max": 8.1,
+    "landmarks": "101/101",
+    "slice_bend_max": 3.4
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w sagittal: perfect": {
+   "value": {
+    "picture_max": 0.0,
+    "picture_mean": 0.0,
+    "predicted_max": 0.0,
+    "landmarks": "101/101",
+    "slice_bend_max": 0.0
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w sagittal: as designed": {
+   "value": {
+    "picture_max": 0.56,
+    "picture_mean": 0.11,
+    "predicted_max": 0.56,
+    "landmarks": "101/101",
+    "slice_bend_max": 0.0
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w sagittal: as built, unshimmed": {
+   "value": {
+    "picture_max": 23.27,
+    "picture_mean": 8.75,
+    "predicted_max": 23.26,
+    "landmarks": "101/101",
+    "slice_bend_max": 10.0
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w sagittal: as built, linear shim": {
+   "value": {
+    "picture_max": 11.64,
+    "picture_mean": 2.61,
+    "predicted_max": 11.65,
+    "landmarks": "101/101",
+    "slice_bend_max": 5.1
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w sagittal: iron shimmed": {
+   "value": {
+    "picture_max": 0.58,
+    "picture_mean": 0.11,
+    "predicted_max": 0.58,
+    "landmarks": "101/101",
+    "slice_bend_max": 0.0
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w sagittal: iron + linear shim": {
+   "value": {
+    "picture_max": 0.55,
+    "picture_mean": 0.11,
+    "predicted_max": 0.55,
+    "landmarks": "101/101",
+    "slice_bend_max": 0.0
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w sagittal: M2 0.1 mm along bore": {
+   "value": {
+    "picture_max": 4.18,
+    "picture_mean": 1.1,
+    "predicted_max": 4.17,
+    "landmarks": "101/101",
+    "slice_bend_max": 1.6
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w sagittal: M2 0.1 mm along bore, linear shim": {
+   "value": {
+    "picture_max": 3.22,
+    "picture_mean": 0.76,
+    "predicted_max": 3.21,
+    "landmarks": "101/101",
+    "slice_bend_max": 1.3
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w sagittal: M2 1 mm along bore": {
+   "value": {
+    "picture_max": 36.92,
+    "picture_mean": 10.84,
+    "predicted_max": 36.92,
+    "landmarks": "101/101",
+    "slice_bend_max": 15.5
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w sagittal: M2 1 mm along bore, linear shim": {
+   "value": {
+    "picture_max": 29.34,
+    "picture_mean": 7.41,
+    "predicted_max": 29.34,
+    "landmarks": "101/101",
+    "slice_bend_max": 12.4
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w sagittal: M2 1 mm sideways": {
+   "value": {
+    "picture_max": 0.57,
+    "picture_mean": 0.11,
+    "predicted_max": 0.56,
+    "landmarks": "101/101",
+    "slice_bend_max": 0.0
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w sagittal: M2 1 mm sideways, linear shim": {
+   "value": {
+    "picture_max": 0.57,
+    "picture_mean": 0.11,
+    "predicted_max": 0.56,
+    "landmarks": "101/101",
+    "slice_bend_max": 0.0
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w sagittal: M3 1 mm along bore": {
+   "value": {
+    "picture_max": 100.69,
+    "picture_mean": 41.19,
+    "predicted_max": 100.68,
+    "landmarks": "92/101",
+    "slice_bend_max": 42.4
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w sagittal: M3 1 mm along bore, linear shim": {
+   "value": {
+    "picture_max": 12.21,
+    "picture_mean": 3.91,
+    "predicted_max": 12.2,
+    "landmarks": "101/101",
+    "slice_bend_max": 5.1
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w_fast axial: as built, unshimmed": {
+   "value": {
+    "picture_max": 9.83,
+    "picture_mean": 4.22,
+    "predicted_max": 9.82,
+    "landmarks": "101/101",
+    "slice_bend_max": 12.3
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w_fast axial: as built, linear shim": {
+   "value": {
+    "picture_max": 2.79,
+    "picture_mean": 0.71,
+    "predicted_max": 2.8,
+    "landmarks": "101/101",
+    "slice_bend_max": 3.4
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w_fast axial: M2 1 mm along bore": {
+   "value": {
+    "picture_max": 5.67,
+    "picture_mean": 2.77,
+    "predicted_max": 5.68,
+    "landmarks": "101/101",
+    "slice_bend_max": 7.1
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  },
+  "T1w_fast axial: M2 1 mm along bore, linear shim": {
+   "value": {
+    "picture_max": 5.18,
+    "picture_mean": 2.53,
+    "predicted_max": 5.19,
+    "landmarks": "101/101",
+    "slice_bend_max": 6.5
+   },
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py rods; landmarks within 115 mm of isocentre"
+  }
+ },
+ "picture_against_dB_over_G": {
+  "value": {
+   "worst_rms": 0.012,
+   "worst_single": 0.033,
+   "cases": 32
+  },
+  "unit": "mm",
+  "cls": "computed",
+  "how": "landmark centroids in the picture minus prediction"
+ },
+ "slice_bend": {
+  "file": "slice_check.json",
+  "page 2 kHz pulse, 9.395 mT/m; axial; M3 1 mm along bore": {
+   "value": 4.8,
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py bend, |u|,|v| <= 90 mm"
+  },
+  "page 2 kHz pulse, 9.395 mT/m; axial; M3 1 mm along bore, linear shim": {
+   "value": 3.4,
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py bend, |u|,|v| <= 90 mm"
+  },
+  "page 2 kHz pulse, 9.395 mT/m; axial; as built, linear shim": {
+   "value": 3.2,
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py bend, |u|,|v| <= 90 mm"
+  },
+  "page 2 kHz pulse, 9.395 mT/m; axial; iron + linear shim": {
+   "value": 0.0,
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py bend, |u|,|v| <= 90 mm"
+  },
+  "page 2 kHz pulse, 9.395 mT/m; sagittal; M3 1 mm along bore": {
+   "value": 29.5,
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py bend, |u|,|v| <= 90 mm"
+  },
+  "page 2 kHz pulse, 9.395 mT/m; sagittal; M3 1 mm along bore, linear shim": {
+   "value": 3.2,
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py bend, |u|,|v| <= 90 mm"
+  },
+  "page 2 kHz pulse, 9.395 mT/m; sagittal; as built, linear shim": {
+   "value": 4.0,
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py bend, |u|,|v| <= 90 mm"
+  },
+  "page 2 kHz pulse, 9.395 mT/m; sagittal; iron + linear shim": {
+   "value": 0.0,
+   "unit": "mm",
+   "cls": "computed",
+   "how": "simulate.py bend, |u|,|v| <= 90 mm"
+  }
+ },
+ "noise": {
+  "T1w": {
+   "value": {
+    "M0_A_per_m": 0.00467,
+    "snr_per_sample": 0.0986,
+    "snr_water_voxel_full_signal": 25.2,
+    "eta_uT_per_sqrtW": 0.2,
+    "noise_figure_dB": 1.0
+   },
+   "unit": "SNR",
+   "cls": "computed",
+   "how": "computed from rf eta; noise figure and 310 K assumed; one average, body coil receives"
+  },
+  "T2w": {
+   "value": {
+    "M0_A_per_m": 0.00467,
+    "snr_per_sample": 0.0986,
+    "snr_water_voxel_full_signal": 25.2,
+    "eta_uT_per_sqrtW": 0.2,
+    "noise_figure_dB": 1.0
+   },
+   "unit": "SNR",
+   "cls": "computed",
+   "how": "computed from rf eta; noise figure and 310 K assumed; one average, body coil receives"
+  }
+ },
+ "head_pictures": {
+  "T1w axial: perfect": {
+   "value": {
+    "spins": 3720000.0,
+    "nrmse_vs_perfect": 0.0,
+    "nrmse_corrected": 4e-15
+   },
+   "unit": "relative rms brightness difference from the perfect-field picture; no B1 correction, so B1 shading is included",
+   "cls": "computed",
+   "how": "simulate.py head"
+  },
+  "T1w axial: as designed": {
+   "value": {
+    "spins": 3720000.0,
+    "nrmse_vs_perfect": 0.111,
+    "nrmse_corrected": 0.109
+   },
+   "unit": "relative rms brightness difference from the perfect-field picture; no B1 correction, so B1 shading is included",
+   "cls": "computed",
+   "how": "simulate.py head"
+  },
+  "T1w axial: as built, unshimmed": {
+   "value": {
+    "spins": 3290000.0,
+    "nrmse_vs_perfect": 0.438,
+    "nrmse_corrected": 0.305
+   },
+   "unit": "relative rms brightness difference from the perfect-field picture; no B1 correction, so B1 shading is included",
+   "cls": "computed",
+   "how": "simulate.py head"
+  },
+  "T1w axial: as built, linear shim": {
+   "value": {
+    "spins": 3460000.0,
+    "nrmse_vs_perfect": 0.322,
+    "nrmse_corrected": 0.168
+   },
+   "unit": "relative rms brightness difference from the perfect-field picture; no B1 correction, so B1 shading is included",
+   "cls": "computed",
+   "how": "simulate.py head"
+  },
+  "T1w axial: iron + linear shim": {
+   "value": {
+    "spins": 3720000.0,
+    "nrmse_vs_perfect": 0.112,
+    "nrmse_corrected": 0.109
+   },
+   "unit": "relative rms brightness difference from the perfect-field picture; no B1 correction, so B1 shading is included",
+   "cls": "computed",
+   "how": "simulate.py head"
+  },
+  "T1w axial: M3 1 mm along bore, linear shim": {
+   "value": {
+    "spins": 3720000.0,
+    "nrmse_vs_perfect": 0.408,
+    "nrmse_corrected": 0.172
+   },
+   "unit": "relative rms brightness difference from the perfect-field picture; no B1 correction, so B1 shading is included",
+   "cls": "computed",
+   "how": "simulate.py head"
+  },
+  "T1w sagittal: perfect": {
+   "value": {
+    "spins": 4050000.0,
+    "nrmse_vs_perfect": 0.0,
+    "nrmse_corrected": 4.49e-15
+   },
+   "unit": "relative rms brightness difference from the perfect-field picture; no B1 correction, so B1 shading is included",
+   "cls": "computed",
+   "how": "simulate.py head"
+  },
+  "T1w sagittal: as designed": {
+   "value": {
+    "spins": 4050000.0,
+    "nrmse_vs_perfect": 0.138,
+    "nrmse_corrected": 0.138
+   },
+   "unit": "relative rms brightness difference from the perfect-field picture; no B1 correction, so B1 shading is included",
+   "cls": "computed",
+   "how": "simulate.py head"
+  },
+  "T1w sagittal: as built, unshimmed": {
+   "value": {
+    "spins": 3460000.0,
+    "nrmse_vs_perfect": 0.471,
+    "nrmse_corrected": 0.286
+   },
+   "unit": "relative rms brightness difference from the perfect-field picture; no B1 correction, so B1 shading is included",
+   "cls": "computed",
+   "how": "simulate.py head"
+  },
+  "T1w sagittal: as built, linear shim": {
+   "value": {
+    "spins": 3760000.0,
+    "nrmse_vs_perfect": 0.361,
+    "nrmse_corrected": 0.203
+   },
+   "unit": "relative rms brightness difference from the perfect-field picture; no B1 correction, so B1 shading is included",
+   "cls": "computed",
+   "how": "simulate.py head"
+  },
+  "T1w sagittal: iron + linear shim": {
+   "value": {
+    "spins": 4050000.0,
+    "nrmse_vs_perfect": 0.141,
+    "nrmse_corrected": 0.139
+   },
+   "unit": "relative rms brightness difference from the perfect-field picture; no B1 correction, so B1 shading is included",
+   "cls": "computed",
+   "how": "simulate.py head"
+  },
+  "T1w sagittal: M3 1 mm along bore, linear shim": {
+   "value": {
+    "spins": 3860000.0,
+    "nrmse_vs_perfect": 0.386,
+    "nrmse_corrected": 0.172
+   },
+   "unit": "relative rms brightness difference from the perfect-field picture; no B1 correction, so B1 shading is included",
+   "cls": "computed",
+   "how": "simulate.py head"
+  },
+  "T2w axial: perfect": {
+   "value": {
+    "spins": 3720000.0,
+    "nrmse_vs_perfect": 0.0,
+    "nrmse_corrected": 3.71e-15
+   },
+   "unit": "relative rms brightness difference from the perfect-field picture; no B1 correction, so B1 shading is included",
+   "cls": "computed",
+   "how": "simulate.py head"
+  },
+  "T2w axial: as designed": {
+   "value": {
+    "spins": 3720000.0,
+    "nrmse_vs_perfect": 0.0821,
+    "nrmse_corrected": 0.0808
+   },
+   "unit": "relative rms brightness difference from the perfect-field picture; no B1 correction, so B1 shading is included",
+   "cls": "computed",
+   "how": "simulate.py head"
+  },
+  "T2w axial: as built, unshimmed": {
+   "value": {
+    "spins": 3290000.0,
+    "nrmse_vs_perfect": 0.461,
+    "nrmse_corrected": 0.305
+   },
+   "unit": "relative rms brightness difference from the perfect-field picture; no B1 correction, so B1 shading is included",
+   "cls": "computed",
+   "how": "simulate.py head"
+  },
+  "T2w axial: as built, linear shim": {
+   "value": {
+    "spins": 3460000.0,
+    "nrmse_vs_perfect": 0.287,
+    "nrmse_corrected": 0.13
+   },
+   "unit": "relative rms brightness difference from the perfect-field picture; no B1 correction, so B1 shading is included",
+   "cls": "computed",
+   "how": "simulate.py head"
+  },
+  "T2w axial: iron + linear shim": {
+   "value": {
+    "spins": 3720000.0,
+    "nrmse_vs_perfect": 0.083,
+    "nrmse_corrected": 0.081
+   },
+   "unit": "relative rms brightness difference from the perfect-field picture; no B1 correction, so B1 shading is included",
+   "cls": "computed",
+   "how": "simulate.py head"
+  },
+  "T2w axial: M3 1 mm along bore, linear shim": {
+   "value": {
+    "spins": 3720000.0,
+    "nrmse_vs_perfect": 0.381,
+    "nrmse_corrected": 0.146
+   },
+   "unit": "relative rms brightness difference from the perfect-field picture; no B1 correction, so B1 shading is included",
+   "cls": "computed",
+   "how": "simulate.py head"
+  }
+ },
+ "susceptibility": {
+  "value": {
+   "brain_ppm_p1_p50_p99": [
+    -0.6962011790771309,
+    -1.8947806286936004e-08,
+    0.3331911292055641
+   ],
+   "max_ppm": 0.6395857930183411,
+   "min_ppm": -0.8912150263786316
+  },
+  "unit": "ppm",
+  "cls": "computed",
+  "how": "Fourier dipole kernel, 1 mm",
+  "assumed": "air +0.36, soft tissue -9.05, bone -8.86 ppm (textbook values quoted from memory)"
+ },
+ "sequences": {
+  "T1w": {
+   "value": {
+    "Gmax_mT_m": 10.0,
+    "slew_T_m_s": 50.0,
+    "b1_peak_uT": 25.754,
+    "scan_time_s": 128.0
+   },
+   "unit": "mT/m, T/m/s, uT, s",
+   "cls": "computed",
+   "how": "seq.py"
+  },
+  "T2w": {
+   "value": {
+    "Gmax_mT_m": 10.0,
+    "slew_T_m_s": 50.0,
+    "b1_peak_uT": 25.754,
+    "scan_time_s": 1024.0
+   },
+   "unit": "mT/m, T/m/s, uT, s",
+   "cls": "computed",
+   "how": "seq.py"
+  },
+  "GRE": {
+   "value": {
+    "Gmax_mT_m": 10.0,
+    "slew_T_m_s": 50.0,
+    "b1_peak_uT": 2.5161,
+    "scan_time_s": 102.4
+   },
+   "unit": "mT/m, T/m/s, uT, s",
+   "cls": "computed",
+   "how": "seq.py"
+  },
+  "T1w_fast": {
+   "value": {
+    "Gmax_mT_m": 10.0,
+    "slew_T_m_s": 50.0,
+    "b1_peak_uT": 25.754,
+    "scan_time_s": 128.0
+   },
+   "unit": "mT/m, T/m/s, uT, s",
+   "cls": "computed",
+   "how": "seq.py"
+  },
+  "page": {
+   "value": {
+    "Gmax_mT_m": 10.0,
+    "slew_T_m_s": 50.0,
+    "b1_peak_uT": 25.754,
+    "scan_time_s": 64.0
+   },
+   "unit": "mT/m, T/m/s, uT, s",
+   "cls": "computed",
+   "how": "seq.py"
+  }
+ },
+ "tissue": {
+  "cls": "published",
+  "source": "BrainWeb labels and 1.5 T table via KomaMRI.jl (MIT): https://github.com/JuliaHealth/KomaMRI.jl",
+  "exception": "skin T2 47 ms assumed"
+ }
+}

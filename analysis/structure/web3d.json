@@ -1,0 +1,393 @@
+{
+ "what": "Web plate, tie bars and S1 bobbin in 3D: a 15 degree sector with half a window and half a tie bar, mirrored planes on both sides. FEniCSx P2 tetrahedra, checked in CalculiX C3D10 on the same mesh.\nThree unit loads (S1 on its outer flange, S1 on its inner flange, M3 on the thrust flange), then every load case by superposition. Joints are taken as closed; the stress across them is compared with the screw clamp. -> web3d.json\nusage (FEniCSx python): web3d.py [mesh size mm ...]",
+ "cls": "computed, linear elastic, 4 K 316L, no thermal or band stress (those are in quench_loads.json)",
+ "units": "MPa, kN",
+ "meshes": [
+  {
+   "h_mm": 14.0,
+   "tets": 6878,
+   "dofs": 40200,
+   "cases": {
+    "full_field": {
+     "S1_kN": 321.1870657993369,
+     "M3_kN": -980.6254726324612,
+     "web_vonMises_MPa": 56.56086702670635,
+     "window_edge_vonMises_MPa": 20.06423324796613,
+     "bobbin_inner_flange_vonMises_MPa": 12.809718240486642,
+     "bobbin_tube_vonMises_MPa": 46.97336216421335,
+     "bobbin_outer_flange_vonMises_MPa": 16.623361609929532,
+     "tie_bar_vonMises_MPa": 45.77392031548655,
+     "tie_bar_mean_MPa": 26.465889513590184,
+     "tie_bar_edge_bending_MPa": 9.417759477014858,
+     "bobbin_seat_by_3deg_slices_mean_and_outer_minus_inner_half_MPa": [
+      [
+       3.992302998773813,
+       -5.703608558423472
+      ],
+      [
+       6.602521664863263,
+       -6.553905004319052
+      ],
+      [
+       8.362445220202918,
+       -8.31101951546609
+      ],
+      [
+       13.235308184484412,
+       -13.198753014360568
+      ],
+      [
+       25.979777525839648,
+       -25.995354350176434
+      ]
+     ],
+     "bobbin_seat_most_tensile_edge_MPa": 51.97513187601608,
+     "calculix": {
+      "web_vonMises_MPa": 46.30512107470511,
+      "window_edge_vonMises_MPa": 16.682837043294562,
+      "bobbin_inner_flange_vonMises_MPa": 12.002112714115462,
+      "bobbin_tube_vonMises_MPa": 44.15276649781139,
+      "bobbin_outer_flange_vonMises_MPa": 16.342121999376428,
+      "tie_bar_vonMises_MPa": 43.82046678693644,
+      "tie_bar_mean_MPa": 25.129355174968214,
+      "tie_bar_edge_bending_MPa": 8.96714169061124
+     }
+    },
+    "S1_most_outward": {
+     "S1_kN": 351.4785879659617,
+     "M3_kN": -597.103846306017,
+     "web_vonMises_MPa": 61.369298161523645,
+     "window_edge_vonMises_MPa": 15.857714858058392,
+     "bobbin_inner_flange_vonMises_MPa": 13.822115983751598,
+     "bobbin_tube_vonMises_MPa": 49.98965468315435,
+     "bobbin_outer_flange_vonMises_MPa": 18.153762183931487,
+     "tie_bar_vonMises_MPa": 51.13681427628216,
+     "tie_bar_mean_MPa": 29.362351274753912,
+     "tie_bar_edge_bending_MPa": 9.956165759278162,
+     "bobbin_seat_by_3deg_slices_mean_and_outer_minus_inner_half_MPa": [
+      [
+       3.9146368165133345,
+       -5.590286738731425
+      ],
+      [
+       6.516431905337383,
+       -6.465814406080935
+      ],
+      [
+       8.422736425600093,
+       -8.368749362314835
+      ],
+      [
+       13.81583650426394,
+       -13.778301422210617
+      ],
+      [
+       27.928318471955755,
+       -27.948102859576935
+      ]
+     ],
+     "bobbin_seat_most_tensile_edge_MPa": 55.87642133153269
+    },
+    "S1_reversed": {
+     "S1_kN": -70.26098995222567,
+     "M3_kN": -40.00784940765767,
+     "web_vonMises_MPa": 13.390843371878358,
+     "window_edge_vonMises_MPa": 4.872686031761634,
+     "bobbin_inner_flange_vonMises_MPa": 4.78731879488408,
+     "bobbin_tube_vonMises_MPa": 14.52386030881686,
+     "bobbin_outer_flange_vonMises_MPa": 1.5150864429390503,
+     "tie_bar_vonMises_MPa": 12.70419617919455,
+     "tie_bar_mean_MPa": -6.168308146640486,
+     "tie_bar_edge_bending_MPa": 2.7100037717297143,
+     "bobbin_seat_by_3deg_slices_mean_and_outer_minus_inner_half_MPa": [
+      [
+       -1.5392817861096255,
+       1.8647747756518045
+      ],
+      [
+       -2.2348307024274243,
+       1.9563152542065203
+      ],
+      [
+       -2.5669265410904716,
+       2.286229468836928
+      ],
+      [
+       -3.6261701229371197,
+       3.350170063560938
+      ],
+      [
+       -6.660818160220345,
+       6.394448114208182
+      ]
+     ],
+     "bobbin_seat_most_tensile_edge_MPa": 0.325492989542179
+    },
+    "bound_S1_pair_only": {
+     "S1_kN": -145.7473458403128,
+     "M3_kN": 0.0,
+     "web_vonMises_MPa": 27.199460514590434,
+     "window_edge_vonMises_MPa": 10.099163893092022,
+     "bobbin_inner_flange_vonMises_MPa": 10.018730526208971,
+     "bobbin_tube_vonMises_MPa": 30.382359547862016,
+     "bobbin_outer_flange_vonMises_MPa": 3.165007195857856,
+     "tie_bar_vonMises_MPa": 26.156078590042622,
+     "tie_bar_mean_MPa": -12.725543142421147,
+     "tie_bar_edge_bending_MPa": 5.682538846273867,
+     "bobbin_seat_by_3deg_slices_mean_and_outer_minus_inner_half_MPa": [
+      [
+       -3.2722278898949955,
+       3.9817766686744793
+      ],
+      [
+       -4.759442875148179,
+       4.181248000063284
+      ],
+      [
+       -5.451749931221339,
+       4.869081095769042
+      ],
+      [
+       -7.638435816229715,
+       7.0654791205044765
+      ],
+      [
+       -13.904467457914489,
+       13.351439758826217
+      ]
+     ],
+     "bobbin_seat_most_tensile_edge_MPa": 0.7095487787794839
+    },
+    "bound_M3_and_S1_full": {
+     "S1_kN": -191.1702375757667,
+     "M3_kN": 166.97199761721842,
+     "web_vonMises_MPa": 35.67630887909266,
+     "window_edge_vonMises_MPa": 13.246619001037057,
+     "bobbin_inner_flange_vonMises_MPa": 13.14111817172591,
+     "bobbin_tube_vonMises_MPa": 39.8511743688346,
+     "bobbin_outer_flange_vonMises_MPa": 4.151397571411575,
+     "tie_bar_vonMises_MPa": 34.30775174175304,
+     "tie_bar_mean_MPa": -16.691522523386066,
+     "tie_bar_edge_bending_MPa": 7.453530594415983,
+     "bobbin_seat_by_3deg_slices_mean_and_outer_minus_inner_half_MPa": [
+      [
+       -4.292034132811303,
+       5.222717349228069
+      ],
+      [
+       -6.242747131513834,
+       5.484354922051745
+      ],
+      [
+       -7.150815155818666,
+       6.386554653788983
+      ],
+      [
+       -10.018992670341898,
+       9.267471145123677
+      ],
+      [
+       -18.23786451800216,
+       17.51248296123255
+      ]
+     ],
+     "bobbin_seat_most_tensile_edge_MPa": 0.9306832164167655,
+     "calculix": {
+      "web_vonMises_MPa": 31.727237600449744,
+      "window_edge_vonMises_MPa": 13.174568443022062,
+      "bobbin_inner_flange_vonMises_MPa": 11.018265956377846,
+      "bobbin_tube_vonMises_MPa": 38.19958140412751,
+      "bobbin_outer_flange_vonMises_MPa": 4.0506905864739515,
+      "tie_bar_vonMises_MPa": 29.238072001005456,
+      "tie_bar_mean_MPa": -15.983687655162079,
+      "tie_bar_edge_bending_MPa": 7.713379537509658
+     }
+    }
+   },
+   "seconds": 29
+  },
+  {
+   "h_mm": 10.0,
+   "tets": 13085,
+   "dofs": 74379,
+   "cases": {
+    "full_field": {
+     "S1_kN": 321.1870657993369,
+     "M3_kN": -980.6254726324612,
+     "web_vonMises_MPa": 61.153550641948165,
+     "window_edge_vonMises_MPa": 17.044018691384945,
+     "bobbin_inner_flange_vonMises_MPa": 15.402656728054385,
+     "bobbin_tube_vonMises_MPa": 44.68731912007636,
+     "bobbin_outer_flange_vonMises_MPa": 19.625046131919333,
+     "tie_bar_vonMises_MPa": 45.85239035957874,
+     "tie_bar_mean_MPa": 26.254126874299548,
+     "tie_bar_edge_bending_MPa": 8.307242684530742,
+     "bobbin_seat_by_3deg_slices_mean_and_outer_minus_inner_half_MPa": [
+      [
+       4.3656111243089475,
+       -5.372170700372203
+      ],
+      [
+       6.679251271665629,
+       -6.616177605182906
+      ],
+      [
+       8.317944743878728,
+       -8.254912908742783
+      ],
+      [
+       12.411888204198227,
+       -12.375913617086947
+      ],
+      [
+       24.51572604137452,
+       -24.55866244285913
+      ]
+     ],
+     "bobbin_seat_most_tensile_edge_MPa": 49.07438848423365
+    },
+    "S1_most_outward": {
+     "S1_kN": 351.4785879659617,
+     "M3_kN": -597.103846306017,
+     "web_vonMises_MPa": 66.64208894173949,
+     "window_edge_vonMises_MPa": 14.017329040354147,
+     "bobbin_inner_flange_vonMises_MPa": 16.534383570233793,
+     "bobbin_tube_vonMises_MPa": 47.48697928829445,
+     "bobbin_outer_flange_vonMises_MPa": 21.404117017225378,
+     "tie_bar_vonMises_MPa": 50.43864382515998,
+     "tie_bar_mean_MPa": 29.197081728343427,
+     "tie_bar_edge_bending_MPa": 8.573464843714078,
+     "bobbin_seat_by_3deg_slices_mean_and_outer_minus_inner_half_MPa": [
+      [
+       4.276310721841748,
+       -5.25804131652446
+      ],
+      [
+       6.589139758146578,
+       -6.522380977793744
+      ],
+      [
+       8.37103689168084,
+       -8.30415229745588
+      ],
+      [
+       12.89638287500892,
+       -12.859342075277501
+      ],
+      [
+       26.31944606603435,
+       -26.369379943894103
+      ]
+     ],
+     "bobbin_seat_most_tensile_edge_MPa": 52.68882600992845
+    },
+    "S1_reversed": {
+     "S1_kN": -70.26098995222567,
+     "M3_kN": -40.00784940765767,
+     "web_vonMises_MPa": 15.979919547299103,
+     "window_edge_vonMises_MPa": 4.812929405873236,
+     "bobbin_inner_flange_vonMises_MPa": 5.450732307330823,
+     "bobbin_tube_vonMises_MPa": 14.191970938661767,
+     "bobbin_outer_flange_vonMises_MPa": 1.4930777357042644,
+     "tie_bar_vonMises_MPa": 11.67981206397973,
+     "tie_bar_mean_MPa": -6.227804396020529,
+     "tie_bar_edge_bending_MPa": 2.5565861858400405,
+     "bobbin_seat_by_3deg_slices_mean_and_outer_minus_inner_half_MPa": [
+      [
+       -1.6925332312452537,
+       1.7671337997622143
+      ],
+      [
+       -2.316316201803045,
+       2.0285518238512137
+      ],
+      [
+       -2.6083105872518693,
+       2.3192475150391223
+      ],
+      [
+       -3.525500049922067,
+       3.2420006295552035
+      ],
+      [
+       -6.291557750145054,
+       6.0262548510020215
+      ]
+     ],
+     "bobbin_seat_most_tensile_edge_MPa": 0.07460056851696062
+    },
+    "bound_S1_pair_only": {
+     "S1_kN": -145.7473458403128,
+     "M3_kN": 0.0,
+     "web_vonMises_MPa": 32.37161087468336,
+     "window_edge_vonMises_MPa": 10.074499678901052,
+     "bobbin_inner_flange_vonMises_MPa": 11.419414558002167,
+     "bobbin_tube_vonMises_MPa": 29.693389533464597,
+     "bobbin_outer_flange_vonMises_MPa": 3.1191978749811593,
+     "tie_bar_vonMises_MPa": 24.01646633777732,
+     "tie_bar_mean_MPa": -12.837372372446199,
+     "tie_bar_edge_bending_MPa": 5.393488635453068,
+     "bobbin_seat_by_3deg_slices_mean_and_outer_minus_inner_half_MPa": [
+      [
+       -3.598294955594696,
+       3.77392402507408
+      ],
+      [
+       -4.930436874064525,
+       4.333112223588507
+      ],
+      [
+       -5.538119212970232,
+       4.938130505663027
+      ],
+      [
+       -7.432812588007164,
+       6.84432402983903
+      ],
+      [
+       -13.139660350207084,
+       12.588809765886685
+      ]
+     ],
+     "bobbin_seat_most_tensile_edge_MPa": 0.17562906947938428
+    },
+    "bound_M3_and_S1_full": {
+     "S1_kN": -191.1702375757667,
+     "M3_kN": 166.97199761721842,
+     "web_vonMises_MPa": 42.46038585432542,
+     "window_edge_vonMises_MPa": 13.214268060720977,
+     "bobbin_inner_flange_vonMises_MPa": 14.97833241108412,
+     "bobbin_tube_vonMises_MPa": 38.94748339199004,
+     "bobbin_outer_flange_vonMises_MPa": 4.09131154579861,
+     "tie_bar_vonMises_MPa": 31.501318593846996,
+     "tie_bar_mean_MPa": -16.838203894141373,
+     "tie_bar_edge_bending_MPa": 7.074396434851381,
+     "bobbin_seat_by_3deg_slices_mean_and_outer_minus_inner_half_MPa": [
+      [
+       -4.7197216358395995,
+       4.950086386182093
+      ],
+      [
+       -6.46703226829213,
+       5.68354839293927
+      ],
+      [
+       -7.26410185765181,
+       6.477123658787281
+      ],
+      [
+       -9.74928593116416,
+       8.977391960629122
+      ],
+      [
+       -17.234701437144054,
+       16.512175503885146
+      ]
+     ],
+     "bobbin_seat_most_tensile_edge_MPa": 0.2303647503424937
+    }
+   },
+   "seconds": 19
+  }
+ ]
+}

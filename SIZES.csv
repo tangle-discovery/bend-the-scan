@@ -1,0 +1,108 @@
+part,what,value,unit,kind,source
+scanner,field at the centre,1.5,T,chosen,design.json
+scanner,"imaging sphere, across",450,mm,chosen,design.json
+scanner,"opening the patient sees, across",600,mm,chosen,analysis/params.py
+scanner,weight of everything in the room,8119,kg,computed,cad/export/mass_summary.json
+magnet,weight with its helium,6915,kg,computed,cad/export/mass_summary.json
+wire,"bare metal, along the bore x outward",2.00 x 1.40,mm,chosen,analysis/params.py
+wire,spacing with insulation and resin,2.10 x 1.50,mm,chosen,analysis/params.py
+wire,copper to superconductor,7,to 1,chosen,analysis/params.py
+wire,"length, all coils",50.9,km,computed,analysis/magnet/magnet.json
+wire,current,382.2,A,computed,design.json
+coil M1 (pair),turns side by side x layers,70 x 12,,computed,design.json
+coil M1 (pair),inner radius,521,mm,computed,design.json
+coil M1 (pair),outer radius,539,mm,computed,design.json
+coil M1 (pair),width along the bore,147,mm,computed,design.json
+coil M1 (pair),distance of its middle from the centre,94.3,mm,computed,design.json
+coil M1 (pair),direction of the current,same as the main field,,chosen,design.json
+coil M1 (pair),highest field on its wire,1.781,T,computed,analysis/magnet/magnet.json
+coil M1 (pair),pull along the bore,29.5,kN,computed,analysis/magnet/magnet.json
+coil M2 (pair),turns side by side x layers,75 x 16,,computed,design.json
+coil M2 (pair),inner radius,520,mm,computed,design.json
+coil M2 (pair),outer radius,544,mm,computed,design.json
+coil M2 (pair),width along the bore,157.5,mm,computed,design.json
+coil M2 (pair),distance of its middle from the centre,310.1,mm,computed,design.json
+coil M2 (pair),direction of the current,same as the main field,,chosen,design.json
+coil M2 (pair),highest field on its wire,2.106,T,computed,analysis/magnet/magnet.json
+coil M2 (pair),pull along the bore,203.8,kN,computed,analysis/magnet/magnet.json
+coil M3 (pair),turns side by side x layers,77 x 36,,computed,design.json
+coil M3 (pair),inner radius,498,mm,computed,design.json
+coil M3 (pair),outer radius,552,mm,computed,design.json
+coil M3 (pair),width along the bore,161.7,mm,computed,design.json
+coil M3 (pair),distance of its middle from the centre,650.9,mm,computed,design.json
+coil M3 (pair),direction of the current,same as the main field,,chosen,design.json
+coil M3 (pair),highest field on its wire,3.828,T,computed,analysis/magnet/magnet.json
+coil M3 (pair),pull along the bore,980.5,kN,computed,analysis/magnet/magnet.json
+coil S1 (pair),turns side by side x layers,62 x 26,,computed,design.json
+coil S1 (pair),inner radius,860,mm,computed,design.json
+coil S1 (pair),outer radius,899,mm,computed,design.json
+coil S1 (pair),width along the bore,130.2,mm,computed,design.json
+coil S1 (pair),distance of its middle from the centre,603.8,mm,computed,design.json
+coil S1 (pair),direction of the current,against it (shield),,chosen,design.json
+coil S1 (pair),highest field on its wire,3.053,T,computed,analysis/magnet/magnet.json
+coil S1 (pair),pull along the bore,321.2,kN,computed,analysis/magnet/magnet.json
+"coil S0 (one, in the middle)",turns side by side x layers,27 x 8,,computed,design.json
+"coil S0 (one, in the middle)",inner radius,860,mm,computed,design.json
+"coil S0 (one, in the middle)",outer radius,872,mm,computed,design.json
+"coil S0 (one, in the middle)",width along the bore,56.7,mm,computed,design.json
+"coil S0 (one, in the middle)",distance of its middle from the centre,0,mm,computed,design.json
+"coil S0 (one, in the middle)",direction of the current,against it (shield),,chosen,design.json
+"coil S0 (one, in the middle)",highest field on its wire,1.183,T,computed,analysis/magnet/magnet.json
+"coil S0 (one, in the middle)",pull along the bore,0,kN,computed,analysis/magnet/magnet.json
+vacuum vessel,material,304L steel,,chosen,dense/layout.py
+vacuum vessel,"inner tube, inner radius",450,mm,chosen,dense/layout.py
+vacuum vessel,"inner tube, outer radius",453,mm,chosen,dense/layout.py
+vacuum vessel,"outer shell, inner radius",977,mm,chosen,dense/layout.py
+vacuum vessel,"outer shell, outer radius",985,mm,chosen,dense/layout.py
+vacuum vessel,"end plate, inner face from the centre",835,mm,chosen,dense/layout.py
+vacuum vessel,"end plate, outer face from the centre",850,mm,chosen,dense/layout.py
+50 K shield,material,aluminium 1100,,chosen,dense/layout.py
+50 K shield,"inner tube, inner radius",466,mm,chosen,dense/layout.py
+50 K shield,"inner tube, outer radius",469,mm,chosen,dense/layout.py
+50 K shield,"outer shell, inner radius",927,mm,chosen,dense/layout.py
+50 K shield,"outer shell, outer radius",933,mm,chosen,dense/layout.py
+50 K shield,"end plate, inner face from the centre",799,mm,chosen,dense/layout.py
+50 K shield,"end plate, outer face from the centre",804,mm,chosen,dense/layout.py
+helium vessel,material,316L steel,,chosen,dense/layout.py
+helium vessel,"inner tube, inner radius",474,mm,chosen,dense/layout.py
+helium vessel,"inner tube, outer radius",480,mm,chosen,dense/layout.py
+helium vessel,"outer shell, inner radius",912,mm,chosen,dense/layout.py
+helium vessel,"outer shell, outer radius",918,mm,chosen,dense/layout.py
+helium vessel,"end plate, inner face from the centre",775,mm,chosen,dense/layout.py
+helium vessel,"end plate, outer face from the centre",793,mm,chosen,dense/layout.py
+steel former,inner radius,482,mm,chosen,dense/layout.py
+steel former,outer radius of the centre tube,502,mm,chosen,dense/layout.py
+web plates (2),thickness,15,mm,chosen,dense/layout.py
+tie bars,number,12,,chosen,dense/layout.py
+tie bars,diameter,36,mm,chosen,dense/layout.py
+suspension straps,number,8,,chosen,dense/layout.py
+gradient coil,"X primary winding, mean radius",345,mm,chosen,analysis/params.py
+gradient coil,"Y primary winding, mean radius",352,mm,chosen,analysis/params.py
+gradient coil,"Z primary winding, mean radius",359,mm,chosen,analysis/params.py
+gradient coil,"X shield winding, mean radius",418,mm,chosen,analysis/params.py
+gradient coil,"Y shield winding, mean radius",425,mm,chosen,analysis/params.py
+gradient coil,"Z shield winding, mean radius",432,mm,chosen,analysis/params.py
+gradient coil,length,1400,mm,chosen,analysis/params.py
+gradient coil,"body, inner and outer radius",338 and 439,mm,chosen,dense/layout.py
+gradient coil,"strongest gradient, each axis",40,mT/m,computed,analysis/gradient/gradient.json
+shim trays,number x pockets,24 x 15,,chosen,analysis/params.py
+shim trays,radius of their middle,388.5,mm,chosen,analysis/params.py
+shim trays,deepest steel in a pocket,10,mm,chosen,analysis/params.py
+shim trays,steel leaf,0.102,mm,chosen,analysis/params.py
+shim trays,"steel leaf, width x length",50 x 60,mm,chosen,analysis/params.py
+radio coil,radius,310,mm,chosen,analysis/params.py
+radio coil,rungs,16,,chosen,dense/layout.py
+radio coil,radius of its shield,330,mm,chosen,analysis/params.py
+radio coil,frequency,63.87,MHz,computed,analysis/rf/rf.json
+result,how far a coil may sit from its place (one sigma),0.15,mm,assumed,tolerances/mc.json
+result,"unevenness as designed, 45 cm sphere, peak to peak",7.833,ppm,computed,analysis/magnet/magnet.json
+result,"unevenness as put together, median of 4000 simulated magnets",555.1,ppm,computed,tolerances/mc.json
+result,"unevenness after steel shims, median build",8.817,ppm,computed,tolerances/mc.json
+result,steel used for it,8.111,kg,computed,tolerances/mc.json
+result,energy in the field,3.373,MJ,computed,analysis/magnet/magnet.json
+result,"5 gauss line, sideways",2.477,m,computed,analysis/magnet/magnet.json
+result,"5 gauss line, along the bore",3.825,m,computed,analysis/magnet/magnet.json
+result,"hottest wire in a quench, heaters working",82.4,K,computed,analysis/quench/quench.json
+result,"hottest wire in a quench, all heaters dead, worst start (S0)",283.8,K,computed,analysis/quench/quench.json
+result,heat reaching the helium,1.38,W,"computed, some items assumed",analysis/cryo/heat.json
+result,cooling to spare,0.184,W,"computed, some items assumed",analysis/cryo/heat.json

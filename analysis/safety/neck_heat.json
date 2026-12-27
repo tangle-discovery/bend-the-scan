@@ -1,0 +1,67 @@
+{
+ "what": "What the second helium neck costs in heat: analysis/cryo/heat.py run again with other necks. -> neck_heat.json. About a minute. A study behind a choice; the machine's own numbers are in heat.json.",
+ "cls": "computed with analysis/cryo/heat.py",
+ "options": {
+  "one_DN150_cold_part_0p20": {
+   "n": 1,
+   "id": 0.15,
+   "L2": 0.2,
+   "waves": 20,
+   "heat_4K_W": 1.366,
+   "heat_50K_W": 35.76,
+   "shield_K": 51.86,
+   "margin_W": 0.2071,
+   "margin_ratio": 1.152,
+   "ratio_20_pct_worn": 0.9212,
+   "boil_off_cooler_stopped_L_day": 112.5,
+   "sealed_hours_to_1p31_bar": 33.67
+  },
+  "two_DN125_cold_part_0p20": {
+   "n": 2,
+   "id": 0.125,
+   "L2": 0.2,
+   "waves": 20,
+   "heat_4K_W": 1.534,
+   "heat_50K_W": 37.57,
+   "shield_K": 53.21,
+   "margin_W": 0.03399,
+   "margin_ratio": 1.022,
+   "ratio_20_pct_worn": 0.8177,
+   "boil_off_cooler_stopped_L_day": 118.8,
+   "sealed_hours_to_1p31_bar": 31.33
+  },
+  "two_DN125_cold_part_0p35": {
+   "n": 2,
+   "id": 0.125,
+   "L2": 0.35,
+   "waves": 36,
+   "heat_4K_W": 1.384,
+   "heat_50K_W": 37.58,
+   "shield_K": 52.98,
+   "margin_W": 0.1842,
+   "margin_ratio": 1.133,
+   "ratio_20_pct_worn": 0.9064,
+   "boil_off_cooler_stopped_L_day": 114.5,
+   "sealed_hours_to_1p31_bar": 33.33
+  },
+  "one_DN125_cold_part_0p35": {
+   "n": 1,
+   "id": 0.125,
+   "L2": 0.35,
+   "waves": 36,
+   "heat_4K_W": 1.218,
+   "heat_50K_W": 34.92,
+   "shield_K": 51.14,
+   "margin_W": 0.3577,
+   "margin_ratio": 1.294,
+   "ratio_20_pct_worn": 1.035,
+   "boil_off_cooler_stopped_L_day": 107.2,
+   "sealed_hours_to_1p31_bar": 35.83
+  }
+ },
+ "drawn": "two_DN125_cold_part_0p35",
+ "not_chosen": {
+  "disc on the cold head sleeve": "the first stage ring fills the sleeve: 72 mm in a 75 mm bore (cad/layout.py), a 42 mm hole at best",
+  "vacuum inside the second neck": "no gas, so nothing to freeze, but no proven product found for a burst disc at 4 K"
+ }
+}

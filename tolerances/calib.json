@@ -1,0 +1,117 @@
+{
+ "sigma_mm_from_harmonics_without_Z2": 0.04603812532590296,
+ "published_bare_ppm_pp_13cm": 96.32,
+ "nominal_table_ppm_pp": 10.609858256627192,
+ "sigma_mm_median": 0.14461520363712346,
+ "sigma_mm_90pct_interval": [
+  0.07915000000000001,
+  0.3053691275167785
+ ],
+ "percentiles_by_sigma_mm": {
+  "0.05": [
+   23.874632872137436,
+   39.533239455962025,
+   63.101487467735176,
+   1.0
+  ],
+  "0.075": [
+   30.82969433086556,
+   54.24364481037178,
+   90.23001924611275,
+   0.97075
+  ],
+  "0.1": [
+   37.83763483203372,
+   69.32738587515874,
+   117.42072445177381,
+   0.84575
+  ],
+  "0.15": [
+   52.077743231026204,
+   99.57785199920127,
+   172.02088903655383,
+   0.465
+  ],
+  "0.2": [
+   66.32580605468074,
+   130.08994927348007,
+   226.9222512615158,
+   0.2245
+  ],
+  "0.25": [
+   80.89977107990015,
+   160.8425080602667,
+   281.9295576854532,
+   0.10325
+  ],
+  "0.3": [
+   95.8661394266796,
+   192.04682082922187,
+   337.39095765538826,
+   0.052
+  ],
+  "0.4": [
+   125.50268455329848,
+   254.37781740980395,
+   448.4519133163545,
+   0.01475
+  ],
+  "0.5": [
+   155.4130228606525,
+   316.324672268447,
+   559.8525174986514,
+   0.005
+  ],
+  "0.7": [
+   215.08297967237473,
+   441.4372768412353,
+   782.71347006127,
+   0.00075
+  ],
+  "1.0": [
+   306.8151733563729,
+   629.217415992523,
+   1119.7985017117626,
+   0.0
+  ]
+ },
+ "harmonics_ppm_at_65mm": {
+  "Z1": {
+   "corrected_by_measured_shim_current": 18.47,
+   "model_1sd": 35.86
+  },
+  "X": {
+   "corrected_by_measured_shim_current": 4.38,
+   "model_1sd": 22.77
+  },
+  "Y": {
+   "corrected_by_measured_shim_current": 7.39,
+   "model_1sd": 22.77
+  },
+  "Z2": {
+   "corrected_by_measured_shim_current": 45.85,
+   "model_1sd": 11.61
+  },
+  "ZX": {
+   "corrected_by_measured_shim_current": 3.68,
+   "model_1sd": 8.69
+  },
+  "ZY": {
+   "corrected_by_measured_shim_current": 0.98,
+   "model_1sd": 8.69
+  },
+  "X2Y2": {
+   "corrected_by_measured_shim_current": 0.53,
+   "model_1sd": 0.0
+  },
+  "XY": {
+   "corrected_by_measured_shim_current": 3.95,
+   "model_1sd": 0.0
+  },
+  "Z3": {
+   "corrected_by_measured_shim_current": 0.33,
+   "model_1sd": 3.68
+  }
+ },
+ "note": "one magnet, one number: the interval is wide. Harmonic normalisation of the shim coils is taken as printed (T/m^n times 65 mm^n), Cartesian forms differ from Schmidt by factors up to 1.7. X2-Y2 and XY need ovality, which this model leaves out."
+}

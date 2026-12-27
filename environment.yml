@@ -1,0 +1,30 @@
+# Everything remix.py needs, from a clean machine:   conda env create -f environment.yml   (or mamba / micromamba)
+# Tested on Linux x86-64. FEniCSx has no Windows build: use WSL there.
+name: mri
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - numba
+  - matplotlib
+  - contourpy
+  - shapely
+  - trimesh
+  - gmsh
+  - python-gmsh
+  - calculix          # ccx, the stress solver
+  - nodejs=22         # builds the page
+  - libgl             # the CAD kernel links to these even without a screen
+  - libegl
+  - xorg-libx11
+  - xorg-libxrender
+  - xorg-libxi
+  - xorg-libsm
+  - pip
+  - pip:
+      - build123d==0.13.0
+      - CoolProp==8.1.0
+      - finufft==2.6.0
+  - fenics-dolfinx    # second code for field and stress
+  - petsc4py

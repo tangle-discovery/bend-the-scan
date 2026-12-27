@@ -1,0 +1,333 @@
+{
+ "what": "Is the shim tray strong enough for 15 mm of steel, or for the 10 mm it was drawn for? In place, and pulled out while the magnet is on.",
+ "first": "The tray as drawn, with 10 mm of steel, is strong enough in its slot. It is not strong enough to be pulled out with the magnet on: halfway out it is at 117 MPa against a strength of 120, no margin at all. With 15 mm it is 147, past it.",
+ "verdict": "By our sums the tray as drawn can hold 15 mm of steel with the magnet on, but no tray, not even one with 10 mm, may be moved before the magnet is ramped down: pulled halfway out in the field, it is at its breaking point.",
+ "fits_as_drawn": {
+  "ok": true,
+  "floor_mm": 3.0,
+  "open_depth_mm": 19.0,
+  "left_above_15_mm_of_steel_mm": 4.0,
+  "side_wall_mm": 3.5,
+  "rib_between_pockets_mm": 14.0,
+  "note": "The drawing has a 3 mm floor and a pocket 19 mm deep, not 3.5 mm above and below. The outside of the tray does not change, so the 1 mm of play in the slot stays. No screw goes through the steel, so none gets too short"
+ },
+ "not_drawn": [
+  "the lid (parts.csv says snap lid)",
+  "a filler for the 4 mm above the steel: without it a stack can jump, since the pull is outwards in some pockets and inwards in others",
+  "the size of the end screw: it must hold 302 N with 15 mm, 196 with 10; ask for three times that",
+  "where the three lengths are glued: a third of the length falls in the middle of a pocket, on the thin U. Glue them on a rib"
+ ],
+ "material": {
+  "strength_MPa": 120.0,
+  "long_load_MPa": 40.0,
+  "E_GPa": 6.6,
+  "glue_MPa": 10.0,
+  "friction": 0.3,
+  "strength_from": "published: 120 to 130 MPa at break, stiffness 6.6 to 7.2 GPa, for three makers' grades with 30 % glass after taking up water (BASF Ultramid A3EG6, A3EG6 EQ, DuPont Zytel 70G30HSLR); read in a search listing, sheets not opened. parts.csv names no grade and no glass share: 30 % is assumed",
+  "assumed": [
+   "long_load_MPa",
+   "glue_MPa",
+   "friction"
+  ]
+ },
+ "marks": {
+  "published": "material strength and stiffness; steel saturation as in params.py",
+  "computed": "all forces, stresses, bends, energies, watts",
+  "assumed": "long load limit, glue, friction, 2 mm lid, 30 % glass, resistance of the steel, one steady tone for the heat"
+ },
+ "section_of_the_tray": {
+  "area_mm2": 307.0,
+  "I_mm4": 13300.0,
+  "Z_mm3": 842.0,
+  "tray_kg": 1.24
+ },
+ "steel_felt_against_itself": {
+  "10_mm": 0.127,
+  "15_mm": 0.164
+ },
+ "mm10": {
+  "steel_kg": {
+   "pocket": 0.23,
+   "tray": 3.44
+  },
+  "field_at_the_stacks_T": [
+   1.5,
+   1.5,
+   1.49,
+   1.5,
+   1.52,
+   1.45,
+   1.4,
+   1.62
+  ],
+  "per_pocket_N": {
+   "z_m": [
+    0.0,
+    0.075,
+    0.15,
+    0.225,
+    0.3,
+    0.375,
+    0.45,
+    0.525
+   ],
+   "along_from_the_magnet": [
+    1.07e-13,
+    1.52,
+    -6.99,
+    19.9,
+    -16.6,
+    -62.4,
+    39.9,
+    216.0
+   ],
+   "outwards_from_the_magnet": [
+    -5.21,
+    5.95,
+    -7.42,
+    0.476,
+    33.6,
+    -31.1,
+    -116.0,
+    -19.2
+   ],
+   "along_from_the_neighbours_full_tray": [
+    -2.52e-14,
+    -0.0295,
+    -0.0711,
+    -0.148,
+    -0.332,
+    -0.927,
+    -4.23,
+    -106.0
+   ],
+   "worst_along_one_neighbour_empty": 216.0,
+   "worst_pocket_z_m": 0.525,
+   "weight": 2.25
+  },
+  "full_tray_N": {
+   "along": 2.27e-13,
+   "outwards_sum": -274.0,
+   "outwards_sum_of_sizes": 434.0,
+   "worst_along_if_unevenly_filled": 196.0,
+   "how_filled": "outer five on one side"
+  },
+  "in_place": {
+   "most_outwards_on_the_lid_N": 102.0,
+   "most_inwards_on_the_floor_N": 117.0,
+   "lid_MPa": 16.0,
+   "lid_note": "2 mm lid, free at the edges, assumed: no lid is drawn",
+   "floor_MPa": 4.15,
+   "shear_beside_a_pocket_MPa": 1.05,
+   "lengthwise_worst_fill_MPa": 0.64,
+   "tray_largest_MPa": 4.15,
+   "tray_factor_on_long_load": 9.65,
+   "lid_factor_on_long_load": 2.5,
+   "glue_factor": 15.6
+  },
+  "end_screw_taken_out_magnet_on": {
+   "along_N": 196.0,
+   "rubbing_holds_N": 67.3,
+   "fill": "outer five pockets on one side"
+  },
+  "check_by_charge": {
+   "what": "pocket at 0.525 m: pull along the bore from the field on its two end faces, magnetised straight along the bore",
+   "N": 216.0,
+   "here_N": 216.0
+  },
+  "push_to_slide_N": {
+   "magnet_off": 13.8,
+   "magnet_on_before_it_moves": 130.0
+  },
+  "pulled_out_magnet_on": {
+   "hand_check_half_out_pull_N": 894.0,
+   "glue_line_MPa_half_out": 32.0,
+   "glue_line_passes_its_strength_at_m_out": 0.469,
+   "half_out": {
+    "out_m": 0.695,
+    "pull_back_in_N": 905.0,
+    "magnet_moment_Nm": -91.5,
+    "weight_moment_Nm": 6.74,
+    "stress_MPa": 117.0,
+    "sag_if_it_held_mm": 98.2,
+    "radial_on_the_part_outside_N": -284.0,
+    "rub_N": 381.0
+   },
+   "half_out_factor_on_strength": 1.03,
+   "largest_pull_back_in_N": 1280.0,
+   "at_m": 1.2,
+   "largest_stress_MPa": 167.0,
+   "stress_passes_strength_at_m_out": 0.765,
+   "half_of_strength_at_m_out": 0.469,
+   "energy_if_let_go_fully_out_J": 961.0,
+   "speed_if_nothing_rubs_m_s": 20.3
+  },
+  "pulled_out_magnet_off": {
+   "half_out_MPa": 8.0,
+   "factor": 15.0,
+   "fully_out_held_at_the_slot_MPa": 37.6
+  }
+ },
+ "mm15": {
+  "steel_kg": {
+   "pocket": 0.344,
+   "tray": 5.16
+  },
+  "field_at_the_stacks_T": [
+   1.5,
+   1.5,
+   1.49,
+   1.5,
+   1.52,
+   1.44,
+   1.39,
+   1.62
+  ],
+  "per_pocket_N": {
+   "z_m": [
+    0.0,
+    0.075,
+    0.15,
+    0.225,
+    0.3,
+    0.375,
+    0.45,
+    0.525
+   ],
+   "along_from_the_magnet": [
+    -4.56e-14,
+    2.63,
+    -11.7,
+    32.1,
+    -25.1,
+    -99.5,
+    59.5,
+    335.0
+   ],
+   "outwards_from_the_magnet": [
+    -8.64,
+    9.78,
+    -11.9,
+    0.0753,
+    53.9,
+    -46.6,
+    -182.0,
+    -30.9
+   ],
+   "along_from_the_neighbours_full_tray": [
+    7.76e-15,
+    -0.0665,
+    -0.161,
+    -0.335,
+    -0.751,
+    -2.1,
+    -9.56,
+    -219.0
+   ],
+   "worst_along_one_neighbour_empty": 335.0,
+   "worst_pocket_z_m": 0.525,
+   "weight": 3.38
+  },
+  "full_tray_N": {
+   "along": 3.98e-13,
+   "outwards_sum": -425.0,
+   "outwards_sum_of_sizes": 680.0,
+   "worst_along_if_unevenly_filled": 302.0,
+   "how_filled": "outer five on one side"
+  },
+  "in_place": {
+   "most_outwards_on_the_lid_N": 158.0,
+   "most_inwards_on_the_floor_N": 184.0,
+   "lid_MPa": 24.7,
+   "lid_note": "2 mm lid, free at the edges, assumed: no lid is drawn",
+   "floor_MPa": 6.5,
+   "shear_beside_a_pocket_MPa": 1.64,
+   "lengthwise_worst_fill_MPa": 0.985,
+   "tray_largest_MPa": 6.5,
+   "tray_factor_on_long_load": 6.15,
+   "lid_factor_on_long_load": 1.62,
+   "glue_factor": 10.2
+  },
+  "end_screw_taken_out_magnet_on": {
+   "along_N": 302.0,
+   "rubbing_holds_N": 103.0,
+   "fill": "outer five pockets on one side"
+  },
+  "check_by_charge": {
+   "what": "pocket at 0.525 m: pull along the bore from the field on its two end faces, magnetised straight along the bore",
+   "N": 335.0,
+   "here_N": 335.0
+  },
+  "push_to_slide_N": {
+   "magnet_off": 18.9,
+   "magnet_on_before_it_moves": 204.0
+  },
+  "pulled_out_magnet_on": {
+   "hand_check_half_out_pull_N": 1340.0,
+   "glue_line_MPa_half_out": 38.5,
+   "glue_line_passes_its_strength_at_m_out": 0.469,
+   "half_out": {
+    "out_m": 0.695,
+    "pull_back_in_N": 1340.0,
+    "magnet_moment_Nm": -115.0,
+    "weight_moment_Nm": 9.06,
+    "stress_MPa": 147.0,
+    "sag_if_it_held_mm": 121.0,
+    "radial_on_the_part_outside_N": -341.0,
+    "rub_N": 572.0
+   },
+   "half_out_factor_on_strength": 0.818,
+   "largest_pull_back_in_N": 1910.0,
+   "at_m": 1.2,
+   "largest_stress_MPa": 214.0,
+   "stress_passes_strength_at_m_out": 0.591,
+   "half_of_strength_at_m_out": 0.434,
+   "energy_if_let_go_fully_out_J": 1430.0,
+   "speed_if_nothing_rubs_m_s": 21.1
+  },
+  "pulled_out_magnet_off": {
+   "half_out_MPa": 10.8,
+   "factor": 11.2,
+   "fully_out_held_at_the_slot_MPa": 51.5
+  }
+ },
+ "heat": {
+  "X": {
+   "through_the_leaf_rms_mT_worst": 5.01,
+   "mean_square_root_mT": 1.95,
+   "mm10_W_worst_pocket_at_500_Hz": 1.65,
+   "mm10_W_worst_pocket_at_1000_Hz": 5.01,
+   "mm15_W_worst_pocket_at_500_Hz": 2.26,
+   "mm15_W_worst_pocket_at_1000_Hz": 5.94
+  },
+  "Y": {
+   "through_the_leaf_rms_mT_worst": 6.7,
+   "mean_square_root_mT": 2.58,
+   "mm10_W_worst_pocket_at_500_Hz": 2.94,
+   "mm10_W_worst_pocket_at_1000_Hz": 8.96,
+   "mm15_W_worst_pocket_at_500_Hz": 4.04,
+   "mm15_W_worst_pocket_at_1000_Hz": 10.6
+  },
+  "Z": {
+   "through_the_leaf_rms_mT_worst": 2.67,
+   "mean_square_root_mT": 1.63,
+   "mm10_W_worst_pocket_at_500_Hz": 0.467,
+   "mm10_W_worst_pocket_at_1000_Hz": 1.42,
+   "mm15_W_worst_pocket_at_500_Hz": 0.64,
+   "mm15_W_worst_pocket_at_1000_Hz": 1.68
+  },
+  "cls": "rough: rated rms current as one steady tone; resistance of the steel 0.48 micro-ohm m from memory",
+  "kelvin_per_watt": 9.74,
+  "path": "through 3 mm of floor and 0.5 mm of air to the water-cooled wall, one side only",
+  "reading": "Rough, and open for 10 mm already. At the rated current all the time, the worst pocket takes 3 W at 500 Hz and 9 at 1000 with 10 mm, 4 and 11 with 15 mm, at about 10 kelvin for each watt. 15 mm adds a fifth to a third; it does not decide between the two. Warm steel moves the field about 0.7 ppm a kelvin when the trays hold 49 kg (analysis/edge/RESULT.md)"
+ },
+ "not_done": [
+  "the neighbouring trays: they pull a stack sideways, not counted",
+  "the pull that grows as a tray bends towards the axis: makes the pulled-out case worse",
+  "weaker nylon across the flow of the glass in the mould: makes it worse",
+  "shaking of the steel by the gradients, and fatigue",
+  "anything that would catch a bending tray: when the trays go in, the patient tube is not there yet (build.json, shim before rf_in)",
+  "the finer grid (--fine) moves no force or stress by more than 1 %"
+ ],
+ "seconds": 13
+}

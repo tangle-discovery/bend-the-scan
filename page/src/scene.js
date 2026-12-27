@@ -1,0 +1,94 @@
+import BODY from './body.json';
+import * as THREE from 'three';
+import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
+const b64=(s,T)=>{ const b=atob(s),u=new Uint8Array(b.length); for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i); return new T(u.buffer); };
+import { toCreasedNormals } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
+// the steel that holds the coils to each other, and the parts that carry their weight to the floor (ids from cad/layout.py)
+export const STEEL=/^(former_main|web_[pm]|tie_bars|s1_bobbin_[pm]|s0_bobbin|s0_saddles|keeper_[pm])$/, WEIGHT=/^(he_end_[pm]|he_shell|he_lugs|straps|strap_rods|strap_ports|vac_shell|feet|pads)$/;
+const WHOLE=/^(bridge|tabletop|pedestal|feet|pads)$/; // these stand on the floor by themselves
+export class Machine {
+  constructor(canvas, D){
+    this.D=D; const R=this.R=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true,powerPreference:'high-performance'});
+    this.pr=Math.min(devicePixelRatio||1, innerWidth<700?1.75:2); this.cost=0; this.fr=0; this.lastT=0; R.setPixelRatio(this.pr); R.toneMapping=THREE.NoToneMapping;
+    this.scene=new THREE.Scene(); this.scene.add(new THREE.HemisphereLight(0xdbe9ff,0x40506a,1.35));
+    this.cam=new THREE.PerspectiveCamera(32,1,.05,60); this.cam.position.set(3.6,1.5,4.6);
+    const key=new THREE.DirectionalLight(0xfff0dd,2.1); key.position.set(4,6,5); const rim=new THREE.DirectionalLight(0x86b4ff,1.3); rim.position.set(-5,1,-3); this.scene.add(key,rim);
+    this.ctl=new OrbitControls(this.cam,canvas); this.ctl.enableDamping=true; this.ctl.minDistance=.25; this.ctl.maxDistance=16; this.ctl.target.set(0,-.1,0); this.ctl.enablePan=true; this.ctl.addEventListener('start',()=>{this.dist=0;this.fl=null;});
+    this.uCut={value:new THREE.Vector2(0,0)};                    // start angle, opening angle (radians)
+    this.parts=new Map(); this.root=new THREE.Group(); this.scene.add(this.root);
+    this.build(); this.ray=new THREE.Raycaster();
+    new ResizeObserver(()=>this.size()).observe(canvas); this.size();
+  }
+  size(){ const e=this.R.domElement,w=e.clientWidth,h=e.clientHeight; if(!w||!h)return; const k=[w,h,this.pr].join(); if(k!==this.sz){ this.sz=k; this.R.setSize(w,h,false); this.lastT=0; } // resizing wipes the canvas: only when it really changed, and then draw at once
+     this.cam.aspect=w/h; this.cam.fov=this.fov||32; if(this.shift&&w>h)this.cam.setViewOffset(w,h,-this.shift*w,0,w,h); else this.cam.clearViewOffset(); this.cam.updateProjectionMatrix(); this.dirty=true; }
+  mat(p,o={}){ const metal=/steel|alumin|copper|coil/i.test((p.material||'')+p.id); const m=new THREE.MeshPhongMaterial({color:p.color||'#b9c2c4',shininess:metal?45:12,specular:metal?0x3a3a3a:0x111111,side:THREE.DoubleSide,...o});
+    m.emissive=new THREE.Color(0); return m; }
+  cutMat(m){ // world-angle wedge discard for swept or meshed parts that are not rebuilt
+    m.onBeforeCompile=s=>{ s.uniforms.uCut=this.uCut; s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 vLoc;').replace('#include <begin_vertex>','#include <begin_vertex>\nvec4 q4=vec4(position,1.);\n#ifdef USE_INSTANCING\nq4=instanceMatrix*q4;\n#endif\nvLoc=q4.xyz;');
+      s.fragmentShader=s.fragmentShader.replace('#include <common>','#include <common>\nvarying vec3 vLoc; uniform vec2 uCut;').replace('#include <clipping_planes_fragment>','#include <clipping_planes_fragment>\n{ float a=mod(atan(vLoc.y,vLoc.x)-uCut.x,6.2831853); if(uCut.y>0. && a<uCut.y) discard; }'); }; return m; }
+  turnTexture(){ const c=document.createElement('canvas'); c.width=c.height=64; const g=c.getContext('2d'); g.fillStyle='#e9d9b0'; g.fillRect(0,0,64,64); g.fillStyle='#b8622f'; g.fillRect(3,4,58,56); g.fillStyle='#d98a55'; g.fillRect(5,6,54,8);
+    g.fillStyle='#44525c'; for(const [x,y] of[[24,26],[32,26],[40,26],[24,34],[32,34],[40,34],[24,42],[32,42],[40,42]]){ g.beginPath(); g.arc(x,y,3.2,0,7); g.fill(); }
+    const t=new THREE.CanvasTexture(c); t.wrapS=t.wrapT=THREE.RepeatWrapping; t.colorSpace=THREE.SRGBColorSpace; t.anisotropy=1; // the turn pattern is far finer along than across: anisotropic filtering would let it shimmer
+     return t; }
+  revolve(polys,uv){ // polys: [[r,z]...] ; swept from uCut.x+uCut.y round to uCut.x, with flat end caps
+    const pos=[],nor=[],uvs=[],idx=[]; const a0=this.uCut.value.x+this.uCut.value.y, A=2*Math.PI-this.uCut.value.y, n=Math.max(8,Math.round(96*A/6.283)); let v=0;
+    for(let P of polys){ let ar=0; for(let i=0;i<P.length;i++){const a=P[i],b=P[(i+1)%P.length]; ar+=a[0]*b[1]-b[0]*a[1];} if(ar<0)P=P.slice().reverse();
+      for(let i=0;i<P.length;i++){ const a=P[i],b=P[(i+1)%P.length],dr=b[0]-a[0],dz=b[1]-a[1],L=Math.hypot(dr,dz)||1; if(L<1e-7)continue; const nr=dz/L,nz=-dr/L;
+        for(let k=0;k<=n;k++){ const t=a0+A*k/n,c=Math.cos(t),s=Math.sin(t); for(const p of[a,b]){ pos.push(p[0]*c,p[0]*s,p[1]); nor.push(nr*c,nr*s,nz); uvs.push(uv?uv(p)[0]:0, uv?.5:0); } if(k<n){ const q=v+2*k; idx.push(q,q+2,q+1,q+1,q+2,q+3);} } v+=2*(n+1); }
+      if(this.uCut.value.y>0){ const tri=THREE.ShapeUtils.triangulateShape(P.map(p=>new THREE.Vector2(p[0],p[1])),[]);
+        for(const [t,sg] of[[a0,1],[a0+A,-1]]){ const c=Math.cos(t),s=Math.sin(t); for(const p of P){ pos.push(p[0]*c,p[0]*s,p[1]); nor.push(sg*s,-sg*c,0); const w=uv?uv(p):[0,0]; uvs.push(...w);} for(const f of tri) idx.push(v+f[0],v+f[1],v+f[2]); v+=P.length; } } }
+    const g=new THREE.BufferGeometry(); g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3)); g.setAttribute('normal',new THREE.Float32BufferAttribute(nor,3)); g.setAttribute('uv',new THREE.Float32BufferAttribute(uvs,2)); g.setIndex(idx); return g; }
+  capLines(polys){ const p=[]; if(this.uCut.value.y>0) for(const t of[this.uCut.value.x,this.uCut.value.x+this.uCut.value.y]){ const c=Math.cos(t),s=Math.sin(t); for(const P of polys) for(let i=0;i<P.length;i++) for(const q of[P[i],P[(i+1)%P.length]]) p.push(q[0]*c,q[0]*s,q[1]); }
+    return new THREE.BufferGeometry().setAttribute('position',new THREE.Float32BufferAttribute(p,3)); }
+  add(p,obj){ obj.userData.id=p.id; obj.traverse(o=>o.userData.id=p.id); this.root.add(obj); const e=this.parts.get(p.id)||{p,objs:[],vis:1,off:new THREE.Vector3(),ex:new THREE.Vector3(...(p.explode||[0,0,0]))}; e.objs.push(obj); this.parts.set(p.id,e); return e; }
+  build(){ const D=this.D, tt=this.turnTexture(); this.lineMat=new THREE.LineBasicMaterial({color:0x05090f,transparent:true,opacity:.6});
+    for(const p of D.model.parts){ if(p.revolve||p.revolves){ const polys=p.revolves||[p.revolve]; const m=new THREE.Mesh(new THREE.BufferGeometry(),this.mat(p,p.opacity?{transparent:true,opacity:p.opacity}:{})); const l=new THREE.LineSegments(new THREE.BufferGeometry(),this.lineMat); const g=new THREE.Group(); g.add(m,l); const e=this.add(p,g); e.polys=polys; e.mesh=m; e.line=l; }
+      else if(p.mesh){ const q=b64(p.mesh.pos,Int16Array),f=new Float32Array(q.length),o=p.mesh.offset||[0,0,0],s=p.mesh.scale; for(let i=0;i<q.length;i++) f[i]=q[i]*(Array.isArray(s)?s[i%3]:s)+o[i%3]; let g=new THREE.BufferGeometry(); g.setAttribute('position',new THREE.BufferAttribute(f,3)); g.setIndex(new THREE.BufferAttribute(b64(p.mesh.idx,p.mesh.idx_type==='u32'?Uint32Array:Uint16Array),1)); g=toCreasedNormals(g,.6);
+        const m=this.mat(p); if(!WHOLE.test(p.id)) this.cutMat(m); /* one rule: the cut takes everything in its way, or what is left hangs in empty air */ let obj; if(p.instances){ obj=new THREE.InstancedMesh(g,m,p.instances.length); p.instances.forEach((a,i)=>obj.setMatrixAt(i,new THREE.Matrix4().fromArray(a))); obj.frustumCulled=false; } else obj=new THREE.Mesh(g,m); const e=this.add(p,obj); e.mesh=obj; } }
+    // coils: true turn count on the cut face
+    this.coils=[]; for(const c of D.coils){ const id='coil_'+c.name.replace('+','p').replace('-','m'), pa=D.partInfo[id]||{}; const p={id,name:pa.name||'Coil '+c.name,group:'magnet',color:'#c77a4a',explode:[0,0,0],build_step:pa.build_step};
+      const m=new THREE.Mesh(new THREE.BufferGeometry(),new THREE.MeshPhongMaterial({map:tt,shininess:30,specular:0x222222,side:THREE.DoubleSide,emissive:0})); const l=new THREE.LineSegments(new THREE.BufferGeometry(),this.lineMat), g=new THREE.Group(); g.add(m,l); const e=this.add(p,g); e.mesh=m; e.line=l; e.coil=c;
+      const s=3e-4; e.polys=[[[c.r1+s,c.z1+s],[c.r2-s,c.z1+s],[c.r2-s,c.z2-s],[c.r1+s,c.z2-s]]]; // drawn 0.3 mm shy of the insulation so the two never fight for a pixel
+      e.uv=q=>[(q[1]-c.z1)/D.pitch[0],(q[0]-c.r1)/D.pitch[1]]; this.coils.push(e); }
+    // gradient traces as ribbons lying on their cylinders
+    this.grad={}; for(const [ax,col] of[['X','#c2392b'],['Y','#2f8f4e'],['Z','#2a62c9']]) for(const kind of['primary','shield']){ const L=D.patterns[ax]?.[kind]; if(!L)continue; const w=ax==='Z'?.0035:.0028,pos=[],nor=[],idx=[]; let v=0;
+      for(const pl of L){ for(let i=0;i<pl.length;i++){ const a=pl[Math.max(0,i-1)],b=pl[Math.min(pl.length-1,i+1)],p=pl[i],r=Math.hypot(p[0],p[1])||1,n=[p[0]/r,p[1]/r,0]; let t=[b[0]-a[0],b[1]-a[1],b[2]-a[2]]; const s=[n[1]*t[2],-n[0]*t[2],n[0]*t[1]-n[1]*t[0]],q=Math.hypot(...s)||1; for(const h of[-w,w]){ pos.push(p[0]+s[0]/q*h,p[1]+s[1]/q*h,p[2]+s[2]/q*h); nor.push(...n);} if(i){ idx.push(v-2,v-1,v,v,v-1,v+1);} v+=2; } }
+      const g=new THREE.BufferGeometry(); g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3)); g.setAttribute('normal',new THREE.Float32BufferAttribute(nor,3)); g.setIndex(idx); const m=this.cutMat(new THREE.MeshPhongMaterial({color:col,side:THREE.DoubleSide})); m.emissive=new THREE.Color(col); m.emissiveIntensity=0; const o=new THREE.Mesh(g,m); o.frustumCulled=false;
+      const id='grad_'+ax,pa=D.partInfo[id]||{}; const e=this.add({id,name:pa.name||'Gradient '+ax,group:'gradient',color:col,explode:[0,0,{X:2.3,Y:2.9,Z:3.5}[ax]],build_step:pa.build_step},o); (this.grad[ax]=this.grad[ax]||[]).push(m); e.mesh=o; }
+    // the slice, with its live texture
+    this.sliceCanvas=document.createElement('canvas'); this.sliceCanvas.width=this.sliceCanvas.height=256; this.sliceTex=new THREE.CanvasTexture(this.sliceCanvas); this.sliceSign=1; this.sliceTex.colorSpace=THREE.SRGBColorSpace; this.slice=new THREE.Mesh(new THREE.PlaneGeometry(1,1,48,48),new THREE.MeshBasicMaterial({map:this.sliceTex,side:THREE.DoubleSide,transparent:true,alphaTest:.02,toneMapped:false})); this.root.add(this.slice);
+    this.fieldGroup=new THREE.Group(); this.root.add(this.fieldGroup); this.stray=new THREE.LineSegments(new THREE.BufferGeometry(),new THREE.LineBasicMaterial({color:0xff5a47})); this.root.add(this.stray); this.stray.visible=false; this.stray.frustumCulled=false;
+    // a glass outline of the vessel, for scale
+    const V=D.vessel; const pr=[[V.r1,-V.L/2],[V.r2-.04,-V.L/2],[V.r2,-V.L/2+.04],[V.r2,V.L/2-.04],[V.r2-.04,V.L/2],[V.r1,V.L/2],[V.r1,-V.L/2]].map(p=>new THREE.Vector2(p[0],p[1])); const lg=new THREE.LatheGeometry(pr,120); lg.rotateX(Math.PI/2);
+    this.ghost=new THREE.Mesh(lg,new THREE.ShaderMaterial({transparent:true,depthWrite:false,side:THREE.DoubleSide,blending:THREE.CustomBlending,blendSrc:THREE.OneFactor,blendDst:THREE.OneFactor,blendSrcAlpha:THREE.ZeroFactor,blendDstAlpha:THREE.OneFactor,uniforms:{a:{value:.5}},vertexShader:'varying vec3 n,v; void main(){ vec4 p=modelViewMatrix*vec4(position,1.); n=normalize(normalMatrix*normal); v=normalize(-p.xyz); gl_Position=projectionMatrix*p; }',fragmentShader:'varying vec3 n,v; uniform float a; void main(){ float f=pow(1.-abs(dot(normalize(n),normalize(v))),3.); gl_FragColor=vec4(vec3(.36,.6,.95)*f*a,1.); }'})); this.ghost.raycast=()=>{}; this.root.add(this.ghost);
+    // a person, 1.75 m, for scale. s=1 solid, 0 a glass outline round the glowing slice
+    { const q=b64(BODY.v,Uint16Array),f=new Float32Array(q.length); for(let i=0;i<q.length;i++) f[i]=BODY.lo[i%3]+q[i]/65535*(BODY.hi[i%3]-BODY.lo[i%3]); const g=new THREE.BufferGeometry(); g.setAttribute('position',new THREE.BufferAttribute(f,3)); g.setIndex(new THREE.BufferAttribute(b64(BODY.f,Uint16Array),1)); g.computeVertexNormals();
+      const mk=(o,frag)=>new THREE.ShaderMaterial({...o,uniforms:this.bodyU=this.bodyU||{s:{value:1}},vertexShader:'varying vec3 n,v; void main(){ vec4 p=modelViewMatrix*vec4(position,1.); n=normalize(normalMatrix*normal); v=normalize(-p.xyz); gl_Position=projectionMatrix*p; }',fragmentShader:'varying vec3 n,v; uniform float s; void main(){ vec3 N=normalize(n); float f=1.-abs(dot(N,normalize(v)));'+frag+'}'});
+      const solid=new THREE.Mesh(g,mk({transparent:true},' float d=.5+.5*dot(N,normalize(vec3(.35,.8,.5))); gl_FragColor=vec4(mix(vec3(.16,.23,.34),vec3(.93,.90,.86),d*d)+f*f*vec3(.12,.2,.32),s);')), glass=new THREE.Mesh(g,mk({transparent:true,depthWrite:false,blending:THREE.CustomBlending,blendSrc:THREE.OneFactor,blendDst:THREE.OneFactor,blendSrcAlpha:THREE.ZeroFactor,blendDstAlpha:THREE.OneFactor},' gl_FragColor=vec4(vec3(.62,.78,1.)*(pow(f,2.4)*.62+.035)*(1.-s),1.);'));
+      this.person=new THREE.Group(); this.person.add(solid,glass); this.person.traverse(o=>o.raycast=()=>{}); this.bodySolid=solid; this.bodyGlass=glass; solid.renderOrder=1; glass.renderOrder=2; this.root.add(this.person); this.body(0); }
+    this.sliceGlow=null; this.uCut.value.set(0,0); this.setCut(-.35,0); }
+  /** what is on stage: 'coils' (rings, glass vessel, slice), 'grad' (adds gradient windings), 'full' (every part) */
+  body(s){ this.bodyU.s.value=s; this.bodySolid.visible=s>.01; this.bodyGlass.visible=s<.99; }
+  stage(m){ this.lastT=0; /* a new room is drawn at once, however slow the device */ for(const e of this.parts.values()){ const on=m==='full'||!!e.coil||(m==='coils'&&STEEL.test(e.p.id))||(m==='load'&&(STEEL.test(e.p.id)||WEIGHT.test(e.p.id)))||(m==='grad'&&e.p.id.startsWith('grad_')&&e.p.id!=='grad_body'&&e.p.id!=='grad_cool'&&e.p.id!=='grad_mounts')||(m==='quench'&&/neck_|burst|quench_pipe/.test(e.p.id)); for(const o of e.objs){ o.visible=on; o.position.set(0,0,0); } } this.ghost.visible=m!=='full'; }
+  /** screen position (px in the canvas) of a point */
+  px(x,y,z){ const v=new THREE.Vector3(x,y,z).project(this.cam),e=this.R.domElement; return [(v.x+1)/2*e.clientWidth+e.offsetLeft,(1-v.y)/2*e.clientHeight+e.offsetTop]; }
+  /** nearest coil to a finger, forgiving */
+  coilAt(px,py,max=46){ let best=null,bd=max; for(const e of this.coils){ const c=e.coil,o=e.objs[0].position,z=(c.z1+c.z2)/2+o.z,r=(c.r1+c.r2)/2; for(const zz of[c.z1+o.z,z,c.z2+o.z])for(let k=0;k<72;k++){ const t=k/72*6.2832,q=this.px(r*Math.cos(t)+o.x,r*Math.sin(t)+o.y,zz),d=Math.hypot(q[0]-px,q[1]-py)*(c.r1>.7?1.35:1); if(d<bd){bd=d;best=e;} } } return best; }
+  setCut(a,b,whole=false){ // whole: the coils stay complete rings while the steel round them is cut open
+    this.uCut.value.set(a,b); for(const e of this.parts.values()) if(e.polys){ this.uCut.value.set(a,whole&&e.coil?0:b); e.mesh.geometry.dispose(); e.mesh.geometry=this.revolve(e.polys,e.uv); e.line.geometry.dispose(); e.line.geometry=this.capLines(e.polys); } this.uCut.value.set(a,b); this.dirty=true; }
+  setSlice(view,fov,off){ const s=this.slice; s.scale.set(fov,fov,1); this.sliceSign=view==='axial'?1:-1; if(view==='axial'){ s.rotation.set(0,0,0); s.position.set(0,0,off);} else { s.setRotationFromMatrix(new THREE.Matrix4().makeBasis(new THREE.Vector3(0,1,0),new THREE.Vector3(0,0,-1),new THREE.Vector3(-1,0,0))); s.position.set(off,0,0);} }
+  /** the excited sheet: every vertex moved along the slice axis to where resonance really is */
+  bendSlice(f){ const p=this.slice.geometry.attributes.position; for(let i=0;i<p.count;i++) p.setZ(i,Math.max(-.12,Math.min(.12,f(p.getX(i),p.getY(i))))*this.sliceSign); p.needsUpdate=true; }
+  fieldLines(brz){ // integrate B in the r-z half plane, draw in three planes
+    const pos=[]; for(const r0 of[.06,.14,.22,.3,.38,.44]){ for(const dir of[1,-1]){ let r=r0,z=0,pr=r,pz=z; for(let i=0;i<520;i++){ const h=.02+.012*Math.min(6,Math.hypot(r,z)); let [a,b]=brz(r,z),m=Math.hypot(a,b); [a,b]=brz(r+a/m*h/2*dir,z+b/m*h/2*dir); m=Math.hypot(a,b); r+=a/m*h*dir; z+=b/m*h*dir; if(Math.abs(z)>4.5||r>3.6||r<0)break; for(const t of[0,1.0472,2.0944,3.1416,4.18879,5.23599]){ const c=Math.cos(t),s=Math.sin(t); pos.push(pr*c,pr*s,pz,r*c,r*s,z);} pr=r;pz=z; } } }
+    this.fieldGroup.clear(); const o=new THREE.LineSegments(new THREE.BufferGeometry().setAttribute('position',new THREE.Float32BufferAttribute(pos,3)),new THREE.LineBasicMaterial({color:0x7db4ff,transparent:true,opacity:.35,blending:THREE.AdditiveBlending,depthWrite:false})); o.frustumCulled=false; this.fieldGroup.add(o); }
+  pick(x,y){ this.ray.setFromCamera(new THREE.Vector2(x,y),this.cam); for(const h of this.ray.intersectObjects(this.root.children,true)){ const id=h.object.userData.id; if(!id||h.object.isLine)continue; let o=h.object,v=true; while(o){v=v&&o.visible;o=o.parent;} if(!v)continue; const e=this.parts.get(id);  const q=h.object.worldToLocal(h.point.clone()); if(!e.polys&&!WHOLE.test(e.p.id)){ let a=(Math.atan2(q.y,q.x)-this.uCut.value.x)%(2*Math.PI); if(a<0)a+=2*Math.PI; if(a<this.uCut.value.y)continue; } return id; } return null; }
+    select(id){ this.sel=id; this.dirty=true; }
+  opacity(e,o){ if(e.op===o)return; e.op=o; const m=e.mesh.material; m.transparent=o<1; m.opacity=o; m.depthWrite=o>.5; m.needsUpdate=true; if(e.line)e.line.visible=o>.5; }
+  render(){ // slow device: lower the resolution first, then draw the model less often; the scan itself never waits
+    const now=performance.now(); if(this.cost>70&&now-this.lastT<this.cost*2.5) return; if(this.lastT&&this.fr>12&&this.cost>45&&this.pr>.75){ this.pr*=.75; this.R.setPixelRatio(this.pr); this.size(); this.fr=0; } this.draw(); if(++this.fr%6===1){ const g=this.R.getContext(); g.readPixels(0,0,1,1,g.RGBA,g.UNSIGNED_BYTE,new Uint8Array(4)); const c=performance.now()-now; this.cost=this.cost?this.cost*.5+c*.5:Math.min(c,60); } this.lastT=performance.now(); }
+  near(n){ if(this.cam.near!==n){this.cam.near=n;this.cam.updateProjectionMatrix();} }
+  fly(p,t){ this.dist=0; this.fl=[new THREE.Vector3(...p),new THREE.Vector3(...t),performance.now(),this.cam.position.clone(),this.ctl.target.clone()]; }
+  draw(){ if(this.fl){ const [p,q,t0,a,b]=this.fl,u=this.cost>250?1:Math.min(1,(performance.now()-t0)/1100) /* a very slow device would hang in mid-flight: jump */,e=1-(1-u)**3; this.cam.position.lerpVectors(a,p,e); this.ctl.target.lerpVectors(b,q,e); if(u>=1)this.fl=null; } if(this.dist){ const v=this.cam.position.clone().sub(this.ctl.target),L=v.length(),q=this.cost>250?this.dist:L+(this.dist-L)*.08; this.cam.position.copy(this.ctl.target).add(v.multiplyScalar(q/L)); if(Math.abs(q-this.dist)<.03)this.dist=0; } this.ctl.update(); for(const e of this.parts.values()){ if(e.mesh.material.map||!e.gl){ } } this.R.render(this.scene,this.cam); }
+}
+export { THREE };

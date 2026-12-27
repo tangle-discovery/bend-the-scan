@@ -1,0 +1,448 @@
+{
+ "what": "How a slow outside field gets into our magnet, second by second: currents in every metal shell, in the magnet, and in the proposed loop. -> lift_time.json. About 20 s.",
+ "cls": "computed; resistivity of the two aluminium grades at 50 K assumed, with a low and a high case",
+ "assumed": {
+  "steel_ohm_m": {
+   "300K": 7.3e-07,
+   "4K": 5.3e-07
+  },
+  "aluminium_ohm_m": {
+   "Al 1100-O": {
+    "low": 1.5e-09,
+    "mid": 2.4e-09,
+    "high": 3.9e-09
+   },
+   "Al 6061-T6": {
+    "low": 1.3e-08,
+    "mid": 1.6e-08,
+    "high": 2.2e-08
+   }
+  },
+  "holes": "none, and in `ours` and `with_three_pair_loop` no seams either. The cold shield is drawn with seams: bore tube slit lengthwise with a glass strip, end plates in two halves, outer shell rolled as three staves with blind rivets (parts.csv). See `seams`"
+ },
+ "ours": {
+  "mid": {
+   "left_after_s": {
+    "0.01": 0.0002461,
+    "0.03": 0.005961,
+    "0.1": 0.05548,
+    "0.2": 0.1351,
+    "0.3": 0.2088,
+    "0.5": 0.3371,
+    "0.7": 0.4438,
+    "1.0": 0.5723,
+    "1.5": 0.7235,
+    "2.0": 0.8207,
+    "3.0": 0.9228,
+    "4.0": 0.9646,
+    "5.0": 0.9816,
+    "7.0": 0.9915,
+    "10.0": 0.9933,
+    "13.0": 0.9934,
+    "20.0": 0.9935,
+    "30.0": 0.9935,
+    "45.0": 0.9935,
+    "60.0": 0.9935,
+    "100.0": 0.9935
+   },
+   "left_in_the_end": 0.9935,
+   "slowest_decays": [
+    {
+     "share": -1.036,
+     "seconds": 1.117
+    },
+    {
+     "share": -0.03468,
+     "seconds": 0.1689
+    },
+    {
+     "share": 0.02301,
+     "seconds": 0.4317
+    },
+    {
+     "share": 0.02045,
+     "seconds": 0.02925
+    }
+   ],
+   "comes_in_2_s_stays_s": {
+    "0": 0.6556,
+    "1": 0.8296,
+    "2": 0.9204,
+    "3": 0.9623,
+    "5": 0.9881,
+    "8": 0.9931,
+    "13": 0.9935,
+    "20": 0.9935,
+    "40": 0.9935
+   },
+   "half_way_s": 0.8141,
+   "most_left": 0.9935,
+   "most_left_at_s": 41.91
+  },
+  "low": {
+   "left_after_s": {
+    "0.01": 4.151e-05,
+    "0.03": 0.002297,
+    "0.1": 0.03101,
+    "0.2": 0.08244,
+    "0.3": 0.1326,
+    "0.5": 0.2247,
+    "0.7": 0.3066,
+    "1.0": 0.4128,
+    "1.5": 0.5544,
+    "2.0": 0.6617,
+    "3.0": 0.8043,
+    "4.0": 0.8857,
+    "5.0": 0.9321,
+    "7.0": 0.9736,
+    "10.0": 0.9898,
+    "13.0": 0.9928,
+    "20.0": 0.9934,
+    "30.0": 0.9935,
+    "45.0": 0.9935,
+    "60.0": 0.9935,
+    "100.0": 0.9935
+   },
+   "left_in_the_end": 0.9935,
+   "slowest_decays": [
+    {
+     "share": -1.029,
+     "seconds": 1.773
+    },
+    {
+     "share": -0.0327,
+     "seconds": 0.268
+    },
+    {
+     "share": 0.02241,
+     "seconds": 0.6862
+    },
+    {
+     "share": 0.02166,
+     "seconds": 0.03466
+    }
+   ],
+   "comes_in_2_s_stays_s": {
+    "0": 0.5368,
+    "1": 0.705,
+    "2": 0.8177,
+    "3": 0.8891,
+    "5": 0.9582,
+    "8": 0.9868,
+    "13": 0.9931,
+    "20": 0.9934,
+    "40": 0.9935
+   },
+   "half_way_s": 1.279,
+   "most_left": 0.9935,
+   "most_left_at_s": 66.65
+  },
+  "high": {
+   "left_after_s": {
+    "0.01": 0.0008087,
+    "0.03": 0.01361,
+    "0.1": 0.098,
+    "0.2": 0.2178,
+    "0.3": 0.3213,
+    "0.5": 0.488,
+    "0.7": 0.6133,
+    "1.0": 0.7459,
+    "1.5": 0.8725,
+    "2.0": 0.9345,
+    "3.0": 0.9794,
+    "4.0": 0.9901,
+    "5.0": 0.9927,
+    "7.0": 0.9934,
+    "10.0": 0.9935,
+    "13.0": 0.9935,
+    "20.0": 0.9935,
+    "30.0": 0.9935,
+    "45.0": 0.9935,
+    "60.0": 0.9935,
+    "100.0": 0.9935
+   },
+   "left_in_the_end": 0.9935,
+   "slowest_decays": [
+    {
+     "share": -1.044,
+     "seconds": 0.6962
+    },
+    {
+     "share": -0.03693,
+     "seconds": 0.1052
+    },
+    {
+     "share": 0.02358,
+     "seconds": 0.2684
+    },
+    {
+     "share": 0.01798,
+     "seconds": 0.02209
+    }
+   ],
+   "comes_in_2_s_stays_s": {
+    "0": 0.7625,
+    "1": 0.9227,
+    "2": 0.9752,
+    "3": 0.989,
+    "5": 0.9932,
+    "8": 0.9935,
+    "13": 0.9935,
+    "20": 0.9935,
+    "40": 0.9935
+   },
+   "half_way_s": 0.5123,
+   "most_left": 0.9935,
+   "most_left_at_s": 26.14
+  }
+ },
+ "with_three_pair_loop": {
+  "mid": {
+   "left_after_s": {
+    "0.01": 0.0004202,
+    "0.03": 0.003689,
+    "0.1": 0.02868,
+    "0.2": 0.06105,
+    "0.3": 0.0833,
+    "0.5": 0.1081,
+    "0.7": 0.1194,
+    "1.0": 0.1266,
+    "1.5": 0.1301,
+    "2.0": 0.131,
+    "3.0": 0.1313,
+    "4.0": 0.1313,
+    "5.0": 0.1314,
+    "7.0": 0.1314,
+    "10.0": 0.1314,
+    "13.0": 0.1314,
+    "20.0": 0.1314,
+    "30.0": 0.1314,
+    "45.0": 0.1314,
+    "60.0": 0.1314,
+    "100.0": 0.1314
+   },
+   "left_in_the_end": 0.1314,
+   "slowest_decays": [
+    {
+     "share": -0.06314,
+     "seconds": 0.1651
+    },
+    {
+     "share": -0.05647,
+     "seconds": 0.272
+    },
+    {
+     "share": -0.02836,
+     "seconds": 0.4467
+    },
+    {
+     "share": -0.02154,
+     "seconds": 0.2123
+    }
+   ],
+   "comes_in_2_s_stays_s": {
+    "0": 0.1185,
+    "1": 0.1305,
+    "2": 0.1313,
+    "3": 0.1313,
+    "5": 0.1314,
+    "8": 0.1314,
+    "13": 0.1314,
+    "20": 0.1314,
+    "40": 0.1314
+   },
+   "half_way_s": null,
+   "most_left": 0.1314,
+   "most_left_at_s": 15.78
+  },
+  "low": {
+   "left_after_s": {
+    "0.01": 0.0002751,
+    "0.03": 0.001539,
+    "0.1": 0.01658,
+    "0.2": 0.04042,
+    "0.3": 0.0599,
+    "0.5": 0.08698,
+    "0.7": 0.1033,
+    "1.0": 0.1166,
+    "1.5": 0.1258,
+    "2.0": 0.129,
+    "3.0": 0.1309,
+    "4.0": 0.1312,
+    "5.0": 0.1313,
+    "7.0": 0.1314,
+    "10.0": 0.1314,
+    "13.0": 0.1314,
+    "20.0": 0.1314,
+    "30.0": 0.1314,
+    "45.0": 0.1314,
+    "60.0": 0.1314,
+    "100.0": 0.1314
+   },
+   "left_in_the_end": 0.1314,
+   "slowest_decays": [
+    {
+     "share": -0.0589,
+     "seconds": 0.2622
+    },
+    {
+     "share": -0.05532,
+     "seconds": 0.4318
+    },
+    {
+     "share": -0.0284,
+     "seconds": 0.7113
+    },
+    {
+     "share": -0.02052,
+     "seconds": 0.3383
+    }
+   ],
+   "comes_in_2_s_stays_s": {
+    "0": 0.1113,
+    "1": 0.1279,
+    "2": 0.1307,
+    "3": 0.1312,
+    "5": 0.1313,
+    "8": 0.1314,
+    "13": 0.1314,
+    "20": 0.1314,
+    "40": 0.1314
+   },
+   "half_way_s": null,
+   "most_left": 0.1314,
+   "most_left_at_s": 25.09
+  },
+  "high": {
+   "left_after_s": {
+    "0.01": 0.000803,
+    "0.03": 0.008053,
+    "0.1": 0.04747,
+    "0.2": 0.08594,
+    "0.3": 0.1062,
+    "0.5": 0.1227,
+    "0.7": 0.128,
+    "1.0": 0.1304,
+    "1.5": 0.1312,
+    "2.0": 0.1313,
+    "3.0": 0.1314,
+    "4.0": 0.1314,
+    "5.0": 0.1314,
+    "7.0": 0.1314,
+    "10.0": 0.1314,
+    "13.0": 0.1314,
+    "20.0": 0.1314,
+    "30.0": 0.1314,
+    "45.0": 0.1314,
+    "60.0": 0.1314,
+    "100.0": 0.1314
+   },
+   "left_in_the_end": 0.1314,
+   "slowest_decays": [
+    {
+     "share": -0.06817,
+     "seconds": 0.1028
+    },
+    {
+     "share": -0.05784,
+     "seconds": 0.1693
+    },
+    {
+     "share": -0.02799,
+     "seconds": 0.277
+    },
+    {
+     "share": -0.02286,
+     "seconds": 0.1315
+    }
+   ],
+   "comes_in_2_s_stays_s": {
+    "0": 0.1233,
+    "1": 0.1312,
+    "2": 0.1313,
+    "3": 0.1314,
+    "5": 0.1314,
+    "8": 0.1314,
+    "13": 0.1314,
+    "20": 0.1314,
+    "40": 0.1314
+   },
+   "half_way_s": null,
+   "most_left": 0.1314,
+   "most_left_at_s": 9.8
+  }
+ },
+ "seams": {
+  "why": "the shield as drawn has seams, and how well a riveted joint conducts at 50 K is given nowhere: found by a hostile reader after the first version",
+  "cases": {
+   "no seams at all": {
+    "half_way_s": 0.8141,
+    "left_after_1_s": 0.5723,
+    "left_after_5_s": 0.9816,
+    "lag_s": 1.159
+   },
+   "bore tube and end plates let no current round, outer shell like solid metal": {
+    "half_way_s": 0.703,
+    "left_after_1_s": 0.6273,
+    "left_after_5_s": 0.9871,
+    "lag_s": 1.002
+   },
+   "the same, seams double the resistance of the outer shell": {
+    "half_way_s": 0.3625,
+    "left_after_1_s": 0.8549,
+    "left_after_5_s": 0.9934,
+    "lag_s": 0.5146
+   },
+   "no current round any part of the shield": {
+    "half_way_s": 0.01981,
+    "left_after_1_s": 0.9935,
+    "left_after_5_s": 0.9935,
+    "lag_s": 0.02674
+   }
+  }
+ },
+ "finer_rings": {
+  "left_after_1_s": [
+   0.5723,
+   0.5724
+  ],
+  "left_after_5_s": [
+   0.9816,
+   0.9816
+  ]
+ },
+ "can_a_cold_sleeve_make_the_hump": {
+  "tried": 24,
+  "what": "5 mm of copper or aluminium so pure that it conducts 100 or 30 times better than warm, at 4 K, at four radii and three lengths, with the three-pair loop",
+  "most_hump": [
+   {
+    "radius_m": 0.49,
+    "half_length_m": 0.2,
+    "resistivity": 1.5e-10,
+    "most_left": 0.1314,
+    "at_s": 134.3,
+    "left_in_the_end": 0.1314,
+    "hump": 0.0
+   },
+   {
+    "radius_m": 0.49,
+    "half_length_m": 0.2,
+    "resistivity": 5e-10,
+    "most_left": 0.1314,
+    "at_s": 41.73,
+    "left_in_the_end": 0.1314,
+    "hump": 0.0
+   },
+   {
+    "radius_m": 0.49,
+    "half_length_m": 0.35,
+    "resistivity": 1.5e-10,
+    "most_left": 0.1314,
+    "at_s": 155.1,
+    "left_in_the_end": 0.1314,
+    "hump": 0.0
+   }
+  ],
+  "maker": "peak 2.3 times its value after 75 s"
+ }
+}

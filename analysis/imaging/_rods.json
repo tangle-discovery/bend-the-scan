@@ -1,0 +1,565 @@
+{
+ "gradients": "analysis/gradient/fields.npz",
+ "main_field": {
+  "file": "analysis/magnet/perturb_page.json",
+  "status": "computed: median and 95th percentile builds of tolerances/mc.py",
+  "ppm_pp_45cm": {
+   "nominal": 7.83,
+   "asbuilt": 555.1359986797997,
+   "shimmed": 9.427412389090591,
+   "asbuilt_p95": 861.0170550300651,
+   "shimmed_p95": 8.814291677107235
+  },
+  "max_difference_from_asbuilt_npz_within_15cm_ppm": {
+   "asbuilt": 0.0738112111020826,
+   "shimmed": 0.031178407811618146
+  }
+ },
+ "rods": "5 mm water rods, 20 mm lattice, radius 115 mm",
+ "cases": {
+  "T1w axial: perfect": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 0.0007317856933928895,
+    "max": 0.001125508446698084
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 7.2905702555552e-15,
+    "max": 1.962615573354719e-14
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.0008126476533592333,
+    "max": 0.0011255084467050272
+   },
+   "slice_shift_mm_max": 0.0
+  },
+  "T1w axial: as designed": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 0.038846717608207654,
+    "max": 0.09276656267636452
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 0.04384471141468216,
+    "max": 0.09837651068171732
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.0079479279623698,
+    "max": 0.017552576148949544
+   },
+   "slice_shift_mm_max": 0.00645277820288907
+  },
+  "T1w axial: as built, unshimmed": {
+   "landmarks_found": 92,
+   "of": 101,
+   "measured_mm": {
+    "mean": 11.327094354207919,
+    "max": 29.3676590848106
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 12.619970118737028,
+    "max": 29.35677572218563
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.010353441661516215,
+    "max": 0.019743097815000107
+   },
+   "slice_shift_mm_max": 12.338293287342546
+  },
+  "T1w axial: as built, linear shim": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 2.130555557076972,
+    "max": 8.255653171578164
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 2.1324434780047907,
+    "max": 8.25441187114109
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.009105066506548916,
+    "max": 0.023735149088380498
+   },
+   "slice_shift_mm_max": 3.4437653788945406
+  },
+  "T1w axial: iron shimmed": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 0.05155712998343849,
+    "max": 0.1433454544246493
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 0.05683487264379441,
+    "max": 0.1387980271761447
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.0081126194254191,
+    "max": 0.018823259347874103
+   },
+   "slice_shift_mm_max": 0.0769392032923708
+  },
+  "T1w axial: iron + linear shim": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 0.04303686326715153,
+    "max": 0.13257985292519675
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 0.04734222095681341,
+    "max": 0.1307508178145818
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.007387404501237126,
+    "max": 0.014533560542452504
+   },
+   "slice_shift_mm_max": 0.04543024962858862
+  },
+  "T1w axial: M2 0.1 mm along bore": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 0.7520632260551819,
+    "max": 1.554308502567748
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 0.7520308604776338,
+    "max": 1.5548838191114418
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.008561729738594726,
+    "max": 0.019328891047354274
+   },
+   "slice_shift_mm_max": 0.6292961992504509
+  },
+  "T1w axial: M2 0.1 mm along bore, linear shim": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 0.7458678958476778,
+    "max": 1.5386618331107897
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 0.745718624488049,
+    "max": 1.5422578364346324
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.008907840540873136,
+    "max": 0.01892874040063766
+   },
+   "slice_shift_mm_max": 0.6239737973838627
+  },
+  "T1w axial: M2 1 mm along bore": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 8.316116366662227,
+    "max": 16.91634331875596
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 8.319515197436088,
+    "max": 16.920752407338444
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.00928195949542023,
+    "max": 0.024132674961697558
+   },
+   "slice_shift_mm_max": 7.100931408365411
+  },
+  "T1w axial: M2 1 mm along bore, linear shim": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 7.600492695891724,
+    "max": 15.438495179961155
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 7.602087091711961,
+    "max": 15.437189230357943
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.009246230654023364,
+    "max": 0.017621017103839585
+   },
+   "slice_shift_mm_max": 6.476238524578183
+  },
+  "T1w axial: M2 1 mm sideways": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 5.784800245446241,
+    "max": 14.35198030092631
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 5.7861966305086066,
+    "max": 14.347125188416062
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.008929228374093432,
+    "max": 0.016397511966018342
+   },
+   "slice_shift_mm_max": 6.005158901193233
+  },
+  "T1w axial: M2 1 mm sideways, linear shim": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 0.9848313647812489,
+    "max": 3.3618207927671433
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 0.9870938548129203,
+    "max": 3.3600659021204207
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.009302929276247252,
+    "max": 0.019262820365599682
+   },
+   "slice_shift_mm_max": 1.3850772917862508
+  },
+  "T1w axial: M3 1 mm along bore": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 6.3852442829097305,
+    "max": 12.890202504415669
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 6.392520032953018,
+    "max": 12.902264133047884
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.012106753998753193,
+    "max": 0.033216928721326894
+   },
+   "slice_shift_mm_max": 5.408244338024821
+  },
+  "T1w axial: M3 1 mm along bore, linear shim": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 4.0052700952843,
+    "max": 8.089581546073681
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 4.007135535516611,
+    "max": 8.101344710218267
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.008557398217931613,
+    "max": 0.020571859273704706
+   },
+   "slice_shift_mm_max": 3.386406496759475
+  },
+  "T1w sagittal: perfect": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 0.0007317856933928895,
+    "max": 0.001125508446698084
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 7.2905702555552e-15,
+    "max": 1.962615573354719e-14
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.0008126476533592333,
+    "max": 0.0011255084467050272
+   },
+   "slice_shift_mm_max": 0.0
+  },
+  "T1w sagittal: as designed": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 0.1074331273081436,
+    "max": 0.5587245108012461
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 0.10984797405244605,
+    "max": 0.5550947619196244
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.007279609371859158,
+    "max": 0.014863428150034505
+   },
+   "slice_shift_mm_max": 0.019493135508174456
+  },
+  "T1w sagittal: as built, unshimmed": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 8.745989801180315,
+    "max": 23.271901860591974
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 8.74722008403609,
+    "max": 23.2602031914068
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.008758723808010585,
+    "max": 0.018234381706775854
+   },
+   "slice_shift_mm_max": 10.010745902304429
+  },
+  "T1w sagittal: as built, linear shim": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 2.607120320346381,
+    "max": 11.641801880793876
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 2.6083543849544886,
+    "max": 11.653290692418999
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.008594160873647803,
+    "max": 0.02121669965727298
+   },
+   "slice_shift_mm_max": 5.120475764772894
+  },
+  "T1w sagittal: iron shimmed": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 0.11253654310426839,
+    "max": 0.5792986224987714
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 0.1153969951780836,
+    "max": 0.5783178632498917
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.007611243220283988,
+    "max": 0.016881794836781296
+   },
+   "slice_shift_mm_max": 0.028965239284293086
+  },
+  "T1w sagittal: iron + linear shim": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 0.11084895579708223,
+    "max": 0.550488345561073
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 0.11350720592302117,
+    "max": 0.5464368233592802
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.008234301872111768,
+    "max": 0.020868067820144408
+   },
+   "slice_shift_mm_max": 0.027385075684109902
+  },
+  "T1w sagittal: M2 0.1 mm along bore": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 1.0985719691653144,
+    "max": 4.18399915462384
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 1.0991768082867768,
+    "max": 4.170148024893306
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.008381904499572506,
+    "max": 0.019770808783726248
+   },
+   "slice_shift_mm_max": 1.5740274012130169
+  },
+  "T1w sagittal: M2 0.1 mm along bore, linear shim": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 0.757399388891319,
+    "max": 3.2208700180822416
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 0.7576088691870776,
+    "max": 3.2129340552225973
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.008794510351046668,
+    "max": 0.018375293571867676
+   },
+   "slice_shift_mm_max": 1.2704190540313713
+  },
+  "T1w sagittal: M2 1 mm along bore": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 10.842095918440336,
+    "max": 36.920491342839355
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 10.842513539441535,
+    "max": 36.91677846204834
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.009296585168305416,
+    "max": 0.026410671276927776
+   },
+   "slice_shift_mm_max": 15.529629316750425
+  },
+  "T1w sagittal: M2 1 mm along bore, linear shim": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 7.409012986858439,
+    "max": 29.34290436561633
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 7.410360369691932,
+    "max": 29.338706013719207
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.009173846789587738,
+    "max": 0.018970335254590947
+   },
+   "slice_shift_mm_max": 12.397204658017088
+  },
+  "T1w sagittal: M2 1 mm sideways": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 0.10742148975395666,
+    "max": 0.5714065047678637
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 0.10986221855147205,
+    "max": 0.5593675397357134
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.007759505388058808,
+    "max": 0.017228432063455198
+   },
+   "slice_shift_mm_max": 0.021202604935294963
+  },
+  "T1w sagittal: M2 1 mm sideways, linear shim": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 0.10726801709049742,
+    "max": 0.5673918076964443
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 0.10993621165921329,
+    "max": 0.5615710548321728
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.007962558354763012,
+    "max": 0.016477269829935758
+   },
+   "slice_shift_mm_max": 0.02223948390166697
+  },
+  "T1w sagittal: M3 1 mm along bore": {
+   "landmarks_found": 92,
+   "of": 101,
+   "measured_mm": {
+    "mean": 41.19018990279726,
+    "max": 100.68756154520041
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 43.10270618096914,
+    "max": 100.67986232481037
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.010041455495503825,
+    "max": 0.027813916220397784
+   },
+   "slice_shift_mm_max": 42.414694460288565
+  },
+  "T1w sagittal: M3 1 mm along bore, linear shim": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 3.909357778700529,
+    "max": 12.210857944632155
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 3.9092619513031646,
+    "max": 12.202946762109432
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.008301124792848037,
+    "max": 0.020668613011205646
+   },
+   "slice_shift_mm_max": 5.119983585747684
+  },
+  "T1w_fast axial: as built, unshimmed": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 4.223955125869131,
+    "max": 9.828407715318852
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 4.224024904276833,
+    "max": 9.823222688459406
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.008703732443035527,
+    "max": 0.019359216231904106
+   },
+   "slice_shift_mm_max": 12.338293287342546
+  },
+  "T1w_fast axial: as built, linear shim": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 0.7115529465142828,
+    "max": 2.7937316027428025
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 0.7135338519293412,
+    "max": 2.795309269408011
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.008738574084175586,
+    "max": 0.020318542495850134
+   },
+   "slice_shift_mm_max": 3.4437653788945406
+  },
+  "T1w_fast axial: M2 1 mm along bore": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 2.771061161307993,
+    "max": 5.6714662415916495
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 2.7729705526511266,
+    "max": 5.680594716343168
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.008293454832330691,
+    "max": 0.0172075837441635
+   },
+   "slice_shift_mm_max": 7.100931408365411
+  },
+  "T1w_fast axial: M2 1 mm along bore, linear shim": {
+   "landmarks_found": 101,
+   "of": 101,
+   "measured_mm": {
+    "mean": 2.5320420452198227,
+    "max": 5.178861826386786
+   },
+   "predicted_dB_over_G_mm_all": {
+    "mean": 2.533842890566328,
+    "max": 5.186035073644451
+   },
+   "measured_minus_predicted_mm": {
+    "rms": 0.00770522158326364,
+    "max": 0.017971171166053714
+   },
+   "slice_shift_mm_max": 6.476238524578183
+  }
+ }
+}

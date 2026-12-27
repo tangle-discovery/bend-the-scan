@@ -1,0 +1,236 @@
+{
+ "what": "The two helium necks: the rippled tube (stress, spring, buckling under its own pressure), the two holes in the helium shell with and without a ring, the shield and vacuum shells, what the cold vessel holds, and the vacuum vessel with pressure inside.",
+ "cls": "computed; allowables and design rules from memory",
+ "units": "MPa, mm, bar, N",
+ "pressures_bar": {
+  "design": 3.0,
+  "proof_test": 4.29
+ },
+ "yield_warm_MPa": 170.0,
+ "ripples": {
+  "neck": {
+   "bore_mm": 125.0,
+   "wall_mm": 0.4,
+   "ripple": {
+    "high_mm": 7.0,
+    "pitch_mm": 8.0,
+    "starts_mm_above_vessel": [
+     14,
+     430
+    ],
+    "number": 44
+   },
+   "one_wave": {
+    "spring_N_per_mm_one_wave": 6575.0886,
+    "vonMises_per_bar": 24.585863402271638,
+    "vonMises_per_mm_per_wave": 2778.017333730958,
+    "hoop_per_bar": 12.0634,
+    "path": 2.0823874550858457,
+    "spring_by_formula_N_per_mm": 5403.669893100098
+   },
+   "spring_N_per_mm": 149.43383181818183,
+   "pull_on_the_vessel_N": 631.8942036351013,
+   "stress_MPa": {
+    "at_3bar": 73.75759020681491,
+    "at_4p29bar": 105.47335399574533,
+    "from_cooling": 319.95648211784385,
+    "together_at_3bar": 393.7140723246588
+   },
+   "buckles_as_a_column_at_bar": 15.815190054188482,
+   "factor_at_3bar": 5.2717300180628275,
+   "factor_at_4p29bar": 3.6865244881558232,
+   "stretch_mm": 4.228588639846535,
+   "finer_mesh": {
+    "spring_N_per_mm_one_wave": 6572.258999999999,
+    "vonMises_per_bar": 26.822204418060945,
+    "vonMises_per_mm_per_wave": 3163.6327690904127
+   },
+   "design_rule_buckling_bar": 4.534559022751214,
+   "coolings_until_a_crack": 1000000.0,
+   "plain_tube_hoop_at_4p29bar_MPa": 67.03125
+  },
+  "neck_as_drawn_before": {
+   "bore_mm": 125.0,
+   "wall_mm": 0.4,
+   "ripple": {
+    "high_mm": 5.0,
+    "pitch_mm": 8.0,
+    "starts_mm_above_vessel": [
+     234,
+     430
+    ],
+    "number": 18
+   },
+   "one_wave": {
+    "spring_N_per_mm_one_wave": 14620.086000000001,
+    "vonMises_per_bar": 14.558128553599664,
+    "vonMises_per_mm_per_wave": 3902.508932293792,
+    "hoop_per_bar": 11.5546,
+    "path": 1.658706188258109,
+    "spring_by_formula_N_per_mm": 14603.687253333332
+   },
+   "spring_N_per_mm": 812.2270000000001,
+   "pull_on_the_vessel_N": 3434.573865176632,
+   "stress_MPa": {
+    "at_3bar": 43.67438566079899,
+    "at_4p29bar": 62.454371494942556,
+    "from_cooling": 1247.5602647677308,
+    "together_at_3bar": 1291.23465042853
+   },
+   "buckles_as_a_column_at_bar": 289.15748915175465,
+   "factor_at_3bar": 96.38582971725155,
+   "factor_at_4p29bar": 67.40267812395213,
+   "design_rule_buckling_bar": 60.24815055028294,
+   "coolings_until_a_crack": 9113.3416934783,
+   "plain_tube_hoop_at_4p29bar_MPa": 67.03125
+  },
+  "cold_head_sleeve": {
+   "bore_mm": 150.0,
+   "wall_mm": 0.4,
+   "ripple": {
+    "high_mm": 7.0,
+    "pitch_mm": 8.0,
+    "starts_mm_above_vessel": [
+     14
+    ],
+    "number": 20
+   },
+   "one_wave": {
+    "spring_N_per_mm_one_wave": 7589.313,
+    "vonMises_per_bar": 25.545528782852525,
+    "vonMises_per_mm_per_wave": 2767.10173698374,
+    "hoop_per_bar": 13.7014,
+    "path": 2.0823874550858457,
+    "spring_by_formula_N_per_mm": 6424.000310981537
+   },
+   "spring_N_per_mm": 379.46565,
+   "pull_on_the_vessel_N": 1414.8106008825273,
+   "stress_MPa": {
+    "at_3bar": 76.63658634855757,
+    "at_4p29bar": 109.59031847843734,
+    "from_cooling": 638.343204603006,
+    "together_at_3bar": 714.9797909515636
+   },
+   "buckles_as_a_column_at_bar": 148.8820062774272,
+   "factor_at_3bar": 49.62733542580907,
+   "factor_at_4p29bar": 34.70443036769865,
+   "stretch_mm": 3.7284286492928342,
+   "design_rule_buckling_bar": 25.33268808950561,
+   "coolings_until_a_crack": 512001.50691236625,
+   "plain_tube_hoop_at_4p29bar_MPa": 80.4375
+  },
+  "notes": [
+   "stress from cooling is elastic, above yield it is a strain; it counts only for fatigue",
+   "coolings until a crack: rule of the bellows makers (EJMA), from memory",
+   "design rule for buckling as a column: EJMA, 0.34 pi x spring of one wave / (number squared x pitch), from memory, safety inside",
+   "the ring at 50 K is taken as free to move sideways"
+  ]
+ },
+ "holes_in_the_helium_shell": {
+  "neck": {
+   "hole_mm": 127.0,
+   "ring": {
+    "outer_diameter_mm": 240.0,
+    "thickness_mm": 10.0,
+    "collar_wall_and_height_mm": [
+     5.0,
+     12.0
+    ],
+    "how": "welded into the shell on the bench, rim thinned to 6 mm for the butt weld, flush outside, 4 mm into the tank; a short collar outside ends in a thin lip for the 0.4 mm tube"
+   },
+   "plain": {
+    "at_3bar_MPa": 223.05834662000143,
+    "at_4p29bar_MPa": 318.97343566660203
+   },
+   "ring_in": {
+    "at_3bar_MPa": 114.01978599676893,
+    "at_4p29bar_MPa": 163.04829397537955,
+    "coarse_mesh_at_3bar_MPa": 113.76480574221823,
+    "factor_on_170_MPa_at_test": 1.0426358709749528,
+    "note": ""
+   },
+   "average_stress_by_area_rule_MPa": {
+    "at_3bar": 73.38359561398728,
+    "at_4p29bar": 104.93854172800181,
+    "note": "EN 13445-3 pressure-area rule, from memory, no ring counted"
+   }
+  },
+  "sleeve": {
+   "hole_mm": 151.60000000000002,
+   "ring": {
+    "outer_diameter_mm": 300.0,
+    "thickness_mm": 10.0,
+    "collar_wall_and_height_mm": [
+     5.0,
+     12.0
+    ],
+    "how": "welded into the shell on the bench, rim thinned to 6 mm for the butt weld, flush outside, 4 mm into the tank; a short collar outside ends in a thin lip for the 0.4 mm tube"
+   },
+   "plain": {
+    "at_3bar_MPa": 276.0554791274342,
+    "at_4p29bar_MPa": 394.75933515223085
+   },
+   "ring_in": {
+    "at_3bar_MPa": 137.90364054768025,
+    "at_4p29bar_MPa": 197.20220598318275,
+    "coarse_mesh_at_3bar_MPa": 137.55628701565598,
+    "factor_on_170_MPa_at_test": 0.8620593220671044,
+    "note": "the thin inner skin at the edge of the hole passes yield once, at the first proof test, and is elastic after that (below twice yield). The section as a whole is far below: next line"
+   },
+   "average_stress_by_area_rule_MPa": {
+    "at_3bar": 78.73624484315333,
+    "at_4p29bar": 112.59283012570926,
+    "note": "EN 13445-3 pressure-area rule, from memory, no ring counted"
+   }
+  }
+ },
+ "checked_by_two_codes": {
+  "plain_hole_MPa": {
+   "calculix_shells": 223.05834662000143,
+   "fenicsx_solid": 232.65447918573142,
+   "hand": 212.50377246941238,
+   "hand_note": "Lurie formula for one round hole in a tube, from memory, rough at this size"
+  },
+  "plain_hole_fenicsx_coarse_MPa": 231.39815753695902,
+  "not_checked": "the shell with its rings has one code only"
+ },
+ "shell_between_the_necks_MPa": {
+  "at_4p29bar": 43.180870638277625,
+  "far_from_the_holes": 60.043384624730805,
+  "note": "the two holes add little to each other"
+ },
+ "vacuum_shell": {
+  "holes_mm": 221.0,
+  "strip_between_mm": 122.82986264288296,
+  "average_stress_MPa": 28.160136289601326,
+  "allowed_MPa": 113.33333333333333,
+  "cls": "hand, pressure-area rule, turret tubes of 4 mm counted"
+ },
+ "shield": "no pressure: holes need no ring",
+ "pressure_pushes_the_tank_down_kN": {
+  "at_1p05bar": 4.723946548950076,
+  "at_1p6bar": 7.198394741257259,
+  "at_3bar": 13.496990139857362,
+  "why": "the tubes let the pressure out of the top, so nothing pushes up there. The straps carry it: 0.9 kN each more in the upper four at 1.05 bar, and the lower four keep 4.5 of 5.4 kN"
+ },
+ "what_the_cold_vessel_holds": {
+  "steel_yields_at_bar": 12.724583708515663,
+  "edge_of_a_hole_yields_at_bar": 9.376112152405032,
+  "bore_tube_buckles_if_perfectly_round_at_bar": 10.511329223673554,
+  "neck_buckles_at_bar": 16.798517933205382,
+  "answer": "cold steel is 2.5 times stronger, but the bore tube fails by buckling, which strength does not help. A real tube goes at a third to a half of the round one. So give the cold vessel no more credit than its design: 3.0 bar"
+ },
+ "vacuum_vessel_with_pressure_inside": {
+  "end_plate_yields_at_bar_over_room": 2.164845958593456,
+  "bore_tube_buckles_if_round_at_bar_over_room": 1.7670874273771793,
+  "factor_at_0p5bar": 3.5341748547543586,
+  "push_on_each_end_plate_at_0p5bar_kN": 117.70291035939522,
+  "answer": "the 3 mm bore tube is the weak part: it buckles inward, onto the gradient coil. 0.5 bar over the room is the limit, with a factor of 3.5; the relief plate must hold that"
+ },
+ "two_faults": "3.0 bar is the limit when two things fail at once. It is the design pressure, the test is 1.43 times higher and the bore tube has a factor 3.3 on buckling there. The case: vacuum lost, first neck blocked, liquid thrown into the pipe. With the sharp turn first drawn in the header it gave 3.04 bar, and that was not accepted. With the swept header now drawn it gives 2.91, with the gas in the pipe held at an assumed 40 K. Held at 60 K it would be 3.29, at 80 K 3.59. So the gas temperature was worked out from the heat in the pipe steel (analysis/quench/pipe_gas.json): for the assumed pipe of 8 m and two bends the peak is 2.27 bar, and 2.78 with four bends, a worse turn, 30 kg more steel and twice the heat transfer all at once. The limit is kept there. It is NOT kept for a long pipe: 3.0 is passed at 18 m with two bends and at 15 m with four; 30 m gives 3.55. That is under the 4.29 of the proof test, and open in faults.md. Rule: at most 10 m and four bends, or a new sum: 2.60 as computed, 2.92 with all those doubts at once (12 m gives 3.04 with them). Bend losses are assumed. Separate case, one fault: an ordinary quench with one neck blocked, twice the heat and gas held at 80 K gives 3.40 bar, over 3.0 and under 4.29. Source: analysis/safety/relief.json for the held temperatures",
+ "not_done": [
+  "weld quality and fatigue",
+  "flow noise and vibration of the ripples during a quench",
+  "the neck with the ring at 50 K held sideways"
+ ]
+}

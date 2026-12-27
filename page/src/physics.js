@@ -1,0 +1,43 @@
+// Fields and spins. Everything the picture depends on, from the coil table up.
+import D from './data.json'; import { nodes, coilBz, coilBrz } from './em.js'; import { Scan, N, GAM, unwarp, unwarpMap } from './scan.js'; import { Live } from './live.js'; import { spinEcho } from './seq.js';
+export { D, N, GAM }; export const small=Math.min(innerWidth,innerHeight)<700;
+export const S={subject:'head',view:'sagittal',contrast:'T1',G:5,coil:'M3+',d:{x:0,y:0,z:0,t:0},state:'shimmed',corr:true,trim:1};
+const u8=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)), gm=D.gradmap,gA={}; for(const k of['GX','GY','GZ']) gA[k]=new Int16Array(u8(gm[k]).buffer);
+export const coilBy=Object.fromEntries(D.coils.map(c=>[c.name,c])), nd=Object.fromEntries(D.coils.map(c=>[c.name,nodes(c,3,6)]));
+/** gradient field divided by its slope, minus position: trilinear in a 2 cm table made from the discrete windings */
+function gdev(k,x,y,z){ const h=gm.h,n=gm.n,o=gm.o,cl=v=>Math.min(n-1.001,Math.max(0,(v-o)/h)); let a=cl(x),b=cl(y),c=cl(z); const i=a|0,j=b|0,l=c|0; a-=i;b-=j;c-=l; const A=gA[k],q=(i*n+j)*n+l,nn=n*n,m=p=>A[p]*(1-c)+A[p+1]*c; return ((m(q)*(1-b)+m(q+n)*b)*(1-a)+(m(q+nn)*(1-b)+m(q+nn+n)*b)*a)*gm.scale[k]; }
+export const app=(x,y,z)=>[x+gdev('GX',x,y,z),y+gdev('GY',x,y,z),z+gdev('GZ',x,y,z)];
+export const pos=(u,v)=>S.view==='axial'?[u,v,0]:[0,u,-v];   // sagittal: u = y (nose up in the bore, right in the picture), v = -z (head first)
+const guv=(u,v)=>{ const a=app(...pos(u,v)); return S.view==='axial'?[a[0],a[1]]:[a[1],-a[2]]; };
+const hs=D.states; export function harm(co,x,y,z){ const X=x/hs.r0,Y=y/hs.r0,Z=z/hs.r0,r2=X*X+Y*Y+Z*Z,L=hs.L; let s=0,pm=1,cr=1,ci=0; for(let m=0;m<=L;m++){ if(m){ [cr,ci]=[cr*X-ci*Y,cr*Y+ci*X]; if(m>1)pm*=Math.sqrt((2*m-1)/(2*m)); } let a=0,b=pm; for(let n=m;n<=L;n++){ const i=n*n+(m?2*m-1:0); s+=(co[i]||0)*b*cr; if(m)s+=(co[i+1]||0)*b*ci; [a,b]=[b,((2*n+1)*Z*b-Math.sqrt(n*n-m*m)*r2*a)/Math.sqrt((n+1)**2-m*m)]; } } return s*1e-6*D.B0; }
+// ------------------------------------------------ what lies in the bore
+export let own=null; let owns=0; export function setOwn(o){ own=o; own.id=++owns; delete cache['own_'+S.view]; }
+const cache={}; export function spins(){ const key=S.subject+'_'+S.view; if(cache[key])return cache[key]; let n,fov,L,W=null,T; if(S.subject==='own'){ ({n,fov}=own); W=own.w; } else { const P=D.phantoms[key+(small?'_lo':'')]; n=P.n;fov=P.fov;L=u8(P.labels);T=P.tissues; }
+  const u=[],v=[],gu=[],gv=[],t=[],w0=[]; for(let j=0;j<n;j++)for(let i=0;i<n;i++){ const k=j*n+i,l=W?(W[k]>.04?13:0):L[k]; if(!l)continue; const a=(i+.5-n/2)/n*fov,b=(j+.5-n/2)/n*fov,g=guv(a,b); u.push(a);v.push(b);gu.push(g[0]);gv.push(g[1]);t.push(l);w0.push(W?W[k]:1); }
+  T=T||D.phantoms.grid_axial.tissues; const f=x=>Float64Array.from(x); return cache[key]={n,fov,T,u:f(u),v:f(v),gu:f(gu),gv:f(gv),w0:f(w0),t:Uint8Array.from(t),dB:new Float64Array(u.length),w:new Float64Array(u.length)}; }
+const K=33, bg={}, nom={}, F=new Float64Array(K*K); export const info={}; const live=new Live(), exact=new Scan(); export { exact };
+const D0={x:0,y:0,z:0,t:0}, lat=fov=>{const o=[];for(let j=0;j<K;j++)for(let i=0;i<K;i++)o.push(pos((i/(K-1)-.5)*fov,(j/(K-1)-.5)*fov));return o;};
+/** the field error everywhere in the slice, for the coil where it is now. All nine coils carry the same current. */
+export function field(){ const s=spins(),{fov}=s,kb=[S.view,fov,S.state].join(); if(!bg[kb]){ const P=lat(fov); bg[kb]=Float64Array.from(P,p=>S.state==='perfect'?0:harm(hs[S.state],...p)); bg['P'+S.view+fov]=P; } F.set(bg[kb]); const P=bg['P'+S.view+fov],d=S.d,mv=d.x||d.y||d.z||d.t;
+  if(mv){ const c=coilBy[S.coil],q=nd[S.coil],kn=S.view+fov+S.coil; nom[kn]=nom[kn]||Float64Array.from(P,p=>coilBz(c,q,null,...p)); const m={x:d.x*1e-3,y:d.y*1e-3,z:d.z*1e-3,t:d.t*1e-3}; for(let i=0;i<K*K;i++) F[i]+=coilBz(c,q,m,...P[i])-nom[kn][i]; }
+  const n=s.u.length,dB=s.dB,sc=(K-1)/fov; const at=(u,v)=>{ const x=Math.max(0,Math.min(K-1.001,u*sc+(K-1)/2)),y=Math.max(0,Math.min(K-1.001,v*sc+(K-1)/2)),i=x|0,k=y|0,a=x-i,c=y-k,o=k*K+i; return (F[o]*(1-a)+F[o+1]*a)*(1-c)+(F[o+K]*(1-a)+F[o+K+1]*a)*c; };
+  let sB=0,su=0,sv=0; for(let j=0;j<n;j++){dB[j]=at(s.u[j],s.v[j]);sB+=dB[j];su+=s.u[j];sv+=s.v[j];} sB/=n;su/=n;sv/=n; let uu=0,vv=0,uv=0,ub=0,vb=0; for(let j=0;j<n;j++){const x=s.u[j]-su,y=s.v[j]-sv,q=dB[j]-sB;uu+=x*x;vv+=y*y;uv+=x*y;ub+=x*q;vb+=y*q;} const de=uu*vv-uv*uv||1,ga=(ub*vv-vb*uv)/de,gb=(vb*uu-ub*uv)/de,k=S.trim;
+  let mx=0; const fat=S.state==='perfect'?0:(D.fatT||-5.17e-6); for(let j=0;j<n;j++){ dB[j]-=sB+k*(ga*(s.u[j]-su)+gb*(s.v[j]-sv)); const a=Math.abs(dB[j]); if(a>mx)mx=a; if(s.T[s.t[j]].fat)dB[j]+=fat; }
+  const G=S.G*1e-3; Object.assign(info,{mm:mx/G*1e3,slope:Math.hypot(ga,gb)*1e3,fov}); info.corrected=(u,v)=>at(u,v)-sB-k*(ga*(u-su)+gb*(v-sv)); info.seq=info.seqKey===[S.G,fov,S.contrast].join()?info.seq:spinEcho(S.G,fov,N,{slew:D.lim.slew},S.contrast); info.seqKey=[S.G,fov,S.contrast].join(); info.Gs=Math.max(...info.seq.Gz.map(q=>q[1]))*1e-3; info.slicemm=mx/info.Gs*1e3;
+  const q=info.seq,wk=info.seqKey+(s.own||''); if(s.wk!==wk){ s.wk=wk; const sc2=(128/s.n)**2; for(let j=0;j<n;j++){ const t=s.T[s.t[j]]; s.w[j]=s.w0[j]*t.PD*(1-2*Math.exp(-(q.tr-q.te/2)/t.T1)+Math.exp(-q.tr/t.T1))*Math.exp(-q.te/t.T2)*sc2; } } return s; }
+const uw={}; const fix=(o,fov)=>{ if(!S.corr)return o; const k=S.view+fov; uw[k]=uw[k]||unwarpMap(256,fov,guv); return unwarp(o,uw[k]); };
+/** receiver noise per k-space sample, from the radio coil's computed losses; scales with the square root of the bandwidth */
+const sigma=()=>D.noise&&S.state!=='perfect'?D.noise[0]*Math.sqrt(S.G/D.noise[1]):0;
+/** the whole scan, now */
+export function scanNow(){ const s=field(); live.kspace(s.gu,s.gv,s.dB,s.w,s.fov,S.G*1e-3); live.addNoise(sigma()); return fix(live.image(),s.fov); }
+/** the scan while the whole field shakes: line l is heard te seconds after its pulse, hz(l) turns a second off. A gradient echo; a spin echo would undo it */
+export function shaken(hz,te){ const s=field(),R=1/(GAM/(2*Math.PI)*S.G*1e-3*s.fov); live.kspace(s.gu,s.gv,s.dB,s.w,s.fov,S.G*1e-3); for(let l=0;l<N;l++){ const f=2*Math.PI*hz(l); for(let i=0;i<N;i++){ const p=f*(te+(i-N/2)*R),c=Math.cos(p),q=Math.sin(p),k=l*N+i,a=live.kr[k],b=live.ki[k]; live.kr[k]=a*c-b*q; live.ki[k]=a*q+b*c; } } live.addNoise(sigma()); return fix(live.image(),s.fov); }
+/** the slow, exact scan, line by line */
+export function scanStart(){ const s=field(); const G=S.G*1e-3,w=s.w.slice(); for(let j=0;j<w.length;j++) if(Math.abs(s.gu[j]+s.dB[j]/G)>s.fov/2) w[j]=0; exact.setup({...s,w,r2:Float64Array.from(s.t,t=>1e3/s.T[t].T2)},s.fov,G); exact.clear(); exact.noise=sigma(); }
+export const scanImage=()=>fix(exact.image(256),spins().fov);
+let gain={}; /** the scan as it would be with every coil in its place: the ghost behind the bent one */
+let gh=null; const moved=()=>S.d.x||S.d.y||S.d.z||S.d.t; export function ghost(){ if(!moved())return null; const k=[S.subject,S.view,S.state,S.G,S.contrast,own&&S.subject==='own'?own.id:0].join(); if(gh?.k!==k){ const d={...S.d},t=S.trim; S.d.x=S.d.y=S.d.z=S.d.t=0; S.trim=1; gh={k,o:Float32Array.from(scanNow())}; Object.assign(S.d,d); S.trim=t; field(); } return gh.o; }
+/** unevenness over the 45 cm ball, peak to peak, ppm: the shimmed magnet plus the coil where it is now */
+let ball=null; export function unevenness(){ if(!ball){ ball=[]; for(let i=0;i<420;i++){ const z=1-2*(i+.5)/420,r=Math.sqrt(1-z*z),a=i*2.399963; ball.push([.225*r*Math.cos(a),.225*r*Math.sin(a),.225*z]); } } const c=coilBy[S.coil],q=nd[S.coil],d=S.d,m={x:d.x*1e-3,y:d.y*1e-3,z:d.z*1e-3,t:d.t*1e-3}; let lo=1e9,hi=-1e9; for(const p of ball){ let b=S.state==='perfect'?0:harm(hs[S.state],...p); if(moved())b+=coilBz(c,q,m,...p)-coilBz(c,q,null,...p); if(b<lo)lo=b; if(b>hi)hi=b; } return (hi-lo)/D.B0*1e6; }
+export function paint(ctx,o,reset,g0){ const k=S.subject+S.view+S.contrast+S.G; if(!gain[k]||reset){ const h=o.filter((_,i)=>i%11===0).sort(); gain[k]=h[Math.floor(h.length*.992)]*1.06||1; } const mx=gain[k],im=paint.im||(paint.im=ctx.createImageData(256,256)),d=im.data; for(let v=0;v<256;v++)for(let u=0;u<256;u++){ const i=v*256+u,c=Math.min(1,Math.pow(o[i]/mx,.85)),q=((255-v)*256+u)*4; if(g0){ const e=Math.min(1,Math.pow(g0[i]/mx,.85)),w=Math.min(c,e),A=Math.min(1,Math.max(0,c-e-.10)*1.7),B=Math.min(1,Math.max(0,e-c-.10)*1.7),n=w+(A||B?0:Math.max(c,e)-w)*.6; d[q]=8+n*200+A*225+B*20;d[q+1]=14+n*200+A*118+B*120;d[q+2]=24+n*200+A*40+B*235; } else { d[q]=8+c*236;d[q+1]=14+c*236;d[q+2]=24+c*231; } d[q+3]=255; } ctx.putImageData(im,0,0); }
+export const dirtyOwn=()=>{ delete cache.own_sagittal; delete cache.own_axial; };

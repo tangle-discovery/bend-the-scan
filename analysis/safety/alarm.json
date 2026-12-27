@@ -1,0 +1,194 @@
+{
+ "what": "The oxygen alarm: where the sensors sit, when they trip, what must sound before them. -> alarm.json. Seconds; run room_air.py first.",
+ "cls": "times computed from room_air.json; heights published where a source is given",
+ "note": "teaching design, not a medical device",
+ "sensors": [
+  {
+   "where": "ceiling, over the vent header at the service end, beside the fan intake",
+   "height_m": 2.9,
+   "field_mT": 1.22,
+   "why": "A slow warm leak gathers here first. SLAC: \"Fixed oxygen monitors sensors should be located at ceiling height because helium is lighter than air.\"",
+   "source": "https://www-group.slac.stanford.edu/esh/eshmanual/references/cryogenicsReqODH.pdf p. 7"
+  },
+  {
+   "where": "side wall near the front of the magnet",
+   "height_m": 1.5,
+   "field_mT": 0.339,
+   "why": "Where people breathe; a cold cloud can hang here while the ceiling still reads better. GE asks for 60 in (1524 mm) near the front of the magnet.",
+   "source": "https://www.gehealthcare.com/content/dam/gehc/global/support/site-planning/documents/SIGNA-EXCITE-HD-3.0T-PRE-INSTALLATION-PIM-5133303-6-ds-en.pdf p. 334"
+  }
+ ],
+ "display": "outside the door and at the operator desk: read it before you open the door",
+ "sensor_field_limit_mT": 5.0,
+ "sensor_field_limit_source": "GE SIGNA 7T preinstallation manual 5809186-1EN, p. 100, for its own sensor",
+ "levels_pct": [
+  19.5,
+  18.0
+ ],
+ "levels": [
+  {
+   "pct": 19.5,
+   "does": "horn and lamps inside and outside, fan starts, everybody leaves",
+   "source": "NIH protocol 2022 p. 5 and SLAC ODH requirements p. 6: \"a local audible and visible alarm when the oxygen level falls below 19.5 percent\"",
+   "url": "https://www.ors.od.nih.gov/sr/dohs/Documents/protocol-for-use-and-maintenance-of-oxygen-monitoring-devices.pdf"
+  },
+  {
+   "pct": 18.0,
+   "does": "second tone: nobody goes in, not even to help; fire service with their own air",
+   "source": "GE Direction 5133303 p. 302: fan \"activated in the event the room oxygen level is less than 18%\"",
+   "url": "https://www.gehealthcare.com/content/dam/gehc/global/support/site-planning/documents/SIGNA-EXCITE-HD-3.0T-PRE-INSTALLATION-PIM-5133303-6-ds-en.pdf"
+  }
+ ],
+ "product": {
+  "maker": "MSA",
+  "part": "Ultima X series gas monitor, 1202040",
+  "url": "https://www.osti.gov/pages/servlets/purl/1429219",
+  "opened": true,
+  "opened_what": "an Oak Ridge engineer writing in Cold Facts, December 2016, p. 9, not the maker's own page (blocked)",
+  "quote": "uses the Ultima MSA 1202040 gas analyzer with a SIL-2 rating for ODH protection in the tunnel",
+  "count": 2,
+  "open_question": "type of cell (it must not breathe through a fine hole, see calibration), oxygen range, helium test and use in a magnetic field to be confirmed by the maker before ordering"
+ },
+ "other_products_seen": [
+  {
+   "maker": "GE",
+   "part": "Oxygen Monitor Kit M1060KM (monitor and remote sensor for the magnet room)",
+   "url": "https://www.gehealthcare.com/content/dam/gehc/global/support/site-planning/documents/SIGNA-EXCITE-HD-3.0T-PRE-INSTALLATION-PIM-5133303-6-ds-en.pdf",
+   "opened": true,
+   "page": 39,
+   "caution": "a 2007 manual; may be out of sale"
+  },
+  {
+   "maker": "GE",
+   "part": "5111049 Gaswatch personal oxygen monitor",
+   "url": "https://www.gehealthcare.com/content/dam/gehc/global/support/site-planning/documents/SIGNA-EXCITE-HD-3.0T-PRE-INSTALLATION-PIM-5133303-6-ds-en.pdf",
+   "opened": true,
+   "page": 353
+  }
+ ],
+ "power": "mains, with its own battery for 48 h (chosen: the sealed tank holds about 33 h after the cooler stops, plus a night). Loss of mains or of the sensor must sound too: in 1991 a safety review found an oxygen monitor with no battery (Cadwallader, EGG-FSP-9977, table 2-I).",
+ "calibration": {
+  "every_months": 12,
+  "source": "NIH protocol 2022 p. 7-8",
+  "gas": "air thinned with HELIUM, not nitrogen",
+  "cell": "one with a membrane over its whole face, which reads true in helium. A cell that breathes through a fine hole (capillary type) must be set with 18 percent oxygen in air and helium, as Jefferson Lab did (p. 638)",
+  "why": "Jefferson Lab, 2001: nitrogen gave no error, helium did, in all its fixed monitors and all but one of the portable ones. The capillary type of cell is \"directly responsible\" (https://accelconf.web.cern.ch/p01/PAPERS/ROPB013.PDF, p. 637). Walsh and others, 2011: electrochemical sensors \"over-read the oxygen concentrations when atmospheres contain high levels of helium\" (doi 10.1016/j.jhazmat.2010.10.108). A sensor that reads high alarms late."
+ },
+ "helium_error": {
+  "true_oxygen_pct_when_an_uncorrected_cell_shows": {
+   "19.5": [
+    18.0,
+    18.5
+   ],
+   "18.0": [
+    15.0,
+    16.0
+   ]
+  },
+  "cls": "published, read off a graph by us: Mahoney and others, Jefferson Lab, PAC 2001, figure 5 (a typical measured cell) and figure 6 (their curve for one set in plain air); not a measurement of the product named here",
+  "source": "https://accelconf.web.cern.ch/p01/PAPERS/ROPB013.PDF"
+ },
+ "sensor_t90_s_assumed": 20.0,
+ "seconds_to_alarm": {
+  "leak_5_pct": 11.3,
+  "leak_20_pct": 8.5,
+  "vent_blocked_all_into_room": 7.1
+ },
+ "seconds_to_alarm_by_sensor": {
+  "leak_5_pct": {
+   "ceiling": {
+    "19.5": {
+     "air_s": 6.9,
+     "sensor_s": 11.3
+    },
+    "18.0": {
+     "air_s": 8.6,
+     "sensor_s": 15.1
+    }
+   },
+   "wall": {
+    "19.5": {
+     "air_s": 43.1,
+     "sensor_s": 50.4
+    },
+    "18.0": {
+     "air_s": 59.1,
+     "sensor_s": 67.4
+    }
+   }
+  },
+  "leak_20_pct": {
+   "ceiling": {
+    "19.5": {
+     "air_s": 6.1,
+     "sensor_s": 8.5
+    },
+    "18.0": {
+     "air_s": 6.5,
+     "sensor_s": 10.3
+    }
+   },
+   "wall": {
+    "19.5": {
+     "air_s": 25.1,
+     "sensor_s": 30.8
+    },
+    "18.0": {
+     "air_s": 30.1,
+     "sensor_s": 36.9
+    }
+   }
+  },
+  "vent_blocked_all_into_room": {
+   "ceiling": {
+    "19.5": {
+     "air_s": 5.3,
+     "sensor_s": 7.1
+    },
+    "18.0": {
+     "air_s": 5.6,
+     "sensor_s": 8.3
+    }
+   },
+   "wall": {
+    "19.5": {
+     "air_s": 13.6,
+     "sensor_s": 15.9
+    },
+    "18.0": {
+     "air_s": 14.3,
+     "sensor_s": 17.1
+    }
+   }
+  }
+ },
+ "quench_horn": {
+  "at_s": 0.25,
+  "trigger": "the quench detector that fires the heaters, and a break wire on each disc",
+  "disc_opens_at_s": 5.65,
+  "why": "In a full release the air at mouth height is gone about as fast as a sensor can answer. The coils know first."
+ },
+ "seconds_from_horn_to_pct_at_standing_mouth": {
+  "leak_5_pct": {
+   "19.5": 38.8,
+   "18.0": 53.2,
+   "16.0": 79.2,
+   "10.0": null,
+   "6.0": null
+  },
+  "leak_20_pct": {
+   "19.5": 22.8,
+   "18.0": 27.2,
+   "16.0": 32.8,
+   "10.0": 52.2,
+   "6.0": null
+  },
+  "vent_blocked_all_into_room": {
+   "19.5": 12.8,
+   "18.0": 13.8,
+   "16.0": 14.2,
+   "10.0": 15.2,
+   "6.0": 16.2
+  }
+ }
+}

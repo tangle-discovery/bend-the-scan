@@ -1,0 +1,1264 @@
+{
+ "what": "Every fit the machine relies on: warm, cold, and with the current on. One row per joint, taken part by part from cad/layout.py and the steps in build.json. -> fits.json\nShrink is per metre from 293 K, positive = gets smaller.",
+ "cls": "computed by hand rules on published shrink figures; contact and joints from the finite-element files named in each row",
+ "shrink_per_mille": {
+  "316L": {
+   "at_4K": 3.0,
+   "at_46K": 2.961,
+   "source": "NIST cryogenic materials page, curve fit, read"
+  },
+  "aluminium": {
+   "at_4K": 4.155,
+   "at_46K": 4.091,
+   "source": "NIST cryogenic materials page, curve fit, read (6061; 1100 taken as the same)"
+  },
+  "G-10 along the cloth": {
+   "at_4K": 2.46,
+   "at_46K": 2.312,
+   "source": "NIST cryogenic materials page, curve fit, read"
+  },
+  "G-10 through the cloth": {
+   "at_4K": 7.178,
+   "at_46K": 6.835,
+   "source": "NIST cryogenic materials page, curve fit, read"
+  },
+  "copper": {
+   "at_4K": 3.256,
+   "at_46K": 3.216,
+   "source": "NIST expansion coefficient of OFHC copper, integrated"
+  },
+  "Inconel 718": {
+   "at_4K": 2.389,
+   "at_46K": 2.356,
+   "source": "NIST cryogenic materials page, curve fit, read"
+  },
+  "Ti-6Al-4V": {
+   "at_4K": 1.736,
+   "at_46K": 1.714,
+   "source": "NIST cryogenic materials page, curve fit, read"
+  },
+  "Invar": {
+   "at_4K": 0.522,
+   "at_46K": 0.464,
+   "source": "NIST cryogenic materials page, curve fit, read"
+  },
+  "nylon": {
+   "at_4K": 13.891,
+   "at_46K": 13.399,
+   "source": "NIST cryogenic materials page, curve fit, read"
+  },
+  "winding, round the coil": {
+   "at_4K": 3.18,
+   "source": "mixture of copper, NbTi and epoxy, assumed"
+  },
+  "winding, along the bore": {
+   "at_4K": 3.39,
+   "source": "mixture of copper, NbTi and epoxy, assumed"
+  },
+  "winding, through its thickness": {
+   "at_4K": 3.467,
+   "source": "mixture of copper, NbTi and epoxy, assumed"
+  }
+ },
+ "assumed": [
+  "nut factor 0.20, +-30 %",
+  "torques where the drawing gives none: M8 18 N m, M6 8 N m, M5 4 N m",
+  "stiffness of the disc springs",
+  "shrink of the winding across its layers",
+  "band wire shrinks like 316L",
+  "strap glass shrinks like G-10 along the cloth",
+  "gradient coil grows 20e-6 per K",
+  "no part more than 50 K from its neighbour while cooling"
+ ],
+ "three_worst_by_hand": {
+  "copper heat sinks on their plates": "50 mm x (3.26 - 3.00) + 10 mm x (7.18 - 3.00) per mille = 0.055 mm",
+  "shield end plates, M5 screws": "8 mm x (4.09 - 2.96) per mille = 0.0090 mm; screw and stack give 1.8 kN per 0.01 mm",
+  "helium necks, both": "918 mm x 3.00 per mille = 2.75 mm at the vessel, plus 1.47 mm of its own, over 600 mm",
+  "cold head sleeve": "918 mm x 3.00 per mille = 2.75 mm at the vessel, plus 0.97 mm of its own, over 420 mm"
+ },
+ "not_covered": {
+  "note": "no row of their own: strap washers and bolts of the neck, burst disc and covers are warm, in one metal; the rest carry nothing",
+  "parts": [
+   "bolts_neck",
+   "bolts_burst",
+   "bridge_brackets",
+   "cover_studs",
+   "rf_spacers",
+   "bore_rings",
+   "strap_washers",
+   "doublers",
+   "port_collars",
+   "port_rings",
+   "relief_valve",
+   "vac_relief"
+  ]
+ },
+ "failed_as_first_drawn": [
+  "shield bobbin on the web",
+  "screws of plates, joint block, switch and lead socket",
+  "diodes under their clamp bar",
+  "wedge keys at the web (drawn until 24 December)",
+  "axial stop",
+  "shield end plates, M5 screws",
+  "glass strip in the slit of the shield bore tube",
+  "shield on its hangers",
+  "helium necks, both",
+  "cold head sleeve",
+  "shield chimneys to neck and sleeve rings",
+  "first stage of the cold head on its ring",
+  "radio shield inside the gradient coil"
+ ],
+ "still_open_in_the_drawing": [
+  "band on coil M1",
+  "band on coil M2",
+  "diodes under their clamp bar",
+  "bus wires in their troughs",
+  "blankets round shield and vessel",
+  "quench pipe"
+ ],
+ "rows": [
+  {
+   "id": "coil M1 on its former",
+   "parts": [
+    "coil_M1p",
+    "coil_M1m",
+    "former_main"
+   ],
+   "job": "the coil must not lift off and creep under current",
+   "warm": "bonded; pressed on by winding tension and band",
+   "warm_range": "band tension +-5 %",
+   "cold": "2.45 MPa",
+   "energised": "1.77 MPa left",
+   "needed": "above zero on average",
+   "shrinking": "helps: the winding shrinks 0.09 mm more in radius than the steel; the 1 mm liner gives back 0.004 mm",
+   "verdict": "ok",
+   "basis": "two finite-element codes; winding shrink 3.18 per mille round the coil is a mixture figure, assumed",
+   "thin_ring_check": {
+    "cold_MPa": 1.72,
+    "energised_MPa": 1.12,
+    "how": "three thin rings: former tube, winding, band. No cheeks and no webs: that is why M3 and S1, which sit in a pocket of thick steel, come out lower in the finite-element codes"
+   }
+  },
+  {
+   "id": "coil M2 on its former",
+   "parts": [
+    "coil_M2p",
+    "coil_M2m",
+    "former_main"
+   ],
+   "job": "the coil must not lift off and creep under current",
+   "warm": "bonded; pressed on by winding tension and band",
+   "warm_range": "band tension +-5 %",
+   "cold": "1.74 MPa",
+   "energised": "1.23 MPa left",
+   "needed": "above zero on average",
+   "shrinking": "helps: the winding shrinks 0.09 mm more in radius than the steel; the 1 mm liner gives back 0.004 mm",
+   "verdict": "ok on average; at the edge beside a cheek the glue is pulled, up to 0.4 MPa at one point of the mesh, which does not settle",
+   "basis": "two finite-element codes; winding shrink 3.18 per mille round the coil is a mixture figure, assumed",
+   "thin_ring_check": {
+    "cold_MPa": 1.83,
+    "energised_MPa": 1.25,
+    "how": "three thin rings: former tube, winding, band. No cheeks and no webs: that is why M3 and S1, which sit in a pocket of thick steel, come out lower in the finite-element codes"
+   }
+  },
+  {
+   "id": "coil M3 on its former",
+   "parts": [
+    "coil_M3p",
+    "coil_M3m",
+    "former_main"
+   ],
+   "job": "the coil must not lift off and creep under current",
+   "warm": "bonded; pressed on by winding tension and band",
+   "warm_range": "band tension +-5 %",
+   "cold": "1.63 MPa",
+   "energised": "0.86 MPa left",
+   "needed": "above zero on average",
+   "shrinking": "helps: the winding shrinks 0.09 mm more in radius than the steel; the 1 mm liner gives back 0.004 mm",
+   "verdict": "ok on average; at the edge beside a cheek the glue is pulled, up to 3.5 MPa at one point of the mesh, which does not settle",
+   "basis": "two finite-element codes; winding shrink 3.18 per mille round the coil is a mixture figure, assumed",
+   "thin_ring_check": {
+    "cold_MPa": 3.02,
+    "energised_MPa": 2.29,
+    "how": "three thin rings: former tube, winding, band. No cheeks and no webs: that is why M3 and S1, which sit in a pocket of thick steel, come out lower in the finite-element codes (not proved by a run)"
+   }
+  },
+  {
+   "id": "coil S1 on its former",
+   "parts": [
+    "coil_S1p",
+    "coil_S1m",
+    "s1_bobbin_p",
+    "s1_bobbin_m"
+   ],
+   "job": "the coil must not lift off and creep under current",
+   "warm": "bonded; pressed on by winding tension and band",
+   "warm_range": "band tension +-5 %",
+   "cold": "1.28 MPa",
+   "energised": "0.50 MPa left",
+   "needed": "above zero on average",
+   "shrinking": "helps: the winding shrinks 0.15 mm more in radius than the steel; the 1 mm liner gives back 0.004 mm",
+   "verdict": "ok on average; at the edge beside a cheek the glue is pulled, up to 3.7 MPa at one point of the mesh, which does not settle",
+   "basis": "two finite-element codes; winding shrink 3.18 per mille round the coil is a mixture figure, assumed",
+   "thin_ring_check": {
+    "cold_MPa": 2.32,
+    "energised_MPa": 1.37,
+    "how": "three thin rings: former tube, winding, band. No cheeks and no webs: that is why M3 and S1, which sit in a pocket of thick steel, come out lower in the finite-element codes (not proved by a run)"
+   }
+  },
+  {
+   "id": "coil S0 on its former",
+   "parts": [
+    "coil_S0",
+    "s0_bobbin"
+   ],
+   "job": "the coil must not lift off and creep under current",
+   "warm": "bonded; pressed on by winding tension and band",
+   "warm_range": "band tension +-5 %",
+   "cold": "1.55 MPa",
+   "energised": "1.26 MPa left",
+   "needed": "above zero on average",
+   "shrinking": "helps: the winding shrinks 0.15 mm more in radius than the steel; the 1 mm liner gives back 0.004 mm",
+   "verdict": "ok",
+   "basis": "thin rings only; winding shrink 3.18 per mille round the coil is a mixture figure, assumed",
+   "thin_ring_check": {
+    "cold_MPa": 1.55,
+    "energised_MPa": 1.26,
+    "how": "three thin rings: former tube, winding, band. No cheeks and no webs: that is why M3 and S1, which sit in a pocket of thick steel, come out lower in the finite-element codes"
+   }
+  },
+  {
+   "id": "coil M1 between its cheeks",
+   "parts": [
+    "coil_insul",
+    "former_main"
+   ],
+   "job": "the coil leans on one cheek and must not rattle",
+   "warm": "no gap, filled with resin",
+   "warm_range": "0 to 0.1 mm of resin",
+   "cold": "0.07 mm of air at the far cheek if the resin lets go",
+   "energised": "the force holds it on its own cheek. In a quench without heaters M1 turns by 15 kN: it crosses the gap once and stops",
+   "needed": "nothing, while the force keeps one direction",
+   "shrinking": "hurts: 3.39 per mille along the bore against 3.00 for steel",
+   "verdict": "opens on the side that carries nothing; accepted",
+   "fix": "none. The M3 wedges place the coil warm; they cannot follow it cold",
+   "basis": "winding shrink along the bore from wire pitch and epoxy, assumed"
+  },
+  {
+   "id": "coil M2 between its cheeks",
+   "parts": [
+    "coil_insul",
+    "former_main"
+   ],
+   "job": "the coil leans on one cheek and must not rattle",
+   "warm": "no gap, filled with resin",
+   "warm_range": "0 to 0.1 mm of resin",
+   "cold": "0.07 mm of air at the far cheek if the resin lets go",
+   "energised": "the force holds it on its own cheek. In a quench without heaters M2 turns by 109 kN: it crosses the gap once and stops",
+   "needed": "nothing, while the force keeps one direction",
+   "shrinking": "hurts: 3.39 per mille along the bore against 3.00 for steel",
+   "verdict": "opens on the side that carries nothing; accepted",
+   "fix": "none. The M3 wedges place the coil warm; they cannot follow it cold",
+   "basis": "winding shrink along the bore from wire pitch and epoxy, assumed"
+  },
+  {
+   "id": "coil M3 between its cheeks",
+   "parts": [
+    "coil_insul",
+    "former_main"
+   ],
+   "job": "the coil leans on one cheek and must not rattle",
+   "warm": "no gap, filled with resin",
+   "warm_range": "0 to 0.1 mm of resin",
+   "cold": "0.07 mm of air at the far cheek if the resin lets go",
+   "energised": "the force holds it on its own cheek",
+   "needed": "nothing, while the force keeps one direction",
+   "shrinking": "hurts: 3.39 per mille along the bore against 3.00 for steel",
+   "verdict": "opens on the side that carries nothing; accepted",
+   "fix": "none. The M3 wedges place the coil warm; they cannot follow it cold",
+   "basis": "winding shrink along the bore from wire pitch and epoxy, assumed"
+  },
+  {
+   "id": "coil S1 between its cheeks",
+   "parts": [
+    "coil_insul",
+    "former_main"
+   ],
+   "job": "the coil leans on one cheek and must not rattle",
+   "warm": "no gap, filled with resin",
+   "warm_range": "0 to 0.1 mm of resin",
+   "cold": "0.06 mm of air at the far cheek if the resin lets go",
+   "energised": "the force holds it on its own cheek. In a quench without heaters S1 turns by 70 kN: it crosses the gap once and stops",
+   "needed": "nothing, while the force keeps one direction",
+   "shrinking": "hurts: 3.39 per mille along the bore against 3.00 for steel",
+   "verdict": "opens on the side that carries nothing; accepted",
+   "fix": "none. The M3 wedges place the coil warm; they cannot follow it cold",
+   "basis": "winding shrink along the bore from wire pitch and epoxy, assumed"
+  },
+  {
+   "id": "coil S0 between its cheeks",
+   "parts": [
+    "coil_insul",
+    "former_main"
+   ],
+   "job": "the coil leans on one cheek and must not rattle",
+   "warm": "no gap, filled with resin",
+   "warm_range": "0 to 0.1 mm of resin",
+   "cold": "0.03 mm of air at the far cheek if the resin lets go",
+   "energised": "the force holds it on its own cheek",
+   "needed": "nothing, while the force keeps one direction",
+   "shrinking": "hurts: 3.39 per mille along the bore against 3.00 for steel",
+   "verdict": "opens on the side that carries nothing; accepted",
+   "fix": "none. The M3 wedges place the coil warm; they cannot follow it cold",
+   "basis": "winding shrink along the bore from wire pitch and epoxy, assumed"
+  },
+  {
+   "id": "band on coil M1",
+   "parts": [
+    "coil_bands"
+   ],
+   "job": "squeezes the coil on its former",
+   "warm": "200 MPa as wound",
+   "warm_range": "+-5 %, from the wire brake",
+   "cold": "about 151 MPa by thin rings",
+   "energised": "166 MPa",
+   "needed": "above zero, below about 750 (half of cold drawn wire, assumed)",
+   "shrinking": "hurts a little: the coil under it shrinks more. If this wire shrinks 0.3 per mille less than 316L, another 60 MPa go",
+   "verdict": "ok, least margin of the bands",
+   "fix": "measure the shrink of the band wire before ordering",
+   "basis": "band wire taken as 316L: no figure found for the 21-6-9 type",
+   "drawing_now": "still open"
+  },
+  {
+   "id": "band on coil M2",
+   "parts": [
+    "coil_bands"
+   ],
+   "job": "squeezes the coil on its former",
+   "warm": "200 MPa as wound",
+   "warm_range": "+-5 %, from the wire brake",
+   "cold": "about 144 MPa by thin rings",
+   "energised": "158 MPa",
+   "needed": "above zero, below about 750 (half of cold drawn wire, assumed)",
+   "shrinking": "hurts a little: the coil under it shrinks more. If this wire shrinks 0.3 per mille less than 316L, another 60 MPa go",
+   "verdict": "ok, least margin of the bands",
+   "fix": "measure the shrink of the band wire before ordering",
+   "basis": "band wire taken as 316L: no figure found for the 21-6-9 type",
+   "drawing_now": "still open"
+  },
+  {
+   "id": "band on coil M3",
+   "parts": [
+    "coil_bands"
+   ],
+   "job": "squeezes the coil on its former",
+   "warm": "400 MPa as wound",
+   "warm_range": "+-5 %, from the wire brake",
+   "cold": "about 300 MPa by thin rings",
+   "energised": "332 MPa",
+   "needed": "above zero, below about 750 (half of cold drawn wire, assumed)",
+   "shrinking": "hurts a little: the coil under it shrinks more. If this wire shrinks 0.3 per mille less than 316L, another 60 MPa go",
+   "verdict": "ok",
+   "basis": "band wire taken as 316L: no figure found for the 21-6-9 type"
+  },
+  {
+   "id": "band on coil S1",
+   "parts": [
+    "coil_bands"
+   ],
+   "job": "squeezes the coil on its former",
+   "warm": "600 MPa as wound",
+   "warm_range": "+-5 %, from the wire brake",
+   "cold": "about 464 MPa by thin rings",
+   "energised": "550 MPa",
+   "needed": "above zero, below about 750 (half of cold drawn wire, assumed)",
+   "shrinking": "hurts a little: the coil under it shrinks more. If this wire shrinks 0.3 per mille less than 316L, another 60 MPa go",
+   "verdict": "ok",
+   "basis": "band wire taken as 316L: no figure found for the 21-6-9 type"
+  },
+  {
+   "id": "band on coil S0",
+   "parts": [
+    "coil_bands",
+    "coil_S0"
+   ],
+   "job": "squeezes the coil on its former",
+   "warm": "400 MPa as wound",
+   "warm_range": "+-5 %",
+   "cold": "about 288 MPa",
+   "energised": "about 309 MPa",
+   "needed": "above zero",
+   "shrinking": "as above",
+   "verdict": "ok",
+   "basis": "thin rings only"
+  },
+  {
+   "id": "ground liners and heater foils",
+   "parts": [
+    "coil_insul",
+    "q_heaters"
+   ],
+   "job": "insulation must not crush",
+   "warm": "1.0 mm glass-epoxy; 0.7 mm heater pack",
+   "warm_range": "+-0.05 mm",
+   "cold": "2.5 MPa at most",
+   "energised": "5.5 MPa at the thrust side of M3",
+   "needed": "below about 400 MPa (G-10 through the cloth, from memory)",
+   "shrinking": "small: 0.004 mm",
+   "verdict": "ok",
+   "basis": "hand"
+  },
+  {
+   "id": "shield bobbin on the web",
+   "parts": [
+    "s1_bobbin_p",
+    "s1_bobbin_m",
+    "web_p",
+    "web_m",
+    "bolts_s1"
+   ],
+   "job": "36 M12 a side hold 321 kN outward",
+   "warm": "29 kN each at 70 N m",
+   "warm_range": "20 to 38 kN",
+   "cold": "29 kN: all 316L, nothing changes",
+   "energised": "39 kN beside the tie bars; the seat lifts 0.13 mm at its inner edge",
+   "needed": "seat closed; screw below 50.6 kN",
+   "shrinking": "nothing: one steel",
+   "verdict": "OPENS at full field, not because of the cold",
+   "fix": "screw circle 875 -> 862 mm (agreed): gap 0.05 mm, screws 37 kN",
+   "basis": "joint3d.json, joint3d_screws_at_862.json",
+   "drawing_now": "changed"
+  },
+  {
+   "id": "tie bar ends on the webs",
+   "parts": [
+    "tie_bars",
+    "web_p",
+    "web_m",
+    "bolts_tie"
+   ],
+   "job": "27 kN each outward, 6 kN inward in a failed quench",
+   "warm": "72 kN clamp at 290 N m; lengths alike to 0.04 mm",
+   "warm_range": "51 to 94 kN",
+   "cold": "72 kN",
+   "energised": "76 kN; end face shut to 1 micrometres",
+   "needed": "above 27 kN",
+   "shrinking": "nothing at one temperature. Bars 50 K colder than the former while cooling: 0.8 mm short; each web bends 0.4 mm, about 40 MPa by hand",
+   "verdict": "ok",
+   "fix": "no disc springs (agreed): a 40 mm spring overlaps the bobbin by 3 mm",
+   "basis": "joint3d.json; hand"
+  },
+  {
+   "id": "web plates on the centre tube",
+   "parts": [
+    "web_p",
+    "web_m",
+    "former_main"
+   ],
+   "job": "one piece after welding",
+   "warm": "shrunk on and welded",
+   "warm_range": "",
+   "cold": "no change",
+   "energised": "216 MPa beside the bars, clamp included",
+   "needed": "below 431 MPa",
+   "shrinking": "nothing: one steel",
+   "verdict": "ok",
+   "basis": "joint3d_screws_at_862.json"
+  },
+  {
+   "id": "M3 keeper on the end tube",
+   "parts": [
+    "keeper_p",
+    "keeper_m",
+    "former_main",
+    "bolts_keeper"
+   ],
+   "job": "outer cheek of the end coil",
+   "warm": "0.1 mm slide fit; 16 M10 at 35 N m, 17 kN each",
+   "warm_range": "12 to 23 kN",
+   "cold": "no change",
+   "energised": "no load at full field; 167 kN at the bound, factor 1.9 in shear",
+   "needed": "screws whole",
+   "shrinking": "nothing: one steel",
+   "verdict": "ok",
+   "basis": "shield_reversal.json"
+  },
+  {
+   "id": "split bobbin, saddles and shims of coil S0",
+   "parts": [
+    "s0_bobbin",
+    "s0_saddles",
+    "tie_bars"
+   ],
+   "job": "centre the smallest coil",
+   "warm": "shims ground to size, no gap",
+   "warm_range": "+-0.02 mm",
+   "cold": "no change",
+   "energised": "no lengthwise force; the hoop pull stays in the coil",
+   "needed": "within 0.1 mm",
+   "shrinking": "nothing at one temperature; up to 0.7 mm in radius while cooling, taken by sliding in the clamps",
+   "verdict": "ok",
+   "basis": "hand"
+  },
+  {
+   "id": "copper heat sinks on their plates",
+   "parts": [
+    "q_sinks",
+    "bus_plates",
+    "bolts_sinks"
+   ],
+   "job": "hold up to 25 kg on four M8 and keep the copper pressed",
+   "warm": "11 kN each at 18 N m (assumed: the drawing gives none)",
+   "warm_range": "+-30 %",
+   "cold": "10.3 kN with disc springs, 5.9 without",
+   "energised": "after a failed quench the copper is at 223 K, the screws still cold: it grows 0.11 mm and the clamp rises by 2 kN",
+   "needed": "about 1 kN each: 1.0 kN of weight at 4 g, held by friction",
+   "shrinking": "hurts: the stack shrinks 55 micrometres more than the screws",
+   "verdict": "ok, but only with springs",
+   "fix": "two disc springs in series per screw with 0.4 mm of travel; write 18 N m on the drawing",
+   "basis": "spring 20 kN/mm assumed",
+   "hand": "50 mm x (3.26 - 3.00) + 10 mm x (7.18 - 3.00) per mille = 0.055 mm",
+   "drawing_now": "changed"
+  },
+  {
+   "id": "copper heat sinks, sideways",
+   "parts": [
+    "q_sinks",
+    "bus_plates"
+   ],
+   "job": "screws must not be bent",
+   "warm": "screws 279 mm apart",
+   "warm_range": "",
+   "cold": "the copper draws each pair in 0.11 mm more than the plate, each side",
+   "energised": "same",
+   "needed": "0.2 mm of free play",
+   "shrinking": "hurts",
+   "verdict": "needs free play",
+   "fix": "one round hole, the rest slots; bushes with 0.3 mm play",
+   "basis": "hand",
+   "drawing_now": "changed"
+  },
+  {
+   "id": "mounting plates on the tie bars",
+   "parts": [
+    "bus_plates",
+    "tie_bars"
+   ],
+   "job": "bridge two bars",
+   "warm": "4 M8 per plate, bars 429 mm apart",
+   "warm_range": "",
+   "cold": "the bars come 0.12 mm closer than the plate shrinks, each side",
+   "energised": "same",
+   "needed": "0.2 mm of free play",
+   "shrinking": "hurts: steel shrinks more than the plate",
+   "verdict": "needs free play",
+   "fix": "slots at one side of each plate",
+   "basis": "hand",
+   "drawing_now": "changed"
+  },
+  {
+   "id": "screws of plates, joint block, switch and lead socket",
+   "parts": [
+    "bus_plates",
+    "joints",
+    "pswitch",
+    "lead_socket"
+   ],
+   "job": "hold the joints still",
+   "warm": "11 kN per M8 at 18 N m (assumed)",
+   "warm_range": "+-30 %",
+   "cold": "10.5 kN with a disc spring, 6.6 without",
+   "energised": "same",
+   "needed": "no movement: 0.01 mm of slip can quench a joint",
+   "shrinking": "hurts: 10 mm of G-10 shrinks 42 micrometres more than the screw",
+   "verdict": "LOSES 42 % of its clamp without a spring",
+   "fix": "a disc spring under every screw that goes through G-10",
+   "basis": "spring stiffness assumed",
+   "drawing_now": "changed"
+  },
+  {
+   "id": "diodes under their clamp bar",
+   "parts": [
+    "qprot",
+    "q_sinks"
+   ],
+   "job": "a pressed diode needs its makers clamping force",
+   "warm": "6.7 kN per M6 at 8 N m, four of them (assumed)",
+   "warm_range": "+-30 %",
+   "cold": "6.6 kN with the springs drawn, 5.8 without",
+   "energised": "the copper warms, the clamp rises",
+   "needed": "the makers force: not known, no diode chosen",
+   "shrinking": "hurts: 8 micrometres",
+   "verdict": "NOT CHECKED against a real diode",
+   "fix": "choose the diode, then size the springs for its force",
+   "basis": "stack taken as 30 mm of copper, assumed",
+   "drawing_now": "still open"
+  },
+  {
+   "id": "copper straps on the heat sinks",
+   "parts": [
+    "sink_straps",
+    "q_sinks"
+   ],
+   "job": "carry up to 382 A for seconds",
+   "warm": "6.7 kN per M6",
+   "warm_range": "+-30 %",
+   "cold": "6.3 kN",
+   "energised": "same",
+   "needed": "above about 2 kN",
+   "shrinking": "small: 0.8 micrometres",
+   "verdict": "ok",
+   "fix": "tin both faces",
+   "basis": "hand"
+  },
+  {
+   "id": "bus wires in their troughs",
+   "parts": [
+    "bus"
+   ],
+   "job": "no wire may twitch",
+   "warm": "bonded, laced every 50 mm",
+   "warm_range": "",
+   "cold": "over 0.5 m the copper gets 0.13 mm shorter than the steel it hangs on",
+   "energised": "forces on each pair cancel",
+   "needed": "a bend in every run",
+   "shrinking": "hurts, little",
+   "verdict": "ok if every run has a bend",
+   "fix": "no straight run longer than 0.3 m between two clamps",
+   "basis": "hand",
+   "drawing_now": "still open"
+  },
+  {
+   "id": "former ends in the end plate lips",
+   "parts": [
+    "former_main",
+    "he_end_p",
+    "he_end_m"
+   ],
+   "job": "new seat for the whole weight, in place of the wedge keys",
+   "warm": "0.20 mm in radius",
+   "warm_range": "0.10 to 0.35 mm",
+   "cold": "0.20 mm: one steel",
+   "energised": "no net force",
+   "needed": "slides together warm",
+   "shrinking": "nothing at one temperature. Vessel 50 K colder than the former while cooling: it would be 0.39 mm smaller, so it grips by 0.19 mm, about 80 MPa of hoop stress if only the lip gives",
+   "verdict": "ok if cooled slowly",
+   "fix": "keep the 50 K rule of build.json, step cooldown",
+   "basis": "16e-6 per K near room temperature, from memory; hand",
+   "drawing_now": "changed"
+  },
+  {
+   "id": "wedge keys at the web (drawn until 24 December)",
+   "parts": [
+    "cm_keys",
+    "web_p",
+    "web_m",
+    "he_shell"
+   ],
+   "job": "centre the cold mass and pass its weight",
+   "warm": "driven tight",
+   "warm_range": "",
+   "cold": "no change at one temperature",
+   "energised": "",
+   "needed": "",
+   "shrinking": "vessel 50 K colder: the shell shrinks 0.73 mm onto eight keys",
+   "verdict": "CRUSHES the bare 6 mm shell: about 940 MPa at 4 g",
+   "fix": "take them out; use the seats above",
+   "basis": "shell_loads.json",
+   "drawing_now": "changed: keys gone"
+  },
+  {
+   "id": "axial stop",
+   "parts": [
+    "axial_stop",
+    "former_main",
+    "he_end_m"
+   ],
+   "job": "holds 67 kN at 2 g along the bore",
+   "warm": "named in the text; no part drawn before 24 December",
+   "warm_range": "",
+   "cold": "",
+   "energised": "no net force",
+   "needed": "a part",
+   "shrinking": "",
+   "verdict": "MISSING",
+   "fix": "eight pads 30 x 30 x 8.1 mm welded to the service end plate, facing the former end; the other end stays free",
+   "basis": "cad/layout.py read",
+   "drawing_now": "changed"
+  },
+  {
+   "id": "helium bore tube inside the former",
+   "parts": [
+    "he_bore",
+    "former_main"
+   ],
+   "job": "must not touch",
+   "warm": "2.0 mm",
+   "warm_range": "1.5 mm at least",
+   "cold": "2.0 mm",
+   "energised": "inside pressure pushes the tube away",
+   "needed": "above 0",
+   "shrinking": "nothing: one steel",
+   "verdict": "ok",
+   "basis": "cad/export/clearance.json"
+  },
+  {
+   "id": "straps",
+   "parts": [
+    "straps",
+    "strap_rods"
+   ],
+   "job": "all must stay tight at rest",
+   "warm": "22 kN each",
+   "warm_range": "+-10 %, build.json step suspend",
+   "cold": "14.4 kN",
+   "energised": "no net force; at rest 24.3 kN in the upper, 4.5 in the lower",
+   "needed": "lower strap above 0; the 4.7 kN that the helium pressure pushes down through the three open tubes are counted",
+   "shrinking": "hurts: the lugs move in 2.8 mm, which slackens more than the strap itself tightens by shrinking 0.55 mm: 7.6 kN lost",
+   "verdict": "ok: 2.3 kN left in the worst corner",
+   "fix": "pretension raised from 20 to 22 kN; measure again cold, from outside, under the caps",
+   "basis": "heat.json"
+  },
+  {
+   "id": "strap pins in lugs and forks",
+   "parts": [
+    "he_lugs",
+    "straps",
+    "strap_rods"
+   ],
+   "job": "a loose pin that stays loose",
+   "warm": "20 mm pin, 0.05 to 0.10 mm play",
+   "warm_range": "",
+   "cold": "0.012 mm less play",
+   "energised": "",
+   "needed": "above 0",
+   "shrinking": "hurts, little: the steel hole shrinks more than the Inconel pin",
+   "verdict": "ok",
+   "fix": "20 mm, not 12: the 12 mm pin bends beyond yield at 4 g (load_path.json)",
+   "basis": "hand",
+   "drawing_now": "changed"
+  },
+  {
+   "id": "shield end plates, M5 screws",
+   "parts": [
+    "shield_bore",
+    "shield_shell",
+    "shield_end_p",
+    "shield_end_m"
+   ],
+   "job": "press the joint so that heat crosses it",
+   "warm": "4.0 kN per M5 at 4 N m (assumed)",
+   "warm_range": "+-30 %",
+   "cold": "2.4 kN; 3.9 with a disc spring",
+   "energised": "eddy forces in a quench not in this row",
+   "needed": "as much as can be had: contact heat follows clamp",
+   "shrinking": "hurts: 8 mm of aluminium shrinks 9 micrometres more than the screw",
+   "verdict": "LOSES 41 % of its clamp",
+   "fix": "a copper-beryllium disc spring under each screw, or aluminium screws. Not Invar washers: Invar is magnetic",
+   "basis": "spring 8 kN/mm assumed",
+   "hand": "8 mm x (4.09 - 2.96) per mille = 0.0090 mm; screw and stack give 1.8 kN per 0.01 mm",
+   "drawing_now": "changed"
+  },
+  {
+   "id": "glass strip in the slit of the shield bore tube",
+   "parts": [
+    "shield_bore"
+   ],
+   "job": "closes the slit without letting current round",
+   "warm": "bonded, 1.6 m long",
+   "warm_range": "",
+   "cold": "the tube gets 2.9 mm shorter than a free strip",
+   "energised": "",
+   "needed": "bond shear below about 15 MPa (assumed)",
+   "shrinking": "hurts: a long strip pushes at both ends of the bond",
+   "verdict": "LIKELY TO PEEL at the ends",
+   "fix": "pieces of 100 mm with 3 mm between them, each one riveted",
+   "basis": "hand; no bond test",
+   "drawing_now": "changed"
+  },
+  {
+   "id": "shield on its hangers",
+   "parts": [
+    "shield_ties",
+    "shield_tie_lugs",
+    "shield_shell",
+    "vac_shell"
+   ],
+   "job": "hang 246 kg at 50 K from the warm vessel",
+   "warm": "eight glass ties 151 mm long, set to length by an eccentric",
+   "warm_range": "",
+   "cold": "each end on the shield moves 5.0 mm toward the middle of the machine, so the two pins come 0.45 mm closer; the tie itself shrinks only 0.20 mm",
+   "energised": "",
+   "needed": "all eight just tight",
+   "shrinking": "helps too much: the slanted ties go loose",
+   "verdict": "GOES LOOSE by 0.25 mm; the shield drops by about that much and can rattle",
+   "fix": "less slant: outer end 33 mm nearer the middle than the inner end, not 45. Then the two effects cancel and the ties stay as they were set",
+   "basis": "cad/layout.py read; hand",
+   "drawing_now": "changed"
+  },
+  {
+   "id": "gap: vacuum bore tube to shield bore",
+   "parts": [
+    "mli_he",
+    "mli_shield",
+    "vac_bore",
+    "vac_end_p",
+    "vac_end_m"
+   ],
+   "job": "room for the blankets, no touching",
+   "warm": "14.8 mm",
+   "warm_range": "roundness 2 to 3 mm, build.json",
+   "cold": "13.0 mm",
+   "energised": "",
+   "needed": "10.5 mm",
+   "shrinking": "hurts",
+   "verdict": "ok",
+   "basis": "cad/export/clearance.json, made by the CAD engineer"
+  },
+  {
+   "id": "gap: shield bore to helium bore tube",
+   "parts": [
+    "mli_he",
+    "mli_shield",
+    "vac_bore",
+    "vac_end_p",
+    "vac_end_m"
+   ],
+   "job": "room for the blankets, no touching",
+   "warm": "4.6 mm",
+   "warm_range": "roundness 2 to 3 mm, build.json",
+   "cold": "5.0 mm",
+   "energised": "",
+   "needed": "4.3 mm",
+   "shrinking": "helps",
+   "verdict": "ok",
+   "basis": "cad/export/clearance.json, made by the CAD engineer"
+  },
+  {
+   "id": "gap: helium shell to shield shell",
+   "parts": [
+    "mli_he",
+    "mli_shield",
+    "vac_bore",
+    "vac_end_p",
+    "vac_end_m"
+   ],
+   "job": "room for the blankets, no touching",
+   "warm": "9.9 mm",
+   "warm_range": "roundness 2 to 3 mm, build.json",
+   "cold": "9.0 mm",
+   "energised": "",
+   "needed": "7.0 mm",
+   "shrinking": "hurts",
+   "verdict": "ok",
+   "basis": "cad/export/clearance.json, made by the CAD engineer"
+  },
+  {
+   "id": "gap: shield shell to vacuum shell, after outer blanket",
+   "parts": [
+    "mli_he",
+    "mli_shield",
+    "vac_bore",
+    "vac_end_p",
+    "vac_end_m"
+   ],
+   "job": "room for the blankets, no touching",
+   "warm": "20.3 mm",
+   "warm_range": "roundness 2 to 3 mm, build.json",
+   "cold": "24.0 mm",
+   "energised": "",
+   "needed": "10.0 mm",
+   "shrinking": "helps",
+   "verdict": "ok",
+   "basis": "cad/export/clearance.json, made by the CAD engineer"
+  },
+  {
+   "id": "gap: helium end to shield end",
+   "parts": [
+    "mli_he",
+    "mli_shield",
+    "vac_bore",
+    "vac_end_p",
+    "vac_end_m"
+   ],
+   "job": "room for the blankets, no touching",
+   "warm": "6.8 mm",
+   "warm_range": "roundness 2 to 3 mm, build.json",
+   "cold": "6.0 mm",
+   "energised": "",
+   "needed": "5.0 mm",
+   "shrinking": "hurts",
+   "verdict": "ok",
+   "basis": "cad/export/clearance.json, made by the CAD engineer"
+  },
+  {
+   "id": "gap: shield end to vacuum end, after blanket",
+   "parts": [
+    "mli_he",
+    "mli_shield",
+    "vac_bore",
+    "vac_end_p",
+    "vac_end_m"
+   ],
+   "job": "room for the blankets, no touching",
+   "warm": "7.8 mm",
+   "warm_range": "roundness 2 to 3 mm, build.json",
+   "cold": "11.0 mm",
+   "energised": "",
+   "needed": "3.0 mm",
+   "shrinking": "helps",
+   "verdict": "ok",
+   "basis": "cad/export/clearance.json, made by the CAD engineer"
+  },
+  {
+   "id": "gap: helium bore tube to former",
+   "parts": [
+    "mli_he",
+    "mli_shield",
+    "vac_bore",
+    "vac_end_p",
+    "vac_end_m"
+   ],
+   "job": "room for the blankets, no touching",
+   "warm": "2.0 mm",
+   "warm_range": "roundness 2 to 3 mm, build.json",
+   "cold": "2.0 mm",
+   "energised": "",
+   "needed": "1.5 mm",
+   "shrinking": "hurts",
+   "verdict": "ok",
+   "basis": "cad/export/clearance.json, made by the CAD engineer"
+  },
+  {
+   "id": "gap: gradient coil to warm bore",
+   "parts": [
+    "mli_he",
+    "mli_shield",
+    "vac_bore",
+    "vac_end_p",
+    "vac_end_m"
+   ],
+   "job": "room for the blankets, no touching",
+   "warm": "11.0 mm",
+   "warm_range": "roundness 2 to 3 mm, build.json",
+   "cold": "11.0 mm",
+   "energised": "",
+   "needed": "5.0 mm",
+   "shrinking": "hurts",
+   "verdict": "ok",
+   "basis": "cad/export/clearance.json, made by the CAD engineer"
+  },
+  {
+   "id": "blankets round shield and vessel",
+   "parts": [
+    "mli_shield",
+    "mli_he"
+   ],
+   "job": "loose layers; squeezed layers leak heat",
+   "warm": "wrapped",
+   "warm_range": "",
+   "cold": "a closed 5.9 m turn pulls about 20 mm tighter than the aluminium",
+   "energised": "",
+   "needed": "slack",
+   "shrinking": "hurts: polyester shrinks about twice as much",
+   "verdict": "needs slack",
+   "fix": "40 mm of slack per turn at the seams",
+   "basis": "polyester shrink about 8 per mille, assumed: NIST gives none",
+   "drawing_now": "still open"
+  },
+  {
+   "id": "helium necks, both",
+   "parts": [
+    "neck_he",
+    "neck_vac"
+   ],
+   "job": "join the helium vessel to a flange that stays warm and still",
+   "warm": "plain 0.4 mm tube as first drawn",
+   "warm_range": "",
+   "cold": "pulled 4.2 mm: the vessel wall moves in 2.8 mm and the tube itself wants to be 1.5 mm shorter. Its foot also moves 1.0 mm along the bore",
+   "energised": "",
+   "needed": "stretch below 0.1 %",
+   "shrinking": "hurts",
+   "verdict": "YIELDS as first drawn: 7.0 per mille, 1410 MPa if it stayed elastic. It would lift the cold mass with about 47 kN",
+   "fix": "convoluted tube, which heat.json and decisions.jsonl already assume: 6 mm of travel along, 2 mm sideways",
+   "basis": "flow stress 300 MPa assumed for the pull",
+   "hand": "918 mm x 3.00 per mille = 2.75 mm at the vessel, plus 1.47 mm of its own, over 600 mm",
+   "drawing_now": "changed"
+  },
+  {
+   "id": "cold head sleeve",
+   "parts": [
+    "ch_sleeve",
+    "turret"
+   ],
+   "job": "join the helium vessel to a flange that stays warm and still",
+   "warm": "plain 0.4 mm tube as first drawn",
+   "warm_range": "",
+   "cold": "pulled 3.7 mm: the vessel wall moves in 2.8 mm and the tube itself wants to be 1.0 mm shorter. Its foot also moves 0.3 mm along the bore",
+   "energised": "",
+   "needed": "stretch below 0.1 %",
+   "shrinking": "hurts",
+   "verdict": "YIELDS as first drawn: 8.9 per mille, 1775 MPa if it stayed elastic. It would lift the cold mass with about 57 kN",
+   "fix": "convoluted tube, which heat.json and decisions.jsonl already assume: 6 mm of travel along, 2 mm sideways. Keep the top 220 mm plain, down to the first-stage ring, so that the ring sits firm",
+   "basis": "flow stress 300 MPa assumed for the pull",
+   "hand": "918 mm x 3.00 per mille = 2.75 mm at the vessel, plus 0.97 mm of its own, over 420 mm",
+   "drawing_now": "changed"
+  },
+  {
+   "id": "shield chimneys to neck and sleeve rings",
+   "parts": [
+    "sh_chimney",
+    "neck_sh",
+    "ch_sleeve",
+    "neck_he"
+   ],
+   "job": "carry the shield heat to the first stage",
+   "warm": "ring soldered to the tube, bolted to the chimney",
+   "warm_range": "",
+   "cold": "the foot of the chimney moves in 3.8 mm; the ring does not follow",
+   "energised": "",
+   "needed": "5 mm of free travel",
+   "shrinking": "hurts",
+   "verdict": "TEARS the 0.4 mm tube or the solder as first drawn",
+   "fix": "copper braids between chimney and ring, 5 mm of travel; heat.py allows them 1 K",
+   "basis": "hand",
+   "drawing_now": "changed"
+  },
+  {
+   "id": "first stage of the cold head on its ring",
+   "parts": [
+    "coldhead",
+    "ch_sleeve",
+    "ch_plate",
+    "bolts_turret"
+   ],
+   "job": "38 W cross a dry taper",
+   "warm": "taper fit; the flange is pulled down on its O-ring",
+   "warm_range": "",
+   "cold": "sleeve and cylinder are both steel from 293 to 46 K over 220 mm: they shrink alike within 0.05 mm",
+   "energised": "",
+   "needed": "firm contact, always",
+   "shrinking": "neutral, if the sleeve above the ring is a plain tube",
+   "verdict": "two stops for one screw: flange and taper cannot both be home. MAY NOT TOUCH",
+   "fix": "let the taper seat first: a sliding O-ring in the flange and disc springs under the 12 M10, 0.5 mm of travel; indium foil on the taper",
+   "basis": "hand",
+   "drawing_now": "changed"
+  },
+  {
+   "id": "second stage and condenser in the sleeve",
+   "parts": [
+    "recond",
+    "coldhead",
+    "ch_sleeve"
+   ],
+   "job": "turns gas to liquid; hangs free in the gas",
+   "warm": "12 mm all round",
+   "warm_range": "",
+   "cold": "0.3 mm sideways",
+   "energised": "",
+   "needed": "above 0",
+   "shrinking": "nothing to lose: the gas carries the heat, no contact needed",
+   "verdict": "ok",
+   "basis": "hand"
+  },
+  {
+   "id": "condenser on the second stage",
+   "parts": [
+    "recond",
+    "coldhead"
+   ],
+   "job": "1.5 W across indium foil",
+   "warm": "4.0 kN per M5, six of them",
+   "warm_range": "+-30 %",
+   "cold": "3.5 kN, 4.0 with a disc spring",
+   "energised": "",
+   "needed": "indium pressed above about 10 MPa",
+   "shrinking": "hurts, 2.6 micrometres; and indium creeps",
+   "verdict": "ok with springs",
+   "fix": "a disc spring under each M5",
+   "basis": "10 mm of copper assumed",
+   "drawing_now": "changed"
+  },
+  {
+   "id": "vent header, burst disc and their seals",
+   "parts": [
+    "neck_top",
+    "burst",
+    "instr"
+   ],
+   "job": "gas-tight at the warm flange",
+   "warm": "12 M8 on indium",
+   "warm_range": "",
+   "cold": "stays warm, except for minutes during a quench",
+   "energised": "",
+   "needed": "tight again after a quench",
+   "shrinking": "the flange cools before its screws and loosens for a while",
+   "verdict": "ok with a rule",
+   "fix": "retighten once after the first cooldown; leak check after every quench",
+   "basis": "judgement"
+  },
+  {
+   "id": "quench pipe",
+   "parts": [
+    "quench_pipe"
+   ],
+   "job": "leads the gas outdoors",
+   "warm": "V-band clamps",
+   "warm_range": "",
+   "cold": "a 5 m straight run at 80 K gets 14 mm shorter",
+   "energised": "",
+   "needed": "free to move",
+   "shrinking": "hurts",
+   "verdict": "needs a bellows",
+   "fix": "one bellows per straight run with 20 mm of travel, on sliding supports",
+   "basis": "5 m assumed: the pipe outside the machine is not drawn",
+   "drawing_now": "still open"
+  },
+  {
+   "id": "pull-out leads in their socket",
+   "parts": [
+    "leads",
+    "lead_socket"
+   ],
+   "job": "carry 382 A while ramping",
+   "warm": "plugged in cold",
+   "warm_range": "",
+   "cold": "the socket sinks 2.4 mm with the cold mass; the lead gets about 1.3 mm shorter",
+   "energised": "",
+   "needed": "10 mm of contact left",
+   "shrinking": "hurts, both the same way",
+   "verdict": "ok if long enough",
+   "fix": "20 mm of contact; lead flange able to follow 5 mm down",
+   "basis": "lead 0.65 m, 60 % of full shrink, assumed",
+   "drawing_now": "changed"
+  },
+  {
+   "id": "gradient coil in the bore",
+   "parts": [
+    "grad_mounts",
+    "grad_body",
+    "grad_cool",
+    "grad_leads",
+    "vac_bore"
+   ],
+   "job": "hold 0.75 t and pass no noise",
+   "warm": "rubber pads 11 mm thick, wedged up",
+   "warm_range": "+-0.5 mm",
+   "cold": "never cold",
+   "energised": "at 60 C it is 0.35 mm bigger in radius and 1.1 mm longer",
+   "needed": "pads always pressed",
+   "shrinking": "growing helps: pads squeezed 3 % more",
+   "verdict": "ok",
+   "fix": "draw the wedges up again after the first warm run: rubber creeps",
+   "basis": "20e-6 per K for the cast coil, assumed; 60 C from gradient.json"
+  },
+  {
+   "id": "radio shield inside the gradient coil",
+   "parts": [
+    "rf_shield",
+    "grad_body"
+   ],
+   "job": "must not buzz",
+   "warm": "spacer rings, snug",
+   "warm_range": "0.2 mm",
+   "cold": "never cold",
+   "energised": "the gradient bore opens 0.27 mm",
+   "needed": "light contact",
+   "shrinking": "growing hurts",
+   "verdict": "COMES LOOSE when hot",
+   "fix": "spacer rings with a 2 mm rubber facing",
+   "basis": "as above",
+   "drawing_now": "changed"
+  },
+  {
+   "id": "shim trays in their slots",
+   "parts": [
+    "shim_trays",
+    "shim_iron",
+    "grad_body"
+   ],
+   "job": "slide by hand, never jam",
+   "warm": "1.0 mm all round",
+   "warm_range": "+-0.3 mm",
+   "cold": "never cold",
+   "energised": "a 1.39 m tray grows 0.4 mm more than the coil",
+   "needed": "one end free",
+   "shrinking": "fixed at the service end only, so it can",
+   "verdict": "ok",
+   "basis": "28e-6 per K for glass-filled nylon, assumed"
+  },
+  {
+   "id": "birdcage strips on the patient tube",
+   "parts": [
+    "bc_rungs",
+    "bc_rings",
+    "bc_caps",
+    "bore_liner"
+   ],
+   "job": "solder must not crack",
+   "warm": "riveted every 0.1 m",
+   "warm_range": "",
+   "cold": "never cold",
+   "energised": "20 K warmer, a 0.5 m rung grows 0.07 mm more than the tube",
+   "needed": "capacitor leads that can bend",
+   "shrinking": "small",
+   "verdict": "ok",
+   "basis": "10e-6 per K for the tube, assumed"
+  },
+  {
+   "id": "patient tube, covers, table",
+   "parts": [
+    "bore_liner",
+    "cover_front",
+    "cover_rear",
+    "cover_barrel",
+    "bridge",
+    "tabletop",
+    "pedestal"
+   ],
+   "job": "even gaps",
+   "warm": "4 to 10 mm",
+   "warm_range": "",
+   "cold": "room temperature",
+   "energised": "",
+   "needed": "above 0",
+   "shrinking": "none",
+   "verdict": "ok",
+   "basis": "cad/layout.py"
+  },
+  {
+   "id": "feet on their pads",
+   "parts": [
+    "feet",
+    "pads"
+   ],
+   "job": "level bore",
+   "warm": "weight on rubber and cork",
+   "warm_range": "0.2 mm per metre",
+   "cold": "room temperature",
+   "energised": "",
+   "needed": "level",
+   "shrinking": "none; the pads creep",
+   "verdict": "ok",
+   "fix": "level again after a month",
+   "basis": "judgement"
+  },
+  {
+   "id": "strap ports and vacuum seals",
+   "parts": [
+    "strap_ports",
+    "vac_valve",
+    "vac_shell"
+   ],
+   "job": "vacuum-tight O-rings",
+   "warm": "caps with FKM rings",
+   "warm_range": "",
+   "cold": "room temperature, unless the vacuum is lost: FKM goes stiff below about 250 K",
+   "energised": "",
+   "needed": "tight",
+   "shrinking": "none in use",
+   "verdict": "ok",
+   "basis": "from memory"
+  }
+ ]
+}

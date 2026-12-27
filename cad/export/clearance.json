@@ -1,0 +1,507 @@
+{
+ "clashes": [],
+ "intended_overlaps": [
+  {
+   "a": "lead_socket",
+   "b": "leads",
+   "mm3": 16265
+  },
+  {
+   "a": "axial_stop",
+   "b": "he_end_m",
+   "mm3": 2465
+  },
+  {
+   "a": "he_end_p",
+   "b": "he_lugs",
+   "mm3": 3992
+  },
+  {
+   "a": "he_end_m",
+   "b": "he_lugs",
+   "mm3": 3992
+  },
+  {
+   "a": "shield_shell",
+   "b": "shield_tie_lugs",
+   "mm3": 2185
+  },
+  {
+   "a": "straps",
+   "b": "strap_rods",
+   "mm3": 19919
+  },
+  {
+   "a": "straps",
+   "b": "he_lugs",
+   "mm3": 38382
+  },
+  {
+   "a": "shield_ties",
+   "b": "shield_tie_lugs",
+   "mm3": 7099
+  },
+  {
+   "a": "vac_shell",
+   "b": "turret",
+   "mm3": 39481
+  },
+  {
+   "a": "vac_shell",
+   "b": "neck_vac",
+   "mm3": 47001
+  },
+  {
+   "a": "vac_shell",
+   "b": "neck_vac2",
+   "mm3": 47001
+  },
+  {
+   "a": "vac_end_m",
+   "b": "vac_valve",
+   "mm3": 1728
+  },
+  {
+   "a": "vac_end_m",
+   "b": "vac_relief",
+   "mm3": 24052
+  },
+  {
+   "a": "neck_top",
+   "b": "relief_valve",
+   "mm3": 180
+  },
+  {
+   "a": "neck_top",
+   "b": "instr",
+   "mm3": 236
+  },
+  {
+   "a": "quench_pipe",
+   "b": "relief_valve",
+   "mm3": 772
+  },
+  {
+   "a": "neck_top2",
+   "b": "relief_valve",
+   "mm3": 180
+  },
+  {
+   "a": "quench_pipe2",
+   "b": "relief_valve",
+   "mm3": 772
+  },
+  {
+   "a": "grad_body",
+   "b": "grad_leads",
+   "mm3": 18096
+  },
+  {
+   "a": "grad_body",
+   "b": "grad_cool",
+   "mm3": 15622512
+  },
+  {
+   "a": "cover_front",
+   "b": "cover_studs",
+   "mm3": 151
+  },
+  {
+   "a": "cover_rear",
+   "b": "cover_studs",
+   "mm3": 151
+  }
+ ],
+ "smallest_gaps_mm": [
+  [
+   0.05,
+   "coil_M1m",
+   "q_heaters"
+  ],
+  [
+   0.05,
+   "coil_M1p",
+   "q_heaters"
+  ],
+  [
+   0.05,
+   "coil_M2m",
+   "q_heaters"
+  ],
+  [
+   0.05,
+   "coil_M2p",
+   "q_heaters"
+  ],
+  [
+   0.05,
+   "coil_M3m",
+   "q_heaters"
+  ],
+  [
+   0.05,
+   "coil_M3p",
+   "q_heaters"
+  ],
+  [
+   0.05,
+   "coil_S0",
+   "q_heaters"
+  ],
+  [
+   0.05,
+   "coil_S1m",
+   "q_heaters"
+  ],
+  [
+   0.05,
+   "coil_S1p",
+   "q_heaters"
+  ],
+  [
+   0.064,
+   "s0_bobbin",
+   "s0_saddles"
+  ],
+  [
+   0.1,
+   "former_main",
+   "keeper_m"
+  ],
+  [
+   0.1,
+   "former_main",
+   "keeper_p"
+  ],
+  [
+   0.1,
+   "joints",
+   "sink_straps"
+  ],
+  [
+   0.1,
+   "q_sinks",
+   "sink_straps"
+  ],
+  [
+   0.1,
+   "tie_bars",
+   "bus_plates"
+  ],
+  [
+   0.2,
+   "bus_plates",
+   "bus"
+  ],
+  [
+   0.2,
+   "bus_plates",
+   "q_sinks"
+  ],
+  [
+   0.2,
+   "former_main",
+   "axial_stop"
+  ],
+  [
+   0.2,
+   "former_main",
+   "he_end_m"
+  ],
+  [
+   0.2,
+   "former_main",
+   "he_end_p"
+  ],
+  [
+   0.2,
+   "keeper_m",
+   "axial_stop"
+  ],
+  [
+   0.2,
+   "q_sinks",
+   "qprot"
+  ],
+  [
+   0.3,
+   "bus_plates",
+   "joints"
+  ],
+  [
+   0.3,
+   "vac_bore",
+   "grad_mounts"
+  ],
+  [
+   0.4,
+   "bolts_keeper",
+   "he_end_m"
+  ],
+  [
+   0.4,
+   "bolts_keeper",
+   "he_end_p"
+  ],
+  [
+   0.5,
+   "ch_sleeve",
+   "coldhead"
+  ],
+  [
+   0.5,
+   "cover_front",
+   "cover_barrel"
+  ],
+  [
+   0.5,
+   "cover_rear",
+   "cover_barrel"
+  ],
+  [
+   0.5,
+   "grad_body",
+   "grad_mounts"
+  ],
+  [
+   0.5,
+   "he_bore",
+   "mli_he"
+  ],
+  [
+   0.5,
+   "he_end_m",
+   "mli_he"
+  ],
+  [
+   0.5,
+   "he_end_p",
+   "mli_he"
+  ],
+  [
+   0.5,
+   "he_shell",
+   "mli_he"
+  ],
+  [
+   0.5,
+   "mli_he",
+   "shield_bore"
+  ],
+  [
+   0.5,
+   "mli_he",
+   "shield_end_m"
+  ],
+  [
+   0.5,
+   "mli_he",
+   "shield_end_p"
+  ],
+  [
+   0.5,
+   "shield_bore",
+   "mli_shield"
+  ],
+  [
+   0.5,
+   "shield_end_m",
+   "mli_shield"
+  ],
+  [
+   0.5,
+   "shield_end_p",
+   "mli_shield"
+  ],
+  [
+   0.5,
+   "shield_shell",
+   "mli_shield"
+  ],
+  [
+   0.7,
+   "bus_plates",
+   "pswitch"
+  ],
+  [
+   0.75,
+   "coil_M1m",
+   "coil_bands"
+  ],
+  [
+   0.75,
+   "coil_M1p",
+   "coil_bands"
+  ],
+  [
+   0.75,
+   "coil_M2m",
+   "coil_bands"
+  ],
+  [
+   0.75,
+   "coil_M2p",
+   "coil_bands"
+  ],
+  [
+   0.75,
+   "coil_M3m",
+   "coil_bands"
+  ],
+  [
+   0.75,
+   "coil_M3p",
+   "coil_bands"
+  ],
+  [
+   0.75,
+   "coil_S0",
+   "coil_bands"
+  ],
+  [
+   0.75,
+   "coil_S1m",
+   "coil_bands"
+  ],
+  [
+   0.75,
+   "coil_S1p",
+   "coil_bands"
+  ],
+  [
+   0.75,
+   "coil_insul",
+   "coil_bands"
+  ],
+  [
+   0.8,
+   "ch_sleeve",
+   "ch_plate"
+  ],
+  [
+   0.8,
+   "strap_rods",
+   "strap_ports"
+  ],
+  [
+   1.0,
+   "bore_liner",
+   "bc_caps"
+  ],
+  [
+   1.0,
+   "coil_S0",
+   "s0_bobbin"
+  ],
+  [
+   1.0,
+   "coil_S1m",
+   "s1_bobbin_m"
+  ],
+  [
+   1.0,
+   "coil_S1p",
+   "s1_bobbin_p"
+  ],
+  [
+   1.0,
+   "coil_bands",
+   "s0_bobbin"
+  ],
+  [
+   1.0,
+   "coil_bands",
+   "s1_bobbin_m"
+  ]
+ ],
+ "warm_and_cold": [
+  {
+   "gap": "vacuum bore tube to shield bore",
+   "cold_mm": 13.0,
+   "warm_mm": 14.83,
+   "needed_mm": 10.5,
+   "ok": true
+  },
+  {
+   "gap": "shield bore to helium bore tube",
+   "cold_mm": 5.0,
+   "warm_mm": 4.57,
+   "needed_mm": 4.300000000000003,
+   "ok": true
+  },
+  {
+   "gap": "helium shell to shield shell",
+   "cold_mm": 9.0,
+   "warm_mm": 9.9,
+   "needed_mm": 7.000000000000006,
+   "ok": true
+  },
+  {
+   "gap": "shield shell to vacuum shell, after outer blanket",
+   "cold_mm": 24.0,
+   "warm_mm": 20.34,
+   "needed_mm": 10.0,
+   "ok": true
+  },
+  {
+   "gap": "helium end to shield end",
+   "cold_mm": 6.0,
+   "warm_mm": 6.77,
+   "needed_mm": 5.000000000000004,
+   "ok": true
+  },
+  {
+   "gap": "shield end to vacuum end, after blanket",
+   "cold_mm": 11.0,
+   "warm_mm": 7.85,
+   "needed_mm": 3.0,
+   "ok": true
+  },
+  {
+   "gap": "helium bore tube to former",
+   "cold_mm": 2.0,
+   "warm_mm": 2.01,
+   "needed_mm": 1.5,
+   "ok": true
+  },
+  {
+   "gap": "end plate lip to former",
+   "cold_mm": 2.0,
+   "warm_mm": 2.01,
+   "needed_mm": 1.5,
+   "ok": true
+  },
+  {
+   "gap": "former in its seat on the end plate",
+   "cold_mm": 0.2,
+   "warm_mm": 0.2,
+   "needed_mm": 0.15,
+   "ok": true
+  },
+  {
+   "gap": "web rim to helium shell",
+   "cold_mm": 7.0,
+   "warm_mm": 7.02,
+   "needed_mm": 5.0,
+   "ok": true
+  },
+  {
+   "gap": "gradient coil to warm bore",
+   "cold_mm": 11.0,
+   "warm_mm": 11.0,
+   "needed_mm": 5.0,
+   "ok": true
+  }
+ ],
+ "pairs_not_measured_yet": [],
+ "measured_by_points_on_the_moulded_cover": [
+  [
+   "cover_front",
+   "cover_barrel"
+  ],
+  [
+   "cover_rear",
+   "cover_barrel"
+  ]
+ ]
+}

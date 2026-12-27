@@ -1,0 +1,118 @@
+{
+ "formula": "dw = -dB0(u,v,w0+dw)/Gs, iterate from dw=0; w along the slice axis",
+ "columns": "25 columns of spins 0.1 mm apart, |u|,|v| <= 90 mm; measured = signal-weighted mean height from the Bloch tables",
+ "cases": {
+  "page 2 kHz pulse, 9.395 mT/m; axial; M3 1 mm along bore": {
+   "points": 25,
+   "slice_moves_mm_max": 4.788250945391088,
+   "error_mm_one_step": 1.4409997832227233,
+   "error_mm_eight_steps": 0.0988696116426156,
+   "error_mm_with_curved_gradient": 0.004648068623498702
+  },
+  "page 2 kHz pulse, 9.395 mT/m; axial; M3 1 mm along bore, linear shim": {
+   "points": 25,
+   "slice_moves_mm_max": 3.383228068911732,
+   "error_mm_one_step": 0.03597690674336752,
+   "error_mm_eight_steps": 0.05044578397387072,
+   "error_mm_with_curved_gradient": 0.0016234264662274255
+  },
+  "page 2 kHz pulse, 9.395 mT/m; axial; as built, linear shim": {
+   "points": 25,
+   "slice_moves_mm_max": 3.2305318633368807,
+   "error_mm_one_step": 0.2825013931248778,
+   "error_mm_eight_steps": 0.04453019238379215,
+   "error_mm_with_curved_gradient": 0.000869954134690115
+  },
+  "page 2 kHz pulse, 9.395 mT/m; axial; iron + linear shim": {
+   "points": 25,
+   "slice_moves_mm_max": 0.043853985516639916,
+   "error_mm_one_step": 0.000638676043483831,
+   "error_mm_eight_steps": 0.0006423879506525581,
+   "error_mm_with_curved_gradient": 3.7518743181039714e-05
+  },
+  "page 2 kHz pulse, 9.395 mT/m; sagittal; M3 1 mm along bore": {
+   "points": 25,
+   "slice_moves_mm_max": 29.5274487820472,
+   "error_mm_one_step": 0.312640451306908,
+   "error_mm_eight_steps": 0.2577299914688705,
+   "error_mm_with_curved_gradient": 0.0009794690436597253
+  },
+  "page 2 kHz pulse, 9.395 mT/m; sagittal; M3 1 mm along bore, linear shim": {
+   "points": 25,
+   "slice_moves_mm_max": 3.2444963426284463,
+   "error_mm_one_step": 0.029550477865950085,
+   "error_mm_eight_steps": 0.03134454444181974,
+   "error_mm_with_curved_gradient": 0.0007097607325598412
+  },
+  "page 2 kHz pulse, 9.395 mT/m; sagittal; as built, linear shim": {
+   "points": 25,
+   "slice_moves_mm_max": 3.9922817367541703,
+   "error_mm_one_step": 0.4271733427949286,
+   "error_mm_eight_steps": 0.021890905401070627,
+   "error_mm_with_curved_gradient": 0.001177923509374651
+  },
+  "page 2 kHz pulse, 9.395 mT/m; sagittal; iron + linear shim": {
+   "points": 25,
+   "slice_moves_mm_max": 0.02064776783612998,
+   "error_mm_one_step": 0.004930951054847794,
+   "error_mm_eight_steps": 0.0049322277838301865,
+   "error_mm_with_curved_gradient": 1.3297557417289906e-05
+  },
+  "offline protocol 7.34 mT/m; axial; M3 1 mm along bore": {
+   "points": 25,
+   "slice_moves_mm_max": 6.902218787293005,
+   "error_mm_one_step": 2.6177372997175,
+   "error_mm_eight_steps": 0.15374414711463552,
+   "error_mm_with_curved_gradient": 0.013861176578677456
+  },
+  "offline protocol 7.34 mT/m; axial; M3 1 mm along bore, linear shim": {
+   "points": 25,
+   "slice_moves_mm_max": 4.321502041440205,
+   "error_mm_one_step": 0.03702055386469935,
+   "error_mm_eight_steps": 0.06292771109575254,
+   "error_mm_with_curved_gradient": 0.00337247263844289
+  },
+  "offline protocol 7.34 mT/m; axial; as built, linear shim": {
+   "points": 25,
+   "slice_moves_mm_max": 4.026982578797187,
+   "error_mm_one_step": 0.4696999894738636,
+   "error_mm_eight_steps": 0.053493185873818884,
+   "error_mm_with_curved_gradient": 0.0018451294786048873
+  },
+  "offline protocol 7.34 mT/m; axial; iron + linear shim": {
+   "points": 25,
+   "slice_moves_mm_max": 0.056101124092530104,
+   "error_mm_one_step": 0.00078552796689032,
+   "error_mm_eight_steps": 0.0007916181772223152,
+   "error_mm_with_curved_gradient": 7.861955432058161e-05
+  },
+  "offline protocol 7.34 mT/m; sagittal; M3 1 mm along bore": {
+   "points": 25,
+   "slice_moves_mm_max": 37.64425249569973,
+   "error_mm_one_step": 0.4660774374514697,
+   "error_mm_eight_steps": 0.3000738348775192,
+   "error_mm_with_curved_gradient": 0.0020043889033538598
+  },
+  "offline protocol 7.34 mT/m; sagittal; M3 1 mm along bore, linear shim": {
+   "points": 25,
+   "slice_moves_mm_max": 4.150981639966208,
+   "error_mm_one_step": 0.03585093307021184,
+   "error_mm_eight_steps": 0.039610815558844235,
+   "error_mm_with_curved_gradient": 0.001490554906635657
+  },
+  "offline protocol 7.34 mT/m; sagittal; as built, linear shim": {
+   "points": 25,
+   "slice_moves_mm_max": 5.2814393633722485,
+   "error_mm_one_step": 0.7181006191044198,
+   "error_mm_eight_steps": 0.028503815378307876,
+   "error_mm_with_curved_gradient": 0.0022992713518419153
+  },
+  "offline protocol 7.34 mT/m; sagittal; iron + linear shim": {
+   "points": 25,
+   "slice_moves_mm_max": 0.025328644486043068,
+   "error_mm_one_step": 0.0049298844967964675,
+   "error_mm_eight_steps": 0.004931976111876825,
+   "error_mm_with_curved_gradient": 2.6461732160744907e-05
+  }
+ }
+}

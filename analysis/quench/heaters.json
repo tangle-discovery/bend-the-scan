@@ -1,0 +1,312 @@
+{
+ "units": "SI unless named",
+ "strip": {
+  "material": "316L foil, annealed",
+  "thickness_um": 25,
+  "width_mm": 20,
+  "turns": 1,
+  "insulation_to_coil": "2 x 50 um polyimide film + 0.10 mm glass-epoxy",
+  "insulation_to_band": "0.5 mm G10",
+  "place": "on the outer face of each coil, under the tension band",
+  "per_coil": 2,
+  "circuit_A_z_offset": "+1/4 of coil width",
+  "circuit_B_z_offset": "-1/4 of coil width",
+  "area_covered_fraction_M3": 0.24737167594310458
+ },
+ "strips": [
+  {
+   "coil": "M1+",
+   "circuit": "A",
+   "r": 0.539,
+   "z": 0.13105,
+   "width": 0.02,
+   "thickness": 2.5e-05
+  },
+  {
+   "coil": "M1+",
+   "circuit": "B",
+   "r": 0.539,
+   "z": 0.05754999999999999,
+   "width": 0.02,
+   "thickness": 2.5e-05
+  },
+  {
+   "coil": "M1-",
+   "circuit": "A",
+   "r": 0.539,
+   "z": -0.05754999999999999,
+   "width": 0.02,
+   "thickness": 2.5e-05
+  },
+  {
+   "coil": "M1-",
+   "circuit": "B",
+   "r": 0.539,
+   "z": -0.13105,
+   "width": 0.02,
+   "thickness": 2.5e-05
+  },
+  {
+   "coil": "M2+",
+   "circuit": "A",
+   "r": 0.544,
+   "z": 0.349505,
+   "width": 0.02,
+   "thickness": 2.5e-05
+  },
+  {
+   "coil": "M2+",
+   "circuit": "B",
+   "r": 0.544,
+   "z": 0.270755,
+   "width": 0.02,
+   "thickness": 2.5e-05
+  },
+  {
+   "coil": "M2-",
+   "circuit": "A",
+   "r": 0.544,
+   "z": -0.270755,
+   "width": 0.02,
+   "thickness": 2.5e-05
+  },
+  {
+   "coil": "M2-",
+   "circuit": "B",
+   "r": 0.544,
+   "z": -0.349505,
+   "width": 0.02,
+   "thickness": 2.5e-05
+  },
+  {
+   "coil": "M3+",
+   "circuit": "A",
+   "r": 0.552,
+   "z": 0.6913050000000001,
+   "width": 0.02,
+   "thickness": 2.5e-05
+  },
+  {
+   "coil": "M3+",
+   "circuit": "B",
+   "r": 0.552,
+   "z": 0.610455,
+   "width": 0.02,
+   "thickness": 2.5e-05
+  },
+  {
+   "coil": "M3-",
+   "circuit": "A",
+   "r": 0.552,
+   "z": -0.610455,
+   "width": 0.02,
+   "thickness": 2.5e-05
+  },
+  {
+   "coil": "M3-",
+   "circuit": "B",
+   "r": 0.552,
+   "z": -0.6913050000000001,
+   "width": 0.02,
+   "thickness": 2.5e-05
+  },
+  {
+   "coil": "S1+",
+   "circuit": "A",
+   "r": 0.899,
+   "z": 0.63633,
+   "width": 0.02,
+   "thickness": 2.5e-05
+  },
+  {
+   "coil": "S1+",
+   "circuit": "B",
+   "r": 0.899,
+   "z": 0.57123,
+   "width": 0.02,
+   "thickness": 2.5e-05
+  },
+  {
+   "coil": "S1-",
+   "circuit": "A",
+   "r": 0.899,
+   "z": -0.57123,
+   "width": 0.02,
+   "thickness": 2.5e-05
+  },
+  {
+   "coil": "S1-",
+   "circuit": "B",
+   "r": 0.899,
+   "z": -0.63633,
+   "width": 0.02,
+   "thickness": 2.5e-05
+  },
+  {
+   "coil": "S0",
+   "circuit": "A",
+   "r": 0.872,
+   "z": 0.014174999999999998,
+   "width": 0.02,
+   "thickness": 2.5e-05
+  },
+  {
+   "coil": "S0",
+   "circuit": "B",
+   "r": 0.872,
+   "z": -0.014174999999999998,
+   "width": 0.02,
+   "thickness": 2.5e-05
+  }
+ ],
+ "supply": {
+  "per_circuit": "own capacitor bank, own detector, own feedthrough; mains-charged with battery hold-up",
+  "V": 900.0,
+  "C_mF": 15.0,
+  "energy_kJ": 6.075,
+  "branches": [
+   [
+    "M1+",
+    "M2+",
+    "M3+"
+   ],
+   [
+    "M1-",
+    "M2-",
+    "M3-"
+   ],
+   [
+    "S1+",
+    "S0"
+   ],
+   [
+    "S1-"
+   ]
+  ],
+  "ballast_ohm": [
+   0,
+   0,
+   0,
+   5.0
+  ],
+  "branch_R_ohm": [
+   10.88938845587294,
+   10.88938845587294,
+   11.795172449755949,
+   10.987498606623713
+  ],
+  "parallel_R_ohm": 2.7819660549430703,
+  "tau_ms": 41.72949082414605,
+  "I_total_A": 323.5122148240653
+ },
+ "detector": {
+  "principle": "voltage-tap bridge: each coil against its mirror twin, so ramp voltage cancels",
+  "threshold_V": 10.0,
+  "validation_ms": 20.0
+ },
+ "coils": {
+  "M1+": {
+   "strip_length_m": 3.3866368805697973,
+   "strip_R_ohm": 3.5898350934039844,
+   "I_peak_A": 82.64926939167147,
+   "power_W_cm2": 36.20377917417853,
+   "B_at_strip_min_T": 0.7067167704127759,
+   "Tcs_K": 7.701754385964912,
+   "delay_ms": 2.6000000000000005,
+   "strip_peak_K": 107.87492614184494
+  },
+  "M2+": {
+   "strip_length_m": 3.418052807105695,
+   "strip_R_ohm": 3.623135975532036,
+   "I_peak_A": 82.64926939167147,
+   "power_W_cm2": 36.20377917417853,
+   "B_at_strip_min_T": 1.0838666660720104,
+   "Tcs_K": 7.439122807017544,
+   "delay_ms": 2.400000000000001,
+   "strip_peak_K": 107.87492614184494
+  },
+  "M3+": {
+   "strip_length_m": 3.4683182895631317,
+   "strip_R_ohm": 3.676417386936919,
+   "I_peak_A": 82.64926939167147,
+   "power_W_cm2": 36.20377917417853,
+   "B_at_strip_min_T": 2.5219290373001453,
+   "Tcs_K": 6.6637343358395995,
+   "delay_ms": 1.8000000000000005,
+   "strip_peak_K": 107.87492614184494
+  },
+  "M1-": {
+   "strip_length_m": 3.3866368805697973,
+   "strip_R_ohm": 3.5898350934039844,
+   "I_peak_A": 82.64926939167147,
+   "power_W_cm2": 36.20377917417853,
+   "B_at_strip_min_T": 0.7067167704127743,
+   "Tcs_K": 7.701754385964912,
+   "delay_ms": 2.6000000000000005,
+   "strip_peak_K": 107.87492614184494
+  },
+  "M2-": {
+   "strip_length_m": 3.418052807105695,
+   "strip_R_ohm": 3.623135975532036,
+   "I_peak_A": 82.64926939167147,
+   "power_W_cm2": 36.20377917417853,
+   "B_at_strip_min_T": 1.0838666660720104,
+   "Tcs_K": 7.439122807017544,
+   "delay_ms": 2.400000000000001,
+   "strip_peak_K": 107.87492614184494
+  },
+  "M3-": {
+   "strip_length_m": 3.4683182895631317,
+   "strip_R_ohm": 3.676417386936919,
+   "I_peak_A": 82.64926939167147,
+   "power_W_cm2": 36.20377917417853,
+   "B_at_strip_min_T": 2.5219290373001457,
+   "Tcs_K": 6.6637343358395995,
+   "delay_ms": 1.8000000000000005,
+   "strip_peak_K": 107.87492614184494
+  },
+  "S1+": {
+   "strip_length_m": 5.648583591154448,
+   "strip_R_ohm": 5.987498606623714,
+   "I_peak_A": 76.30240285453577,
+   "power_W_cm2": 30.856900411292102,
+   "B_at_strip_min_T": 1.6707675149925012,
+   "Tcs_K": 7.101453634085213,
+   "delay_ms": 2.400000000000001,
+   "strip_peak_K": 92.56334062573902
+  },
+  "S0": {
+   "strip_length_m": 5.4789375878605995,
+   "strip_R_ohm": 5.807673843132235,
+   "I_peak_A": 76.30240285453577,
+   "power_W_cm2": 30.856900411292102,
+   "B_at_strip_min_T": 0.3501281022533597,
+   "Tcs_K": 8.001904761904761,
+   "delay_ms": 3.000000000000001,
+   "strip_peak_K": 92.56334062573902
+  },
+  "S1-": {
+   "strip_length_m": 5.648583591154448,
+   "strip_R_ohm": 5.987498606623714,
+   "I_peak_A": 81.91127318618663,
+   "power_W_cm2": 35.56012037740511,
+   "B_at_strip_min_T": 1.6707675149925014,
+   "Tcs_K": 7.101453634085213,
+   "delay_ms": 2.2000000000000006,
+   "strip_peak_K": 106.03171309231811
+  }
+ },
+ "delay_worst_ms": 3.000000000000001,
+ "delay_used_in_quench_s": 0.05,
+ "mesh_check_ms": [
+  2.6000000000000005,
+  3.6999999999999975
+ ],
+ "hand": {
+  "diffusion_time_ms": 27.228094732457585,
+  "strip_energy_J_cm2": 0.7419528584972278,
+  "note": "x^2/2a at 30 K properties"
+ },
+ "redundancy": "A and B are independent; case half in quench.py runs with B dead. All dead: case fail.",
+ "cls": "computed from assumed insulation data; the delay would be measured on a sample strip"
+}

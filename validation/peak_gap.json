@@ -1,0 +1,110 @@
+[
+ {
+  "magnet": "osu15",
+  "coil": 1,
+  "published": 2.0455,
+  "skin": 2.1224678717560606,
+  "skin_err_pct": 3.7627901127382346,
+  "wire_centre": 2.0453758120919674,
+  "wire_centre_err_pct": -0.006071273919960873
+ },
+ {
+  "magnet": "osu15",
+  "coil": 2,
+  "published": 2.1404,
+  "skin": 2.219372651590989,
+  "skin_err_pct": 3.689621173191404,
+  "wire_centre": 2.1407559602121577,
+  "wire_centre_err_pct": 0.016630546260398837
+ },
+ {
+  "magnet": "osu15",
+  "coil": 3,
+  "published": 2.6869,
+  "skin": 2.7453872706678384,
+  "skin_err_pct": 2.176756510024136,
+  "wire_centre": 2.6923506123669516,
+  "wire_centre_err_pct": 0.20285877282189002
+ },
+ {
+  "magnet": "osu15",
+  "coil": 4,
+  "published": 1.9972,
+  "skin": 2.0497775108909266,
+  "skin_err_pct": 2.632561130128508,
+  "wire_centre": 2.000922493952112,
+  "wire_centre_err_pct": 0.18638563749810988
+ },
+ {
+  "magnet": "osu3",
+  "coil": 1,
+  "published": 3.6936,
+  "skin": 3.769864699361787,
+  "skin_err_pct": 2.064779601521183,
+  "wire_centre": 3.6950684604821302,
+  "wire_centre_err_pct": 0.039756889812925245
+ },
+ {
+  "magnet": "osu3",
+  "coil": 2,
+  "published": 3.6283,
+  "skin": 3.711206276927329,
+  "skin_err_pct": 2.284989579894958,
+  "wire_centre": 3.6309888270439226,
+  "wire_centre_err_pct": 0.0741070761492324
+ },
+ {
+  "magnet": "osu3",
+  "coil": 3,
+  "published": 3.7978,
+  "skin": 3.8749703303196315,
+  "skin_err_pct": 2.031974572637618,
+  "wire_centre": 3.8065149807595353,
+  "wire_centre_err_pct": 0.2294744525655812
+ },
+ {
+  "magnet": "osu3",
+  "coil": 4,
+  "published": 2.7592,
+  "skin": 2.8064026967319338,
+  "skin_err_pct": 1.7107385014472953,
+  "wire_centre": 2.764823668544953,
+  "wire_centre_err_pct": 0.20381518356600292
+ },
+ {
+  "magnet": "mit",
+  "coil": "C1",
+  "published": 1.61,
+  "skin": 1.6385854312571042,
+  "skin_err_pct": 1.775492624664854,
+  "wire_centre": 1.5770092585066693,
+  "wire_centre_err_pct": -2.0491143784677535
+ },
+ {
+  "magnet": "mit",
+  "coil": "C2",
+  "published": 1.81,
+  "skin": 1.8594021392487048,
+  "skin_err_pct": 2.7293999584919737,
+  "wire_centre": 1.8016652046221955,
+  "wire_centre_err_pct": -0.46048593247538516
+ },
+ {
+  "magnet": "mit",
+  "coil": "C3",
+  "published": 1.88,
+  "skin": 1.9342074216310041,
+  "skin_err_pct": 2.8833734910108655,
+  "wire_centre": 1.875229842767473,
+  "wire_centre_err_pct": -0.25373176768760386
+ },
+ {
+  "magnet": "mit",
+  "coil": "C6",
+  "published": 1.45,
+  "skin": 1.4757928527406459,
+  "skin_err_pct": 1.7788174303893678,
+  "wire_centre": 1.4167960118046756,
+  "wire_centre_err_pct": -2.289930220367198
+ }
+]

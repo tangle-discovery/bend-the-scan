@@ -1,0 +1,23 @@
+// Look inside: cut, pull apart, see the wires, watch it built. And the numbers.
+import { tell,hush,M,$,el,f1,say,tools,btn,st } from './main.js'; import { D,S,small } from './physics.js';
+const nameOf=id=>D.partInfo[id]?.name||M.parts.get(id)?.p.name||id; let ex=0, wired=false;
+const explode=x=>{ ex=x; for(const e of M.parts.values())for(const o of e.objs)o.position.copy(e.ex).multiplyScalar(x); };
+const tapped=id=>{ card(id); if(/coldhead|recond|ch_/.test(id||''))tell('coldhead',300); else if(/shim/.test(id||''))tell('shims',300); else if(/^(former|web_|coil_)/.test(id||''))tell('former',300); };
+function card(id){ const c=$('#card'); c.classList.remove('story'); for(const e of M.parts.values()) if(!e.p.id.startsWith('grad_')&&e.mesh.material.emissive) e.mesh.material.emissive.setHex(e.p.id===id?0x5a2a0c:e.coil?0x1a0b04:0); if(!id){c.hidden=true;return;} const i=D.partInfo[id]||{}; c.hidden=false; c.innerHTML=`<button aria-label="Close">×</button><h3>${nameOf(id)}</h3><p>${i.why||''}</p><dl>${(i.rows||[]).map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl>`; $('button',c).onclick=()=>card(null); }
+function wire(){ if(wired)return; wired=true; let d=null; const g=$('#gl'); g.addEventListener('pointerdown',e=>d=[e.clientX,e.clientY]); g.addEventListener('pointerup',e=>{ if(st.ch!=='inside'||!d||Math.hypot(e.clientX-d[0],e.clientY-d[1])>7)return; const r=g.getBoundingClientRect(); tapped(M.pick((e.clientX-r.left)/r.width*2-1,1-(e.clientY-r.top)/r.height*2)); }); }
+const far=()=>M.fly(innerWidth<innerHeight?[6.0,2.6,8.2]:[4.0,1.8,5.4],[0,-.05,0]);
+const END=D.model.turret_axis?Math.atan2(D.model.turret_axis[1],D.model.turret_axis[0])-.22:1; // the opening stops short of the cold head, so its flange, its screws and its chimney stay standing
+export function inside(){ wire(); let cut=1.9,play=0,bt=0; const steps=D.build?.steps||[]; M.setCut(END-cut,cut); far(); explode(0); for(const e of M.coils){ e.mesh.material.emissive.setHex(0x1a0b04); e.objs[0].rotation.x=0; }
+  const home=()=>{ play=0; for(const e of M.parts.values())for(const o of e.objs)o.visible=true; };
+  const intro=()=>say('Look inside.','Tap any part to ask what it is for.');
+  const sl=el(`<label class="r">Pull apart <input type="range" min="0" max="1" step=".01" value="0"></label>`),si=sl.querySelector('input'); si.oninput=()=>{ home(); intro(); explode(+si.value); M.dist=(innerWidth<innerHeight?10.4:6.8)+7*si.value; };
+  const cl=el(`<label class="r">Cut <input type="range" min="0" max="2.8" step=".05" value="${cut}"></label>`); cl.querySelector('input').oninput=e=>{cut=+e.target.value;M.setCut(END-cut,cut);};
+  const wires=btn('See the wires',()=>import_go('hold','wire'));
+  const build=btn('Watch it built',()=>{ hush(); far(); play=1; bt=0; }); tools(wires,build,sl,cl,D.edge?btn('Where is its edge?',()=>import_go('edge'),'go'):null); intro();
+  const first={}; for(const s of steps)for(const p of s.parts||[]) if(!first[p]||s.start<first[p].start)first[p]=s; const ev=[...new Set([0,...steps.flatMap(s=>[s.start,s.start+s.hours])])].sort((a,b)=>a-b),tot=ev[ev.length-1]; let ln='';
+  // made on their own bench, then slid into the bore as one piece
+  const by=Object.fromEntries(steps.map(s=>[s.id,s])),held=(id,s)=>!s?null:/^grad_(wind|vpi)$/.test(s.id)?by.grad_in:/^rf_(coil|shield)$/.test(s.id)?by.rf_in:null;
+  st.tick=dt=>{ if(!play||!steps.length)return; bt=Math.min(1,bt+dt/(steps.length*1.15)); const q=bt*(ev.length-1),i=Math.min(ev.length-2,q|0),t=ev[i]+(ev[i+1]-ev[i])*(q-i); for(const e of M.parts.values()){ const s=first[e.p.id],h=held(e.p.id,s),u=h?Math.max(0,Math.min(1,(t-h.start)/Math.max(1e-6,h.hours*.8))):s?Math.max(0,Math.min(1,(t-s.start)/Math.max(1e-6,s.hours*.6))):1,vis=s?t>=s.start:bt>=.99,v=(1-u)**3; for(const o of e.objs){o.visible=vis;o.position.copy(e.ex).multiplyScalar(v);} }
+    const act=steps.filter(s=>t>=s.start&&t<s.start+s.hours),m=act.find(s=>s.critical)||act[0]; if(m&&m.id!==ln){ ln=m.id; const o=act.filter(s=>s!==m); say(m.name+'.',`${m.critical?'On the critical path. ':''}${f1(m.hours,0)} hours, ${m.class==='published'?'published':'our estimate'}.${o.length?` At the same time: ${o.slice(0,2).map(s=>s.name.toLowerCase()).join('; ')}.`:''}`); } if(bt>=1){play=0;home();explode(0);ln='';say('Built.',`${steps.length} steps. The longest chain takes ${f1(tot,0)} hours round the clock; two halves grow side by side and meet at the end.`); tell('built');} }; }
+const import_go=(c,at)=>window.__mri.go(c,at);
+export function proof(){ say('',''); const r=el(`<article id="read">${D.text.proof||''}</article>`); $('#app').append(r); M.fly([4.8,1.8,5.6],[1.4,0,0]); tools(btn('Back to the coil',()=>import_go('bend'),'go')); st.tick=null; }

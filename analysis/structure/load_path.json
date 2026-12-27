@@ -1,0 +1,485 @@
+{
+ "what": "Where the load goes. Three chains, part by part with the ids of cad/export/page_model.json: the pull on an end coil, the push on a shield coil (both close on themselves inside the magnet and never reach the floor), and the weight, from the end coil to the floor, standing still and at 4 g in transport. -> load_path.json\nRun after stack.py, heat.py, quench_loads.py, joint3d.py and shell_loads.py.",
+ "cls": "computed; hand where it says so",
+ "units": "kN, MPa, kPa",
+ "checked_twice": "forces: coil_forces and the inductance matrix agree on the sum to 0.1 %; centre tube and tie bars: two codes",
+ "end_coil": {
+  "what": "the pull on one end coil at full field",
+  "total_kN": 980.6,
+  "tonnes_force": 100.0,
+  "steps": [
+   {
+    "parts": [
+     "coil_M3p"
+    ],
+    "does": "the other coils pull it toward the middle of the magnet; it leans on its inner cheek",
+    "kN": 980.6,
+    "MPa": 5.51,
+    "stress_is": "force over the side of the coil"
+   },
+   {
+    "parts": [
+     "former_main"
+    ],
+    "does": "thrust flange, 45 mm thick: turns the push inward to the centre tube",
+    "kN": 980.6,
+    "MPa": 42.0,
+    "stress_is": "computed, through the wall, cooldown and bands included",
+    "limit_MPa": 431.0,
+    "limit_is": "316L yield at 4 K, published",
+    "factor": 10.3
+   },
+   {
+    "parts": [
+     "former_main"
+    ],
+    "does": "centre tube between the web and coil M2, squeezed lengthwise",
+    "kN": 980.6,
+    "MPa": 17.0,
+    "stress_is": "force over the section",
+    "limit_MPa": 431.0,
+    "limit_is": "316L yield at 4 K, published",
+    "factor": 25.4
+   },
+   {
+    "parts": [
+     "former_main"
+    ],
+    "does": "centre tube between M2 and M1: M2 leans on its own cheek and adds its pull",
+    "kN": 1184.5,
+    "MPa": 20.0,
+    "stress_is": "force over the section",
+    "limit_MPa": 431.0,
+    "limit_is": "316L yield at 4 K, published",
+    "factor": 21.0,
+    "adds": "coil_M2p"
+   },
+   {
+    "parts": [
+     "former_main"
+    ],
+    "does": "centre tube at the middle of the magnet, M1 added",
+    "kN": 1214.1,
+    "MPa": 21.0,
+    "stress_is": "force over the section; with cooldown and bands the two codes give 33 and 33 MPa",
+    "limit_MPa": 431.0,
+    "limit_is": "316L yield at 4 K, published",
+    "factor": 20.5,
+    "adds": "coil_M1p"
+   },
+   {
+    "parts": [
+     "former_main",
+     "coil_M1m",
+     "coil_M2m",
+     "coil_M3m"
+    ],
+    "does": "the same push comes from the other end. The two cancel here; nothing is left over for the floor",
+    "kN": 1214.1,
+    "MPa": null,
+    "stress_is": "equal and opposite"
+   }
+  ]
+ },
+ "shield_coil": {
+  "what": "the push on one shield coil at full field",
+  "total_kN": 321.2,
+  "tonnes_force": 33.0,
+  "steps": [
+   {
+    "parts": [
+     "coil_S1p"
+    ],
+    "does": "the main coils push it away from the middle; the twin pulls it back with 146 kN and the centre coil with 67; 321 are left",
+    "kN": 321.2,
+    "MPa": 1.49,
+    "stress_is": "force over the side of the coil"
+   },
+   {
+    "parts": [
+     "s1_bobbin_p"
+    ],
+    "does": "outer flange, 25 mm",
+    "kN": 321.2,
+    "MPa": 68.0,
+    "stress_is": "computed, through the wall, cooldown and bands included",
+    "limit_MPa": 431.0,
+    "limit_is": "316L yield at 4 K, published",
+    "factor": 6.3
+   },
+   {
+    "parts": [
+     "s1_bobbin_p"
+    ],
+    "does": "bobbin tube, stretched",
+    "kN": 321.2,
+    "MPa": 74.0,
+    "stress_is": "computed, through the wall, cooldown and bands included",
+    "limit_MPa": 431.0,
+    "limit_is": "316L yield at 4 K, published",
+    "factor": 5.8
+   },
+   {
+    "parts": [
+     "bolts_s1"
+    ],
+    "does": "36 screws on a circle of 862 mm pull the bobbin to the web; the three nearest to each tie bar carry most",
+    "kN": 321.2,
+    "MPa": 434.0,
+    "stress_is": "the most loaded screw, 37 kN, clamp included",
+    "limit_MPa": 600,
+    "limit_is": "proof stress of A4-80",
+    "factor": 1.4,
+    "per_screw_kN": {
+     "M12 between bars": 29.4,
+     "M12 beside bar": 36.55,
+     "M20 tie bar": 76.03
+    },
+    "as_drawn_before_MPa": 466.0
+   },
+   {
+    "parts": [
+     "web_p"
+    ],
+    "does": "the web bends between the screws and the bars",
+    "kN": 321.2,
+    "MPa": 216.0,
+    "stress_is": "computed with joints free to part, clamp included; still rising with a finer mesh",
+    "limit_MPa": 431.0,
+    "limit_is": "316L yield at 4 K, published",
+    "factor": 2.0,
+    "as_drawn_before_MPa": 289.0
+   },
+   {
+    "parts": [
+     "bolts_tie"
+    ],
+    "does": "12 screws",
+    "kN": 321.2,
+    "MPa": 310.0,
+    "stress_is": "76 kN each, clamp included",
+    "limit_MPa": 600,
+    "limit_is": "proof stress of A4-80",
+    "factor": 1.9
+   },
+   {
+    "parts": [
+     "tie_bars"
+    ],
+    "does": "12 bars, stretched",
+    "kN": 321.2,
+    "MPa": 26.0,
+    "stress_is": "force over the section; the two codes give 29 and 28 MPa",
+    "limit_MPa": 431.0,
+    "limit_is": "316L yield at 4 K, published",
+    "factor": 16.4
+   },
+   {
+    "parts": [
+     "bolts_tie",
+     "web_m",
+     "bolts_s1",
+     "s1_bobbin_m",
+     "coil_S1m"
+    ],
+    "does": "the twin pulls just as hard at the other end. Closed; nothing reaches the floor",
+    "kN": 321.2,
+    "MPa": null,
+    "stress_is": "equal and opposite"
+   }
+  ]
+ },
+ "weight": {
+  "what": "the weight, from the end coil to the floor",
+  "standing_cold_1g": [
+   {
+    "parts": [
+     "coil_M3p"
+    ],
+    "does": "one end coil, 225 kg, rests in its pocket",
+    "kN": 2.2,
+    "MPa": 0.01,
+    "stress_is": "weight over the shadow of the coil"
+   },
+   {
+    "parts": [
+     "former_main"
+    ],
+    "does": "carries every coil, web, bar and bobbin, 3.4 t, like a beam on its two ends",
+    "kN": 33.4,
+    "MPa": 6.52,
+    "stress_is": "pressure where the former ends rest in the end plate lips, by hand (two round surfaces 0.2 mm apart)",
+    "limit_MPa": 431.0,
+    "limit_is": "316L yield at 4 K, published",
+    "factor": 66.1
+   },
+   {
+    "parts": [
+     "he_end_p",
+     "he_end_m",
+     "he_shell"
+    ],
+    "does": "end plates and the thick shell lips lead it out to the lugs; vessel and helium add their own weight",
+    "kN": 48.1,
+    "MPa": 52.0,
+    "stress_is": "computed, shell model, beside the lugs",
+    "limit_MPa": 431.0,
+    "limit_is": "316L yield at 4 K, published",
+    "factor": 8.2,
+    "as_drawn_before_MPa": 232.0
+   },
+   {
+    "parts": [
+     "he_lugs"
+    ],
+    "does": "eight lugs; the welds of the four upper ones carry the weight",
+    "kN": 23.5,
+    "MPa": 32.0,
+    "stress_is": "per lug: shear and bending in the 8 mm fillet welds, by hand",
+    "limit_MPa": 224,
+    "limit_is": "EN 1993-1-8 weld in 316L, warm",
+    "factor": 7.0
+   },
+   {
+    "parts": [
+     "he_lugs"
+    ],
+    "does": "the 20 mm pin in the lug bends between its cheeks",
+    "kN": 23.5,
+    "MPa": 209.0,
+    "stress_is": "per pin, by hand, supported at mid cheek",
+    "limit_MPa": 1030,
+    "limit_is": "Inconel 718, aged, warm yield, from memory",
+    "factor": 4.9,
+    "with_the_12_mm_pin_drawn_before_MPa": 1451.0
+   },
+   {
+    "parts": [
+     "straps"
+    ],
+    "does": "glass-epoxy loops, the only bridge from 4 K to room temperature",
+    "kN": 23.5,
+    "MPa": 125.0,
+    "stress_is": "per strap: tension times 1.22 for the bend round the pin, by hand",
+    "limit_MPa": 1100,
+    "limit_is": "S-glass and epoxy, assumed",
+    "factor": 8.8
+   },
+   {
+    "parts": [
+     "strap_rods"
+    ],
+    "does": "M20 rods of Inconel through the wall of the vacuum vessel",
+    "kN": 23.5,
+    "MPa": 86.0,
+    "stress_is": "per rod, over the thread",
+    "limit_MPa": 1030,
+    "limit_is": "Inconel 718, aged, warm yield, from memory",
+    "factor": 11.9
+   },
+   {
+    "parts": [
+     "strap_washers",
+     "strap_ports"
+    ],
+    "does": "the rod nuts press a washer on the step in the port",
+    "kN": 23.5,
+    "MPa": 27.0,
+    "stress_is": "per port, pressure under a 40 mm washer",
+    "limit_MPa": 170.0,
+    "limit_is": "304L yield, warm, from memory",
+    "factor": 6.4
+   },
+   {
+    "parts": [
+     "vac_shell"
+    ],
+    "does": "from the ports down the wall to the feet",
+    "kN": 48.1,
+    "MPa": 34.0,
+    "stress_is": "computed, shell model with 8 mm doubler plates. The atmosphere adds about 12 MPa in the shell, by hand; the factor counts it",
+    "limit_MPa": 157.5,
+    "limit_is": "304L yield 170, warm, from memory, less 12 for the atmosphere",
+    "factor": 4.6,
+    "as_drawn_before_MPa": 74.0
+   },
+   {
+    "parts": [
+     "feet"
+    ],
+    "does": "four boxes of 12 mm plate; the vessel, shield, gradient and radio coils have joined the load",
+    "kN": 76.6,
+    "MPa": 2.02,
+    "stress_is": "per foot: a quarter of the load over its walls",
+    "limit_MPa": 170.0,
+    "limit_is": "304L yield, warm, from memory",
+    "factor": 84.3,
+    "per_foot_kN": 19.2
+   },
+   {
+    "parts": [
+     "pads"
+    ],
+    "does": "four pads, 240 x 260 mm",
+    "kN": 76.6,
+    "MPa": 0.31,
+    "stress_is": "per pad",
+    "kPa": 307.0,
+    "per_pad_kN": 19.2
+   },
+   {
+    "parts": [
+     "floor"
+    ],
+    "does": "concrete",
+    "kN": 76.6,
+    "MPa": 0.31,
+    "stress_is": "under each pad",
+    "limit_MPa": 13.3,
+    "limit_is": "design strength of C20/25 concrete, EN 1992, from memory",
+    "factor": 43.3,
+    "kPa": 307.0
+   }
+  ],
+  "transport_4g_down": [
+   {
+    "parts": [
+     "coil_M3p"
+    ],
+    "does": "one end coil, 225 kg, rests in its pocket",
+    "kN": 8.8,
+    "MPa": 0.05,
+    "stress_is": "weight over the shadow of the coil"
+   },
+   {
+    "parts": [
+     "former_main"
+    ],
+    "does": "carries every coil, web, bar and bobbin, 3.4 t, like a beam on its two ends",
+    "kN": 133.8,
+    "MPa": 13.0,
+    "stress_is": "pressure where the former ends rest in the end plate lips, by hand (two round surfaces 0.2 mm apart)",
+    "limit_MPa": 431.0,
+    "limit_is": "316L yield at 4 K, published",
+    "factor": 33.1
+   },
+   {
+    "parts": [
+     "he_end_p",
+     "he_end_m",
+     "he_shell"
+    ],
+    "does": "end plates and the thick shell lips lead it out to the lugs; vessel and helium add their own weight",
+    "kN": 192.3,
+    "MPa": 186.0,
+    "stress_is": "computed, shell model, beside the lugs",
+    "limit_MPa": 431.0,
+    "limit_is": "316L yield at 4 K, published",
+    "factor": 2.3,
+    "as_drawn_before_MPa": 929.0
+   },
+   {
+    "parts": [
+     "he_lugs"
+    ],
+    "does": "eight lugs; the welds of the four upper ones carry the weight",
+    "kN": 83.4,
+    "MPa": 113.0,
+    "stress_is": "per lug: shear and bending in the 8 mm fillet welds, by hand",
+    "limit_MPa": 224,
+    "limit_is": "EN 1993-1-8 weld in 316L, warm",
+    "factor": 2.0
+   },
+   {
+    "parts": [
+     "he_lugs"
+    ],
+    "does": "the 20 mm pin in the lug bends between its cheeks",
+    "kN": 83.4,
+    "MPa": 743.0,
+    "stress_is": "per pin, by hand, supported at mid cheek",
+    "limit_MPa": 1030,
+    "limit_is": "Inconel 718, aged, warm yield, from memory",
+    "factor": 1.4,
+    "with_the_12_mm_pin_drawn_before_MPa": 5160.0
+   },
+   {
+    "parts": [
+     "straps"
+    ],
+    "does": "glass-epoxy loops, the only bridge from 4 K to room temperature",
+    "kN": 83.4,
+    "MPa": 443.0,
+    "stress_is": "per strap: tension times 1.22 for the bend round the pin, by hand",
+    "limit_MPa": 1100,
+    "limit_is": "S-glass and epoxy, assumed",
+    "factor": 2.5
+   },
+   {
+    "parts": [
+     "strap_rods"
+    ],
+    "does": "M20 rods of Inconel through the wall of the vacuum vessel",
+    "kN": 83.4,
+    "MPa": 306.0,
+    "stress_is": "per rod, over the thread",
+    "limit_MPa": 1030,
+    "limit_is": "Inconel 718, aged, warm yield, from memory",
+    "factor": 3.4
+   },
+   {
+    "parts": [
+     "strap_washers",
+     "strap_ports"
+    ],
+    "does": "the rod nuts press a washer on the step in the port",
+    "kN": 83.4,
+    "MPa": 95.0,
+    "stress_is": "per port, pressure under a 40 mm washer",
+    "limit_MPa": 170.0,
+    "limit_is": "304L yield, warm, from memory",
+    "factor": 1.8
+   },
+   {
+    "parts": [
+     "vac_shell"
+    ],
+    "does": "from the ports down the wall to the feet",
+    "kN": 192.3,
+    "MPa": 136.0,
+    "stress_is": "computed, shell model with 8 mm doubler plates. The atmosphere adds about 12 MPa in the shell, by hand; the factor counts it",
+    "limit_MPa": 157.5,
+    "limit_is": "304L yield 170, warm, from memory, less 12 for the atmosphere",
+    "factor": 1.2,
+    "as_drawn_before_MPa": 293.0
+   },
+   {
+    "parts": [
+     "feet"
+    ],
+    "does": "four boxes of 12 mm plate; the vessel, shield, gradient and radio coils have joined the load",
+    "kN": 306.5,
+    "MPa": 8.06,
+    "stress_is": "per foot: a quarter of the load over its walls",
+    "limit_MPa": 170.0,
+    "limit_is": "304L yield, warm, from memory",
+    "factor": 21.1,
+    "per_foot_kN": 76.6
+   },
+   {
+    "parts": [
+     "floor"
+    ],
+    "does": "not reached: on the lorry the feet stand in a transport frame, which is not drawn. It must hold this load through four feet",
+    "kN": 306.5,
+    "MPa": null,
+    "stress_is": "",
+    "per_foot_kN": 76.6
+   }
+  ],
+  "note": "supports as changed on 24 December (shell_loads.json): keys out, former ends in the end plate lips, lugs beside the end plates, 20 mm pins, doubler plates. The numbers of the old drawing are kept beside them. 4 g is assumed, one direction at a time. Load shared evenly by the four feet, assumed. No fatigue check. Not counted here: the helium pressure pushes the tank down with 4.7 kN more at 1.05 bar, because the three tubes let it out at the top (neck.json)"
+ },
+ "parts_not_in_the_CAD_yet": [
+  "floor"
+ ]
+}

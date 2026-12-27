@@ -1,0 +1,196 @@
+{
+ "units": "MPa, mm, kN",
+ "cls": "computed; winding moduli, winding tension and wire yield assumed",
+ "hand": {
+  "M3_hoop_mean_MPa": 20.454479992606615,
+  "S1_hoop_mean_MPa": 57.68040368522961,
+  "S0_hoop_mean_MPa": 39.74663996740526,
+  "S1_free_growth_mm": 0.4721501916964167,
+  "M3_face_pressure_MPa": 5.50454777641246,
+  "centre_tube_MPa": -21.003595927370693,
+  "tie_bar_MPa": 26.295106489436357,
+  "thrust_flange_bending_MPa": 11.632420443551243,
+  "S1_flange_bending_MPa": 10.88030814018748,
+  "S1_radial_flange_note": "cantilever, arm 19 mm",
+  "S1_shift_mm": 0.06525034473744525,
+  "M3_shift_mm": -0.05365650335201967,
+  "S1_bobbin_share_of_hoop": 0.6484164118576123,
+  "S0_free_lift_mm": 0.32035709607648044,
+  "S0_band_preload_kN": 113.40000000000012,
+  "S0_EM_hoop_kN": 27.043613833822562
+ },
+ "three_ways": [
+  {
+   "quantity": "M3 mean hoop, coil free",
+   "hand": 20.454479992606615,
+   "calculix": 20.49434167939666,
+   "fenicsx": 20.4276345775461,
+   "unit": "MPa",
+   "gap_percent": -0.32549033725547405
+  },
+  {
+   "quantity": "S1 mean hoop, coil free",
+   "hand": 57.68040368522961,
+   "calculix": 57.66761650184493,
+   "fenicsx": 57.60447493839772,
+   "unit": "MPa",
+   "gap_percent": -0.1094922371990048
+  },
+  {
+   "quantity": "S1 peak hoop, coil free",
+   "hand": null,
+   "calculix": 65.59724,
+   "fenicsx": 65.55377353293815,
+   "unit": "MPa",
+   "gap_percent": -0.06626264620561706
+  },
+  {
+   "quantity": "M3 peak hoop, coil free",
+   "hand": null,
+   "calculix": 26.237945,
+   "fenicsx": 26.026554014075685,
+   "unit": "MPa",
+   "gap_percent": -0.8056689878887746
+  },
+  {
+   "quantity": "S1 radial growth, coil free",
+   "hand": 0.4721501916964167,
+   "calculix": 0.49274743189102566,
+   "fenicsx": 0.49098994118988015,
+   "unit": "mm",
+   "gap_percent": -0.35667171199670333
+  },
+  {
+   "quantity": "S1 peak hoop, banded, cold, energised",
+   "hand": null,
+   "calculix": 44.0450875,
+   "fenicsx": 44.41012733688312,
+   "unit": "MPa",
+   "gap_percent": 0.8287867219769263
+  },
+  {
+   "quantity": "M3 peak hoop, banded, cold, energised",
+   "hand": null,
+   "calculix": 39.7666125,
+   "fenicsx": 40.79760140901167,
+   "unit": "MPa",
+   "gap_percent": 2.5925992791356434
+  },
+  {
+   "quantity": "S1 contact on bobbin, energised (minus = pressed)",
+   "hand": null,
+   "calculix": -0.5021641463888887,
+   "fenicsx": -0.5240948043939508,
+   "unit": "MPa",
+   "gap_percent": 4.367228955465574
+  },
+  {
+   "quantity": "M3 contact on former, energised",
+   "hand": null,
+   "calculix": -0.8568157136022727,
+   "fenicsx": -0.9332938736335796,
+   "unit": "MPa",
+   "gap_percent": 8.925858713511815
+  },
+  {
+   "quantity": "centre tube axial, energised",
+   "hand": -21.003595927370693,
+   "calculix": -20.460862296206354,
+   "fenicsx": -20.56277941767498,
+   "unit": "MPa",
+   "gap_percent": 0.4981076554506858
+  },
+  {
+   "quantity": "tie bar axial",
+   "hand": 26.295106489436357,
+   "calculix": 26.591059946959707,
+   "fenicsx": 26.546380890616646,
+   "unit": "MPa",
+   "gap_percent": -0.16802284840160553
+  }
+ ],
+ "mesh_convergence_peak_hoop": {
+  "M3": {
+   "calculix": {
+    "h12": 25.846755,
+    "h6": 25.59066,
+    "h3": 26.237945
+   },
+   "fenicsx": {
+    "h16": 24.709059797974852,
+    "h8": 25.899281835216634,
+    "h4": 26.026554014075685
+   }
+  },
+  "S1": {
+   "calculix": {
+    "h12": 65.388805,
+    "h6": 64.4726525,
+    "h3": 65.59724
+   },
+   "fenicsx": {
+    "h16": 63.793864061253004,
+    "h8": 64.74690875818679,
+    "h4": 65.55377353293815
+   }
+  }
+ },
+ "safety": {
+  "wire_yield_MPa_assumed_minimum": 100,
+  "M1": {
+   "peak_hoop_on_metal_MPa": 55.71872628296277,
+   "factor_on_wire_yield": 1.794728750477148,
+   "if_coil_ran_loose": 3.071861987282981
+  },
+  "M2": {
+   "peak_hoop_on_metal_MPa": 53.32951960315408,
+   "factor_on_wire_yield": 1.8751340860397638,
+   "if_coil_ran_loose": 3.5887587140657993
+  },
+  "M3": {
+   "peak_hoop_on_metal_MPa": 44.1822691878878,
+   "factor_on_wire_yield": 2.2633513814046964,
+   "if_coil_ran_loose": 3.430368397207185
+  },
+  "S1": {
+   "peak_hoop_on_metal_MPa": 48.9358230432394,
+   "factor_on_wire_yield": 2.0434927580893163,
+   "if_coil_ran_loose": 1.372097626907173
+  },
+  "steel": {
+   "worst_vonMises_MPa": 215.68353623039243,
+   "worst_when": "cold, full current, screws clamped",
+   "worst_where": "web beside the tie bars (joint3d_screws_at_862.json; still rising with a finer mesh)",
+   "yield_316L_4K_MPa": 431,
+   "factor": 1.998298096984126,
+   "cls": "published yield, refs steel_yield; stress is the average plus linear part through each wall, worst section, which settles with mesh; the point value beside sharp corners does not and is kept apart in ccx_coldmass.json",
+   "worst_in_ring_model_MPa": 106.50729076638764
+  }
+ },
+ "coil_shift": {
+  "M1": {
+   "dr_mm": 0.04197304934541779,
+   "dz_mm_plus_side": -0.009419351198388659
+  },
+  "M2": {
+   "dr_mm": 0.04169079732090908,
+   "dz_mm_plus_side": -0.03281626406523008
+  },
+  "M3": {
+   "dr_mm": 0.05571023487450466,
+   "dz_mm_plus_side": -0.06649689458388375
+  },
+  "S1": {
+   "dr_mm": 0.11159870512820547,
+   "dz_mm_plus_side": 0.16754884027777778
+  }
+ },
+ "vessels": {
+  "vacuum_shell_buckling_factor": 6.38788000047345,
+  "helium_bore_buckling_factor_at_3bar": 3.2986773010877983,
+  "vacuum_yield_factor": 2.137064124968861,
+  "helium_yield_factor_300K_strength": 1.3886369400623415,
+  "helium_yield_factor_note": "leaves out 12 mm round the inside corners, which hid the worst bending in the bore tube; use proof.json for the test case, with rounded corners and end rings",
+  "note": "yield 170 MPa is annealed 316L/304L plate minimum at room temperature; at 4 K it is about twice that or more. A buckling factor of 3 is the usual minimum for real, out-of-round shells"
+ }
+}

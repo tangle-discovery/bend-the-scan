@@ -1,0 +1,8 @@
+"""validation/mice.png: measured field on the axis of the MICE solenoid against ours and the authors' own calculation."""
+import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt, os, json, numpy as np, sys
+R = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, R+'/../analysis'); from em import field
+D = json.load(open(R+'/data/mice_ss2.json')); T = D['coil_table']; off = json.load(open(R+'/validation.json'))['mice']['offset_mm']
+S = [(.258, .258+a*1e-3, (z-l/2)*1e-3, (z+l/2)*1e-3, N*I) for a, l, z, N, I in zip(T['thickness_mm'], T['length_mm'], T['centre_z_mm'], T['turns'], T['design_current_A'])]
+z = np.linspace(1950, 3080, 150); b = field(S, 0*z, (z-off)*1e-3, 6, 64)[1]; V = json.load(open(R+'/validation.json'))['mice']; I5 = V['back_solved_currents_A']; b5 = field([s[:4]+(n*I5[k],) for s, n, k in zip(S, T['turns'], T['names'])], 0*z, (z-V['back_solved_offset_mm'])*1e-3, 6, 64)[1]; M = np.array(D['fig7_measured_axis_z_mm_B_T']); C = np.array(D['fig7_their_calc_axis'])
+f, a = plt.subplots(figsize=(7.5, 4.2), dpi=130); a.plot(M[:, 0], M[:, 1], '.', ms=3, color='#222', label='measured, Hall probe (MICE)'); a.plot(z, b, color='#1f6fb4', lw=2, label='this project, printed maximum currents'); a.plot(z, b5, color='#2a9d6f', lw=2, label="this project, currents solved from the authors' calculation"); a.plot(C[:, 0], C[:, 1], 's', ms=3, color='#c8501e', label="the authors' own calculation")
+a.set(xlabel='z in the mapper frame, mm', ylabel='field on the axis, T', ylim=(3.91, 4.0), title='MICE solenoid: neither calculation follows the measurement exactly'); a.legend(frameon=False, loc='lower center'); a.spines[['top', 'right']].set_visible(False); f.tight_layout(); f.savefig(R+'/mice.png')

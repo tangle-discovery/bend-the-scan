@@ -1,0 +1,510 @@
+{
+ "code": "analysis/em.py",
+ "rows": [
+  {
+   "magnet": "OSU 1.5 T whole body",
+   "reference_kind": "calculation",
+   "quantity": "central field",
+   "unit": "T",
+   "published": 1.5,
+   "ours": 1.49951,
+   "error_pct": -0.03,
+   "note": ""
+  },
+  {
+   "magnet": "OSU 1.5 T whole body",
+   "reference_kind": "calculation",
+   "quantity": "evenness 45 cm, largest distance from the centre field",
+   "unit": "ppm",
+   "published": 9.6,
+   "ours": 9.575982,
+   "error_pct": -0.25,
+   "note": "the table heads this row peak to peak, but the text defines it as the absolute difference from the centre field; ours peak to peak is 16.17 ppm"
+  },
+  {
+   "magnet": "OSU 1.5 T whole body",
+   "reference_kind": "calculation",
+   "quantity": "5 gauss radial (midplane)",
+   "unit": "m",
+   "published": 2.86,
+   "ours": 2.952576,
+   "error_pct": 3.24,
+   "note": ""
+  },
+  {
+   "magnet": "OSU 1.5 T whole body",
+   "reference_kind": "calculation",
+   "quantity": "5 gauss axial",
+   "unit": "m",
+   "published": 2.72,
+   "ours": 2.904728,
+   "error_pct": 6.79,
+   "note": ""
+  },
+  {
+   "magnet": "OSU 1.5 T whole body",
+   "reference_kind": "calculation",
+   "quantity": "stored energy",
+   "unit": "MJ",
+   "published": 2.28,
+   "ours": 2.282817,
+   "error_pct": 0.12,
+   "note": ""
+  },
+  {
+   "magnet": "OSU 1.5 T whole body",
+   "reference_kind": "calculation",
+   "quantity": "inductance",
+   "unit": "H",
+   "published": 72.2,
+   "ours": 72.469216,
+   "error_pct": 0.37,
+   "note": ""
+  },
+  {
+   "magnet": "OSU 1.5 T whole body",
+   "reference_kind": "calculation",
+   "quantity": "peak field bundle 1",
+   "unit": "T",
+   "published": 2.0455,
+   "ours": 2.122468,
+   "error_pct": 3.76,
+   "note": ""
+  },
+  {
+   "magnet": "OSU 1.5 T whole body",
+   "reference_kind": "calculation",
+   "quantity": "peak field bundle 2",
+   "unit": "T",
+   "published": 2.1404,
+   "ours": 2.219478,
+   "error_pct": 3.69,
+   "note": ""
+  },
+  {
+   "magnet": "OSU 1.5 T whole body",
+   "reference_kind": "calculation",
+   "quantity": "peak field bundle 3",
+   "unit": "T",
+   "published": 2.6869,
+   "ours": 2.745373,
+   "error_pct": 2.18,
+   "note": ""
+  },
+  {
+   "magnet": "OSU 1.5 T whole body",
+   "reference_kind": "calculation",
+   "quantity": "peak field bundle 4",
+   "unit": "T",
+   "published": 1.9972,
+   "ours": 2.049769,
+   "error_pct": 2.63,
+   "note": ""
+  },
+  {
+   "magnet": "OSU 1.5 T whole body",
+   "reference_kind": "calculation",
+   "quantity": "largest hoop stress (ours: section mean)",
+   "unit": "MPa",
+   "published": 33.3,
+   "ours": 33.455609,
+   "error_pct": 0.47,
+   "note": "our largest J B r is 181.7 MPa; the paper uses a composite finite element model"
+  },
+  {
+   "magnet": "OSU 3.0 T whole body",
+   "reference_kind": "calculation",
+   "quantity": "central field",
+   "unit": "T",
+   "published": 3.0,
+   "ours": 3.00004,
+   "error_pct": 0.0,
+   "note": ""
+  },
+  {
+   "magnet": "OSU 3.0 T whole body",
+   "reference_kind": "calculation",
+   "quantity": "evenness 45 cm, largest distance from the centre field",
+   "unit": "ppm",
+   "published": 9.7,
+   "ours": 9.546207,
+   "error_pct": -1.59,
+   "note": "the table heads this row peak to peak, but the text defines it as the absolute difference from the centre field; ours peak to peak is 17.44 ppm"
+  },
+  {
+   "magnet": "OSU 3.0 T whole body",
+   "reference_kind": "calculation",
+   "quantity": "5 gauss radial (midplane)",
+   "unit": "m",
+   "published": 2.88,
+   "ours": 3.135877,
+   "error_pct": 8.88,
+   "note": ""
+  },
+  {
+   "magnet": "OSU 3.0 T whole body",
+   "reference_kind": "calculation",
+   "quantity": "5 gauss axial",
+   "unit": "m",
+   "published": 3.45,
+   "ours": 3.759895,
+   "error_pct": 8.98,
+   "note": ""
+  },
+  {
+   "magnet": "OSU 3.0 T whole body",
+   "reference_kind": "calculation",
+   "quantity": "stored energy",
+   "unit": "MJ",
+   "published": 8.8,
+   "ours": 8.829742,
+   "error_pct": 0.34,
+   "note": ""
+  },
+  {
+   "magnet": "OSU 3.0 T whole body",
+   "reference_kind": "calculation",
+   "quantity": "inductance",
+   "unit": "H",
+   "published": 276.1,
+   "ours": 276.984356,
+   "error_pct": 0.32,
+   "note": ""
+  },
+  {
+   "magnet": "OSU 3.0 T whole body",
+   "reference_kind": "calculation",
+   "quantity": "peak field bundle 1",
+   "unit": "T",
+   "published": 3.6936,
+   "ours": 3.769865,
+   "error_pct": 2.06,
+   "note": ""
+  },
+  {
+   "magnet": "OSU 3.0 T whole body",
+   "reference_kind": "calculation",
+   "quantity": "peak field bundle 2",
+   "unit": "T",
+   "published": 3.6283,
+   "ours": 3.711198,
+   "error_pct": 2.28,
+   "note": ""
+  },
+  {
+   "magnet": "OSU 3.0 T whole body",
+   "reference_kind": "calculation",
+   "quantity": "peak field bundle 3",
+   "unit": "T",
+   "published": 3.7978,
+   "ours": 3.874451,
+   "error_pct": 2.02,
+   "note": ""
+  },
+  {
+   "magnet": "OSU 3.0 T whole body",
+   "reference_kind": "calculation",
+   "quantity": "peak field bundle 4",
+   "unit": "T",
+   "published": 2.7592,
+   "ours": 2.80641,
+   "error_pct": 1.71,
+   "note": ""
+  },
+  {
+   "magnet": "OSU 3.0 T whole body",
+   "reference_kind": "calculation",
+   "quantity": "largest hoop stress (ours: section mean)",
+   "unit": "MPa",
+   "published": 67.8,
+   "ours": 68.04747,
+   "error_pct": 0.36,
+   "note": "our largest J B r is 264.4 MPa; the paper uses a composite finite element model"
+  },
+  {
+   "magnet": "MIT 1.5 T finger magnet",
+   "reference_kind": "calculation",
+   "quantity": "central field",
+   "unit": "T",
+   "published": 1.5,
+   "ours": 1.50041,
+   "error_pct": 0.03,
+   "note": ""
+  },
+  {
+   "magnet": "MIT 1.5 T finger magnet",
+   "reference_kind": "calculation",
+   "quantity": "peak to peak, 2 cm",
+   "unit": "ppm",
+   "published": 4.2,
+   "ours": 4.20001,
+   "error_pct": 0.0,
+   "note": ""
+  },
+  {
+   "magnet": "MIT 1.5 T finger magnet",
+   "reference_kind": "calculation",
+   "quantity": "5 gauss (radius)",
+   "unit": "m",
+   "published": 0.4,
+   "ours": 0.33931,
+   "error_pct": -15.17,
+   "note": "axial 0.683 m"
+  },
+  {
+   "magnet": "MIT 1.5 T finger magnet",
+   "reference_kind": "calculation",
+   "quantity": "stored energy",
+   "unit": "kJ",
+   "published": 6.71,
+   "ours": 6.746568,
+   "error_pct": 0.54,
+   "note": ""
+  },
+  {
+   "magnet": "MIT 1.5 T finger magnet",
+   "reference_kind": "calculation",
+   "quantity": "inductance",
+   "unit": "H",
+   "published": 1.15,
+   "ours": 1.156819,
+   "error_pct": 0.59,
+   "note": ""
+  },
+  {
+   "magnet": "MIT 1.5 T finger magnet",
+   "reference_kind": "calculation",
+   "quantity": "peak field C1",
+   "unit": "T",
+   "published": 1.61,
+   "ours": 1.638585,
+   "error_pct": 1.78,
+   "note": ""
+  },
+  {
+   "magnet": "MIT 1.5 T finger magnet",
+   "reference_kind": "calculation",
+   "quantity": "hoop C1 (ours: J B r peak)",
+   "unit": "MPa",
+   "published": 11.9,
+   "ours": 11.368865,
+   "error_pct": -4.46,
+   "note": "section mean 7.1 MPa"
+  },
+  {
+   "magnet": "MIT 1.5 T finger magnet",
+   "reference_kind": "calculation",
+   "quantity": "peak field C2",
+   "unit": "T",
+   "published": 1.81,
+   "ours": 1.859398,
+   "error_pct": 2.73,
+   "note": ""
+  },
+  {
+   "magnet": "MIT 1.5 T finger magnet",
+   "reference_kind": "calculation",
+   "quantity": "hoop C2 (ours: J B r peak)",
+   "unit": "MPa",
+   "published": 16.0,
+   "ours": 14.677738,
+   "error_pct": -8.26,
+   "note": "section mean 2.3 MPa"
+  },
+  {
+   "magnet": "MIT 1.5 T finger magnet",
+   "reference_kind": "calculation",
+   "quantity": "axial force C2",
+   "unit": "kN",
+   "published": 14.0,
+   "ours": 13.981812,
+   "error_pct": -0.13,
+   "note": ""
+  },
+  {
+   "magnet": "MIT 1.5 T finger magnet",
+   "reference_kind": "calculation",
+   "quantity": "peak field C3",
+   "unit": "T",
+   "published": 1.88,
+   "ours": 1.934136,
+   "error_pct": 2.88,
+   "note": ""
+  },
+  {
+   "magnet": "MIT 1.5 T finger magnet",
+   "reference_kind": "calculation",
+   "quantity": "hoop C3 (ours: J B r peak)",
+   "unit": "MPa",
+   "published": 16.6,
+   "ours": 15.271592,
+   "error_pct": -8.0,
+   "note": "section mean 1.8 MPa"
+  },
+  {
+   "magnet": "MIT 1.5 T finger magnet",
+   "reference_kind": "calculation",
+   "quantity": "axial force C3",
+   "unit": "kN",
+   "published": -33.1,
+   "ours": -33.048508,
+   "error_pct": -0.16,
+   "note": ""
+  },
+  {
+   "magnet": "MIT 1.5 T finger magnet",
+   "reference_kind": "calculation",
+   "quantity": "peak field C6",
+   "unit": "T",
+   "published": 1.45,
+   "ours": 1.475761,
+   "error_pct": 1.78,
+   "note": ""
+  },
+  {
+   "magnet": "MIT 1.5 T finger magnet",
+   "reference_kind": "calculation",
+   "quantity": "hoop C6 (ours: J B r peak)",
+   "unit": "MPa",
+   "published": 22.6,
+   "ours": 21.182526,
+   "error_pct": -6.27,
+   "note": "section mean 7.8 MPa"
+  },
+  {
+   "magnet": "MIT 1.5 T finger magnet",
+   "reference_kind": "calculation",
+   "quantity": "axial force C6",
+   "unit": "kN",
+   "published": 6.2,
+   "ours": 6.221208,
+   "error_pct": 0.34,
+   "note": ""
+  },
+  {
+   "magnet": "7 T animal magnet (design)",
+   "reference_kind": "calculation",
+   "quantity": "central field",
+   "unit": "T",
+   "published": 7,
+   "ours": 7.000258,
+   "error_pct": 0.0,
+   "note": ""
+  },
+  {
+   "magnet": "7 T animal magnet (design)",
+   "reference_kind": "calculation",
+   "quantity": "peak to peak, 13 cm",
+   "unit": "ppm",
+   "published": 10,
+   "ours": 10.616477,
+   "error_pct": 6.16,
+   "note": "largest deviation 5.36 ppm"
+  },
+  {
+   "magnet": "7 T animal magnet (design)",
+   "reference_kind": "calculation",
+   "quantity": "5 gauss radial (largest)",
+   "unit": "m",
+   "published": 1.85,
+   "ours": 1.851348,
+   "error_pct": 0.07,
+   "note": ""
+  },
+  {
+   "magnet": "7 T animal magnet (design)",
+   "reference_kind": "calculation",
+   "quantity": "5 gauss axial",
+   "unit": "m",
+   "published": 2.95,
+   "ours": 2.927926,
+   "error_pct": -0.75,
+   "note": ""
+  },
+  {
+   "magnet": "7 T animal magnet (design)",
+   "reference_kind": "calculation",
+   "quantity": "stored energy",
+   "unit": "MJ",
+   "published": 3.5006,
+   "ours": 3.575066,
+   "error_pct": 2.13,
+   "note": "their own L and I give 3.055 MJ"
+  },
+  {
+   "magnet": "7 T animal magnet (design)",
+   "reference_kind": "calculation",
+   "quantity": "inductance",
+   "unit": "H",
+   "published": 211.3609,
+   "ours": 247.316267,
+   "error_pct": 17.01,
+   "note": ""
+  },
+  {
+   "magnet": "MICE spectrometer solenoid 2 (built, mapped)",
+   "reference_kind": "MEASURED (3D Hall probe map)",
+   "quantity": "tracker field on axis, mean z 2300-2700 mm",
+   "unit": "T",
+   "published": 3.9746939018087857,
+   "ours": 3.969604,
+   "error_pct": -0.13,
+   "note": "z offset of the mapper frame 788 mm taken from the authors own calculated curve, not from the measurement; currents = printed design currents"
+  },
+  {
+   "magnet": "MICE spectrometer solenoid 2 (built, mapped)",
+   "reference_kind": "MEASURED (3D Hall probe map)",
+   "quantity": "field per ampere of centre coil",
+   "unit": "mT/A",
+   "published": 14.479000000000001,
+   "ours": 14.407681,
+   "error_pct": -0.49,
+   "note": ""
+  },
+  {
+   "magnet": "MICE spectrometer solenoid 2 (built, mapped)",
+   "reference_kind": "calculation (authors own, as-built table)",
+   "quantity": "same place, authors calculated curve",
+   "unit": "T",
+   "published": 3.957579375,
+   "ours": 3.970179,
+   "error_pct": 0.32,
+   "note": ""
+  },
+  {
+   "magnet": "MICE spectrometer solenoid 2 (built, mapped)",
+   "reference_kind": "MEASURED (3D Hall probe map)",
+   "quantity": "same, with currents solved from the authors calculation",
+   "unit": "T",
+   "published": 3.9746939018087857,
+   "ours": 3.957495,
+   "error_pct": -0.43,
+   "note": "currents M1 278.4, M2 255.6, E1 235.9, C 274.2, E2 254.1"
+  }
+ ],
+ "mice": {
+  "offset_mm": 787.6953662450525,
+  "axis_dev_pct_min": -1.3743659973794564,
+  "axis_dev_pct_max": 0.2445205322705979,
+  "shape_rms_pct": 0.40824605367441197,
+  "vs_their_calc_pct": [
+   -0.8125038406574414,
+   0.419935832363838
+  ],
+  "their_calc_vs_measured_pct": -0.43706762654058495,
+  "back_solved_currents_A": {
+   "M1": 278.39,
+   "M2": 255.59,
+   "E1": 235.88,
+   "C": 274.24,
+   "E2": 254.15
+  },
+  "back_solved_offset_mm": 787.4413288460665,
+  "back_solved_vs_their_calc_pct_max": 0.014121099209696286,
+  "back_solved_vs_measured_pct": [
+   -0.4936848834724672,
+   -0.4171832989332858,
+   -0.17342968452244145
+  ]
+ }
+}

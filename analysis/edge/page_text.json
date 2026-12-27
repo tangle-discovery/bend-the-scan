@@ -1,0 +1,7 @@
+{
+ "last": [
+  "Room, and patience.",
+  "We expected half to pass at 3 mm once there was room. After one correction it is <b>1</b>: so much iron never lands quite right. Correct twice more: about <b>4</b>, with piles half a metre thick that nobody can build. Our own trays stop at 0.85."
+ ],
+ "numbers_from": "shim_limit.json, rounds, as assumed: 0.5 mm and 1 %: s50 after 1, 2 and 3 corrections, no depth limit; thickness of the pile: median_thickest_mm at that error; own trays: base, s50 after 2 to 5 corrections"
+}

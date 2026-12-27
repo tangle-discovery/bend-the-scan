@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#070c14"><title>Bend a picture with a magnet</title>
+<meta name="description" content="Drag one superconducting coil a millimetre and watch an MRI scan of a head bend. Every picture is computed from the magnet's own field."><style>/*CSS*/</style></head><body>
+<div id="app" data-ch="bend">
+ <canvas id="gl" aria-label="The scanner's nine coils around a head. Drag a coil to move it."></canvas>
+ <svg id="lead" aria-hidden="true"></svg>
+ <figure id="film"><canvas id="pic" width="512" height="512" aria-label="The scan"></canvas><canvas id="draw" width="256" height="256" hidden aria-label="Draw here"></canvas><figcaption id="cap"></figcaption></figure>
+ <div id="say" aria-live="polite"><h1 id="head">Drag a coil.</h1><p id="sub"></p></div>
+ <div id="mm" hidden></div>
+ <div id="tools"></div>
+ <aside id="card" hidden></aside>
+ <nav id="nav"></nav>
+ <!--HERO-->
+</div><script>/*JS*/</script></body></html>

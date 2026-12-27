@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+node_modules/
+*.tmp
+page/src/data.json
+spooles.out
+remix_log/
+analysis/structure/work/
+dense/export/
+dense/count.json
+dense/fits.json
+analysis/imaging/phantom_src/*.mat

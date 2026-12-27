@@ -1,0 +1,1411 @@
+{
+ "units": "s, K, V, MJ, m, kN",
+ "cls": "computed; propagation law published (fit to measurements in potted coils)",
+ "design": "3 mirror-symmetric sections with 1 ohm + 5 V cold diode shunts; two independent heater circuits",
+ "hand": {
+  "MIITs_to_300K_MA2s_at_2T": 0.99351,
+  "MIITs_to_150K_at_2T": 0.70662,
+  "time_at_full_current_to_300K_s": 6.8031,
+  "mean_temp_if_energy_spread_K": 59.266,
+  "mean_temp_if_only_one_M3_K": 114.16,
+  "decay_time_constant_allowed_for_300K_s": 13.606,
+  "energy_MJ": 3.3715
+ },
+ "cases": {
+  "M1_design": {
+   "start": "M1+",
+   "heaters": true,
+   "strips": [
+    0.25,
+    -0.25
+   ],
+   "trip_s": 0.368,
+   "t_half_s": 3.715,
+   "t_1pct_s": 14.644,
+   "T_hot_K": 73.642,
+   "T_hot_coil": "M3+",
+   "MIITs": 0.41781,
+   "V_ground_max": 120.1,
+   "V_layer_max": 22.049,
+   "V_turn_max": 0.42102,
+   "I_max_ratio": 1.0,
+   "E_coil_MJ": {
+    "M1+": 0.1872,
+    "M1-": 0.17354,
+    "M2+": 0.25255,
+    "M2-": 0.25255,
+    "M3+": 0.80447,
+    "M3-": 0.80447,
+    "S1+": 0.38842,
+    "S1-": 0.38842,
+    "S0": 0.076893
+   },
+   "E_shunt_MJ": 0.012281,
+   "E_ring_MJ": 0.031431,
+   "E_shunt_sections_MJ": [
+    0.0031578,
+    0.00071139,
+    0.0084122
+   ],
+   "energy_error": 0.00054824,
+   "pair_force_imbalance_kN": 8.1491e-12,
+   "Fz_peak_kN": {
+    "M1+": 29.52,
+    "M1-": 29.52,
+    "M2+": 203.89,
+    "M2-": 203.89,
+    "M3+": 980.68,
+    "M3-": 980.68,
+    "S1+": 321.19,
+    "S1-": 321.19,
+    "S0": 1.1237e-13
+   },
+   "T_hot_from_MIITs_hand_K": 72.097,
+   "five_gauss_radial_m": {
+    "start": 2.4754,
+    "peak": 4.1956
+   },
+   "five_gauss_axial_m": {
+    "start": 3.81,
+    "peak": 5.5303
+   }
+  },
+  "M1_fail": {
+   "start": "M1+",
+   "heaters": false,
+   "strips": [],
+   "trip_s": null,
+   "t_half_s": 6.1609,
+   "t_1pct_s": 193.62,
+   "T_hot_K": 171.71,
+   "T_hot_coil": "M1+",
+   "MIITs": 0.77298,
+   "V_ground_max": 551.06,
+   "V_layer_max": 120.91,
+   "V_turn_max": 1.1306,
+   "I_max_ratio": 1.0584,
+   "E_coil_MJ": {
+    "M1+": 1.2735,
+    "M1-": 0.0,
+    "M2+": 0.0,
+    "M2-": 0.0,
+    "M3+": 0.0,
+    "M3-": 0.0,
+    "S1+": 0.0,
+    "S1-": 0.0,
+    "S0": 0.0
+   },
+   "E_shunt_MJ": 2.0892,
+   "E_ring_MJ": 0.0085169,
+   "E_shunt_sections_MJ": [
+    0.697,
+    1.3113,
+    0.080888
+   ],
+   "energy_error": 7.1221e-05,
+   "pair_force_imbalance_kN": 9.3423e-12,
+   "Fz_peak_kN": {
+    "M1+": 29.52,
+    "M1-": 29.52,
+    "M2+": 203.89,
+    "M2-": 203.89,
+    "M3+": 980.68,
+    "M3-": 980.68,
+    "S1+": 321.19,
+    "S1-": 321.19,
+    "S0": 1.1237e-13
+   },
+   "T_hot_from_MIITs_hand_K": 167.11,
+   "five_gauss_radial_m": {
+    "start": 2.4754,
+    "peak": 4.0473
+   },
+   "five_gauss_axial_m": {
+    "start": 3.81,
+    "peak": 3.8693
+   }
+  },
+  "M1_fail_fine": {
+   "start": "M1+",
+   "heaters": false,
+   "strips": [],
+   "trip_s": null,
+   "t_half_s": 6.1578,
+   "t_1pct_s": 60.01,
+   "T_hot_K": 169.15,
+   "T_hot_coil": "M1+",
+   "MIITs": 0.76662,
+   "V_ground_max": 551.05,
+   "V_layer_max": 120.96,
+   "V_turn_max": 1.129,
+   "I_max_ratio": 1.0584,
+   "E_coil_MJ": {
+    "M1+": 1.2342,
+    "M1-": 0.0,
+    "M2+": 0.0,
+    "M2-": 0.0,
+    "M3+": 0.0,
+    "M3-": 0.0,
+    "S1+": 0.0,
+    "S1-": 0.0,
+    "S0": 0.0
+   },
+   "E_shunt_MJ": 1.8112,
+   "E_ring_MJ": 0.0083766,
+   "E_shunt_sections_MJ": [
+    0.60323,
+    1.1351,
+    0.072852
+   ],
+   "energy_error": 4.481e-05,
+   "pair_force_imbalance_kN": 2.1188e-11,
+   "Fz_peak_kN": {
+    "M1+": 29.568,
+    "M1-": 29.568,
+    "M2+": 203.68,
+    "M2-": 203.68,
+    "M3+": 980.49,
+    "M3-": 980.49,
+    "S1+": 321.17,
+    "S1-": 321.17,
+    "S0": 9.6363e-14
+   },
+   "T_hot_from_MIITs_hand_K": 164.54
+  },
+  "M2_design": {
+   "start": "M2+",
+   "heaters": true,
+   "strips": [
+    0.25,
+    -0.25
+   ],
+   "trip_s": 0.312,
+   "t_half_s": 3.6546,
+   "t_1pct_s": 14.58,
+   "T_hot_K": 73.645,
+   "T_hot_coil": "M3+",
+   "MIITs": 0.40899,
+   "V_ground_max": 119.65,
+   "V_layer_max": 21.974,
+   "V_turn_max": 0.41957,
+   "I_max_ratio": 1.0,
+   "E_coil_MJ": {
+    "M1+": 0.17279,
+    "M1-": 0.17279,
+    "M2+": 0.26936,
+    "M2-": 0.25145,
+    "M3+": 0.80457,
+    "M3-": 0.80457,
+    "S1+": 0.38823,
+    "S1-": 0.38823,
+    "S0": 0.076565
+   },
+   "E_shunt_MJ": 0.012253,
+   "E_ring_MJ": 0.031409,
+   "E_shunt_sections_MJ": [
+    0.0031785,
+    0.00069688,
+    0.008378
+   ],
+   "energy_error": 0.00054797,
+   "pair_force_imbalance_kN": 8.2655e-12,
+   "Fz_peak_kN": {
+    "M1+": 29.52,
+    "M1-": 29.52,
+    "M2+": 203.89,
+    "M2-": 203.89,
+    "M3+": 980.68,
+    "M3-": 980.68,
+    "S1+": 321.19,
+    "S1-": 321.19,
+    "S0": 1.1237e-13
+   },
+   "T_hot_from_MIITs_hand_K": 71.8,
+   "five_gauss_radial_m": {
+    "start": 2.4754,
+    "peak": 4.1956
+   },
+   "five_gauss_axial_m": {
+    "start": 3.81,
+    "peak": 5.5303
+   }
+  },
+  "M2_fail": {
+   "start": "M2+",
+   "heaters": false,
+   "strips": [],
+   "trip_s": null,
+   "t_half_s": 5.5939,
+   "t_1pct_s": 191.99,
+   "T_hot_K": 144.79,
+   "T_hot_coil": "M2+",
+   "MIITs": 0.69434,
+   "V_ground_max": 384.15,
+   "V_layer_max": 91.109,
+   "V_turn_max": 0.82843,
+   "I_max_ratio": 1.0606,
+   "E_coil_MJ": {
+    "M1+": 0.0,
+    "M1-": 0.0,
+    "M2+": 1.2542,
+    "M2-": 0.0,
+    "M3+": 0.0,
+    "M3-": 0.0,
+    "S1+": 0.0,
+    "S1-": 0.0,
+    "S0": 0.0
+   },
+   "E_shunt_MJ": 2.108,
+   "E_ring_MJ": 0.00895,
+   "E_shunt_sections_MJ": [
+    0.70327,
+    1.323,
+    0.081728
+   ],
+   "energy_error": 6.9326e-05,
+   "pair_force_imbalance_kN": 9.4005e-12,
+   "Fz_peak_kN": {
+    "M1+": 29.52,
+    "M1-": 29.52,
+    "M2+": 203.89,
+    "M2-": 203.89,
+    "M3+": 980.68,
+    "M3-": 980.68,
+    "S1+": 321.19,
+    "S1-": 321.19,
+    "S0": 1.1237e-13
+   },
+   "T_hot_from_MIITs_hand_K": 140.19,
+   "five_gauss_radial_m": {
+    "start": 2.4754,
+    "peak": 4.077
+   },
+   "five_gauss_axial_m": {
+    "start": 3.81,
+    "peak": 3.9583
+   }
+  },
+  "S0_design": {
+   "start": "S0",
+   "heaters": true,
+   "strips": [
+    0.25,
+    -0.25
+   ],
+   "trip_s": 0.636,
+   "t_half_s": 3.9864,
+   "t_1pct_s": 14.916,
+   "T_hot_K": 77.564,
+   "T_hot_coil": "S0",
+   "MIITs": 0.45744,
+   "V_ground_max": 129.18,
+   "V_layer_max": 24.387,
+   "V_turn_max": 0.51033,
+   "I_max_ratio": 1.0001,
+   "E_coil_MJ": {
+    "M1+": 0.17415,
+    "M1-": 0.17415,
+    "M2+": 0.25343,
+    "M2-": 0.25343,
+    "M3+": 0.80438,
+    "M3-": 0.80438,
+    "S1+": 0.38856,
+    "S1-": 0.38856,
+    "S0": 0.087459
+   },
+   "E_shunt_MJ": 0.012304,
+   "E_ring_MJ": 0.031447,
+   "E_shunt_sections_MJ": [
+    0.0031417,
+    0.00072289,
+    0.008439
+   ],
+   "energy_error": 0.00054991,
+   "pair_force_imbalance_kN": 8.3819e-12,
+   "Fz_peak_kN": {
+    "M1+": 29.52,
+    "M1-": 29.52,
+    "M2+": 203.89,
+    "M2-": 203.89,
+    "M3+": 980.68,
+    "M3-": 980.68,
+    "S1+": 321.19,
+    "S1-": 321.19,
+    "S0": 1.1237e-13
+   },
+   "T_hot_from_MIITs_hand_K": 76.551,
+   "five_gauss_radial_m": {
+    "start": 2.4754,
+    "peak": 4.1956
+   },
+   "five_gauss_axial_m": {
+    "start": 3.81,
+    "peak": 5.5303
+   }
+  },
+  "S0_fail": {
+   "start": "S0",
+   "heaters": false,
+   "strips": [],
+   "trip_s": null,
+   "t_half_s": 7.7506,
+   "t_1pct_s": 199.09,
+   "T_hot_K": 283.8,
+   "T_hot_coil": "S0",
+   "MIITs": 0.9989,
+   "V_ground_max": 653.07,
+   "V_layer_max": 180.41,
+   "V_turn_max": 3.6857,
+   "I_max_ratio": 1.0513,
+   "E_coil_MJ": {
+    "M1+": 0.0,
+    "M1-": 0.0,
+    "M2+": 0.0,
+    "M2-": 0.0,
+    "M3+": 0.0,
+    "M3-": 0.0,
+    "S1+": 0.0,
+    "S1-": 0.0,
+    "S0": 1.3401
+   },
+   "E_shunt_MJ": 2.0238,
+   "E_ring_MJ": 0.0072722,
+   "E_shunt_sections_MJ": [
+    0.67517,
+    1.2706,
+    0.078011
+   ],
+   "energy_error": 8.2633e-05,
+   "pair_force_imbalance_kN": 9.1968e-12,
+   "Fz_peak_kN": {
+    "M1+": 29.52,
+    "M1-": 29.52,
+    "M2+": 203.89,
+    "M2-": 203.89,
+    "M3+": 980.68,
+    "M3-": 980.68,
+    "S1+": 321.19,
+    "S1-": 321.19,
+    "S0": 1.1237e-13
+   },
+   "T_hot_from_MIITs_hand_K": 279.15,
+   "five_gauss_radial_m": {
+    "start": 2.4754,
+    "peak": 3.988
+   },
+   "five_gauss_axial_m": {
+    "start": 3.81,
+    "peak": 3.81
+   }
+  },
+  "S0_fail_fine": {
+   "start": "S0",
+   "heaters": false,
+   "strips": [],
+   "trip_s": null,
+   "t_half_s": 7.7387,
+   "t_1pct_s": 60.01,
+   "T_hot_K": 276.54,
+   "T_hot_coil": "S0",
+   "MIITs": 0.98779,
+   "V_ground_max": 653.39,
+   "V_layer_max": 180.32,
+   "V_turn_max": 3.6649,
+   "I_max_ratio": 1.0514,
+   "E_coil_MJ": {
+    "M1+": 0.0,
+    "M1-": 0.0,
+    "M2+": 0.0,
+    "M2-": 0.0,
+    "M3+": 0.0,
+    "M3-": 0.0,
+    "S1+": 0.0,
+    "S1-": 0.0,
+    "S0": 1.289
+   },
+   "E_shunt_MJ": 1.7216,
+   "E_ring_MJ": 0.0071181,
+   "E_shunt_sections_MJ": [
+    0.57325,
+    1.0792,
+    0.069146
+   ],
+   "energy_error": 5.068e-05,
+   "pair_force_imbalance_kN": 2.0897e-11,
+   "Fz_peak_kN": {
+    "M1+": 29.337,
+    "M1-": 29.337,
+    "M2+": 203.68,
+    "M2-": 203.68,
+    "M3+": 980.49,
+    "M3-": 980.49,
+    "S1+": 321.17,
+    "S1-": 321.17,
+    "S0": 5.2522e-14
+   },
+   "T_hot_from_MIITs_hand_K": 271.83
+  },
+  "S0_half": {
+   "start": "S0",
+   "heaters": true,
+   "strips": [
+    0.25
+   ],
+   "trip_s": 0.636,
+   "t_half_s": 4.2491,
+   "t_1pct_s": 15.22,
+   "T_hot_K": 84.321,
+   "T_hot_coil": "S0",
+   "MIITs": 0.49441,
+   "V_ground_max": 146.62,
+   "V_layer_max": 28.972,
+   "V_turn_max": 0.61854,
+   "I_max_ratio": 1.0001,
+   "E_coil_MJ": {
+    "M1+": 0.16864,
+    "M1-": 0.16839,
+    "M2+": 0.24892,
+    "M2-": 0.24691,
+    "M3+": 0.80652,
+    "M3-": 0.79676,
+    "S1+": 0.39162,
+    "S1-": 0.39351,
+    "S0": 0.10617
+   },
+   "E_shunt_MJ": 0.013107,
+   "E_ring_MJ": 0.031671,
+   "E_shunt_sections_MJ": [
+    0.002894,
+    0.0010433,
+    0.0091695
+   ],
+   "energy_error": 0.00054648,
+   "pair_force_imbalance_kN": 8.1491e-12,
+   "Fz_peak_kN": {
+    "M1+": 29.52,
+    "M1-": 29.52,
+    "M2+": 203.89,
+    "M2-": 203.89,
+    "M3+": 980.68,
+    "M3-": 980.68,
+    "S1+": 321.19,
+    "S1-": 321.19,
+    "S0": 1.1237e-13
+   },
+   "T_hot_from_MIITs_hand_K": 83.182,
+   "five_gauss_radial_m": {
+    "start": 2.4754,
+    "peak": 4.2549
+   },
+   "five_gauss_axial_m": {
+    "start": 3.81,
+    "peak": 5.6192
+   }
+  },
+  "S1_design": {
+   "start": "S1+",
+   "heaters": true,
+   "strips": [
+    0.25,
+    -0.25
+   ],
+   "trip_s": 0.252,
+   "t_half_s": 3.0458,
+   "t_1pct_s": 14.588,
+   "T_hot_K": 73.585,
+   "T_hot_coil": "M3+",
+   "MIITs": 0.33319,
+   "V_ground_max": 121.97,
+   "V_layer_max": 22.213,
+   "V_turn_max": 0.42411,
+   "I_max_ratio": 1.0,
+   "E_coil_MJ": {
+    "M1+": 0.17555,
+    "M1-": 0.17555,
+    "M2+": 0.25562,
+    "M2-": 0.25562,
+    "M3+": 0.80284,
+    "M3-": 0.80284,
+    "S1+": 0.39987,
+    "S1-": 0.38205,
+    "S0": 0.077767
+   },
+   "E_shunt_MJ": 0.012817,
+   "E_ring_MJ": 0.031701,
+   "E_shunt_sections_MJ": [
+    0.0031913,
+    0.00080066,
+    0.0088255
+   ],
+   "energy_error": 0.00054721,
+   "pair_force_imbalance_kN": 8.2655e-12,
+   "Fz_peak_kN": {
+    "M1+": 29.52,
+    "M1-": 29.52,
+    "M2+": 203.89,
+    "M2-": 203.89,
+    "M3+": 980.72,
+    "M3-": 980.72,
+    "S1+": 321.19,
+    "S1-": 321.19,
+    "S0": 1.1237e-13
+   },
+   "T_hot_from_MIITs_hand_K": 63.387,
+   "five_gauss_radial_m": {
+    "start": 2.4754,
+    "peak": 4.2549
+   },
+   "five_gauss_axial_m": {
+    "start": 3.81,
+    "peak": 5.5896
+   }
+  },
+  "S1_fail": {
+   "start": "S1+",
+   "heaters": false,
+   "strips": [],
+   "trip_s": null,
+   "t_half_s": 4.8828,
+   "t_1pct_s": 256.55,
+   "T_hot_K": 113.58,
+   "T_hot_coil": "S1+",
+   "MIITs": 0.57119,
+   "V_ground_max": 505.2,
+   "V_layer_max": 64.356,
+   "V_turn_max": 0.79307,
+   "I_max_ratio": 1.0,
+   "E_coil_MJ": {
+    "M1+": 0.0,
+    "M1-": 0.0,
+    "M2+": 0.0,
+    "M2-": 0.0,
+    "M3+": 0.0,
+    "M3-": 0.0,
+    "S1+": 1.3924,
+    "S1-": 0.0,
+    "S0": 0.0
+   },
+   "E_shunt_MJ": 1.9186,
+   "E_ring_MJ": 0.060249,
+   "E_shunt_sections_MJ": [
+    0.46445,
+    0.17785,
+    1.2763
+   ],
+   "energy_error": 0.00012853,
+   "pair_force_imbalance_kN": 8.3819e-12,
+   "Fz_peak_kN": {
+    "M1+": 29.52,
+    "M1-": 29.52,
+    "M2+": 203.89,
+    "M2-": 203.89,
+    "M3+": 980.83,
+    "M3-": 980.83,
+    "S1+": 321.19,
+    "S1-": 321.19,
+    "S0": 1.1237e-13
+   },
+   "T_hot_from_MIITs_hand_K": 109.21,
+   "five_gauss_radial_m": {
+    "start": 2.4754,
+    "peak": 7.2208
+   },
+   "five_gauss_axial_m": {
+    "start": 3.81,
+    "peak": 9.208
+   }
+  },
+  "bare": {
+   "start": "M3+",
+   "heaters": false,
+   "strips": [],
+   "trip_s": null,
+   "t_half_s": 5.979,
+   "t_1pct_s": 16.82,
+   "T_hot_K": 162.88,
+   "T_hot_coil": "M3+",
+   "MIITs": 0.69759,
+   "V_ground_max": 1188.6,
+   "V_layer_max": 142.18,
+   "V_turn_max": 1.3738,
+   "I_max_ratio": 1.0,
+   "E_coil_MJ": {
+    "M1+": 0.0,
+    "M1-": 0.0,
+    "M2+": 0.0,
+    "M2-": 0.0,
+    "M3+": 3.3537,
+    "M3-": 0.0,
+    "S1+": 0.0,
+    "S1-": 0.0,
+    "S0": 0.0
+   },
+   "E_shunt_MJ": 0.0,
+   "E_ring_MJ": 0.01863,
+   "E_shunt_sections_MJ": [
+    0.0
+   ],
+   "energy_error": 0.00045672,
+   "pair_force_imbalance_kN": 8.1491e-12,
+   "Fz_peak_kN": {
+    "M1+": 29.52,
+    "M1-": 29.52,
+    "M2+": 203.89,
+    "M2-": 203.89,
+    "M3+": 980.68,
+    "M3-": 980.68,
+    "S1+": 321.19,
+    "S1-": 321.19,
+    "S0": 1.1237e-13
+   },
+   "T_hot_from_MIITs_hand_K": 154.74,
+   "five_gauss_radial_m": {
+    "start": 2.4754,
+    "peak": 2.4754
+   },
+   "five_gauss_axial_m": {
+    "start": 3.81,
+    "peak": 3.81
+   }
+  },
+  "bare_wilson": {
+   "start": "M3+",
+   "heaters": false,
+   "strips": [],
+   "trip_s": null,
+   "t_half_s": 5.4153,
+   "t_1pct_s": 16.14,
+   "T_hot_K": 132.95,
+   "T_hot_coil": "M3+",
+   "MIITs": 0.61655,
+   "V_ground_max": 1200.2,
+   "V_layer_max": 137.18,
+   "V_turn_max": 1.0231,
+   "I_max_ratio": 1.0,
+   "E_coil_MJ": {
+    "M1+": 0.0,
+    "M1-": 0.0,
+    "M2+": 0.0,
+    "M2-": 0.0,
+    "M3+": 3.3535,
+    "M3-": 0.0,
+    "S1+": 0.0,
+    "S1-": 0.0,
+    "S0": 0.0
+   },
+   "E_shunt_MJ": 0.0,
+   "E_ring_MJ": 0.018799,
+   "E_shunt_sections_MJ": [
+    0.0
+   ],
+   "energy_error": 0.00044438,
+   "pair_force_imbalance_kN": 8.1491e-12,
+   "Fz_peak_kN": {
+    "M1+": 29.52,
+    "M1-": 29.52,
+    "M2+": 203.89,
+    "M2-": 203.89,
+    "M3+": 980.68,
+    "M3-": 980.68,
+    "S1+": 321.19,
+    "S1-": 321.19,
+    "S0": 1.1237e-13
+   },
+   "T_hot_from_MIITs_hand_K": 126.73,
+   "five_gauss_radial_m": {
+    "start": 2.4754,
+    "peak": 2.4754
+   },
+   "five_gauss_axial_m": {
+    "start": 3.81,
+    "peak": 3.81
+   }
+  },
+  "design": {
+   "start": "M3+",
+   "heaters": true,
+   "strips": [
+    0.25,
+    -0.25
+   ],
+   "trip_s": 0.2,
+   "t_half_s": 3.767,
+   "t_1pct_s": 14.428,
+   "T_hot_K": 82.404,
+   "T_hot_coil": "M3+",
+   "MIITs": 0.41999,
+   "V_ground_max": 121.37,
+   "V_layer_max": 22.384,
+   "V_turn_max": 0.42738,
+   "I_max_ratio": 1.0,
+   "E_coil_MJ": {
+    "M1+": 0.17612,
+    "M1-": 0.17612,
+    "M2+": 0.25651,
+    "M2-": 0.25651,
+    "M3+": 0.83099,
+    "M3-": 0.78032,
+    "S1+": 0.38721,
+    "S1-": 0.38721,
+    "S0": 0.078023
+   },
+   "E_shunt_MJ": 0.011896,
+   "E_ring_MJ": 0.031324,
+   "E_shunt_sections_MJ": [
+    0.002819,
+    0.00080512,
+    0.0082721
+   ],
+   "energy_error": 0.00054745,
+   "pair_force_imbalance_kN": 8.1491e-12,
+   "Fz_peak_kN": {
+    "M1+": 29.538,
+    "M1-": 29.538,
+    "M2+": 204.01,
+    "M2-": 204.01,
+    "M3+": 980.68,
+    "M3-": 980.68,
+    "S1+": 321.2,
+    "S1-": 321.2,
+    "S0": 1.092e-13
+   },
+   "T_hot_from_MIITs_hand_K": 79.421,
+   "five_gauss_radial_m": {
+    "start": 2.4754,
+    "peak": 4.1956
+   },
+   "five_gauss_axial_m": {
+    "start": 3.81,
+    "peak": 5.5303
+   }
+  },
+  "design_fine": {
+   "start": "M3+",
+   "heaters": true,
+   "strips": [
+    0.25,
+    -0.25
+   ],
+   "trip_s": 0.194,
+   "t_half_s": 3.763,
+   "t_1pct_s": 9.002,
+   "T_hot_K": 82.374,
+   "T_hot_coil": "M3+",
+   "MIITs": 0.41894,
+   "V_ground_max": 123.68,
+   "V_layer_max": 22.636,
+   "V_turn_max": 0.43679,
+   "I_max_ratio": 1.0,
+   "E_coil_MJ": {
+    "M1+": 0.17463,
+    "M1-": 0.17463,
+    "M2+": 0.25562,
+    "M2-": 0.25562,
+    "M3+": 0.8314,
+    "M3-": 0.77142,
+    "S1+": 0.38606,
+    "S1-": 0.38606,
+    "S0": 0.078686
+   },
+   "E_shunt_MJ": 0.01041,
+   "E_ring_MJ": 0.030658,
+   "E_shunt_sections_MJ": [
+    0.0025515,
+    0.00069647,
+    0.0071618
+   ],
+   "energy_error": 0.00027109,
+   "pair_force_imbalance_kN": 8.7311e-12,
+   "Fz_peak_kN": {
+    "M1+": 29.588,
+    "M1-": 29.588,
+    "M2+": 204.07,
+    "M2-": 204.07,
+    "M3+": 980.72,
+    "M3-": 980.72,
+    "S1+": 321.21,
+    "S1-": 321.21,
+    "S0": 1.4729e-13
+   },
+   "T_hot_from_MIITs_hand_K": 79.322
+  },
+  "each_fail": {
+   "start": "M3+",
+   "heaters": false,
+   "strips": [],
+   "trip_s": null,
+   "t_half_s": 4.2795,
+   "t_1pct_s": 169.4,
+   "T_hot_K": 107.35,
+   "T_hot_coil": "M3+",
+   "MIITs": 0.5313,
+   "V_ground_max": 187.41,
+   "V_layer_max": 21.726,
+   "V_turn_max": 0.33769,
+   "I_max_ratio": 1.1031,
+   "E_coil_MJ": {
+    "M1+": 0.0,
+    "M1-": 0.0,
+    "M2+": 0.0,
+    "M2-": 0.0,
+    "M3+": 1.2776,
+    "M3-": 0.0,
+    "S1+": 0.0,
+    "S1-": 0.0,
+    "S0": 0.0
+   },
+   "E_shunt_MJ": 2.0873,
+   "E_ring_MJ": 0.0062073,
+   "E_shunt_sections_MJ": [
+    0.014497,
+    0.011744,
+    0.049195,
+    0.023789,
+    1.755,
+    0.18153,
+    0.027361,
+    0.024177,
+    4.0953e-05
+   ],
+   "energy_error": 7.724e-05,
+   "pair_force_imbalance_kN": 629.15,
+   "Fz_peak_kN": {
+    "M1+": 131.82,
+    "M1-": 61.891,
+    "M2+": 711.72,
+    "M2-": 203.89,
+    "M3+": 980.68,
+    "M3-": 980.68,
+    "S1+": 369.54,
+    "S1-": 321.19,
+    "S0": 22.659
+   },
+   "T_hot_from_MIITs_hand_K": 103.08,
+   "five_gauss_radial_m": {
+    "start": 2.4754,
+    "peak": 4.2253
+   },
+   "five_gauss_axial_m": {
+    "start": 3.81,
+    "peak": 6.2124
+   }
+  },
+  "fail": {
+   "start": "M3+",
+   "heaters": false,
+   "strips": [],
+   "trip_s": null,
+   "t_half_s": 5.0555,
+   "t_1pct_s": 136.52,
+   "T_hot_K": 126.03,
+   "T_hot_coil": "M3+",
+   "MIITs": 0.5948,
+   "V_ground_max": 811.67,
+   "V_layer_max": 64.701,
+   "V_turn_max": 0.72207,
+   "I_max_ratio": 1.1144,
+   "E_coil_MJ": {
+    "M1+": 0.0,
+    "M1-": 0.0,
+    "M2+": 0.0,
+    "M2-": 0.0,
+    "M3+": 1.8906,
+    "M3-": 0.0,
+    "S1+": 0.0,
+    "S1-": 0.0,
+    "S0": 0.0
+   },
+   "E_shunt_MJ": 1.4731,
+   "E_ring_MJ": 0.0078443,
+   "E_shunt_sections_MJ": [
+    0.90484,
+    0.49208,
+    0.07617
+   ],
+   "energy_error": 0.00018549,
+   "pair_force_imbalance_kN": 8.1491e-12,
+   "Fz_peak_kN": {
+    "M1+": 120.76,
+    "M1-": 120.76,
+    "M2+": 826.59,
+    "M2-": 826.59,
+    "M3+": 980.68,
+    "M3-": 980.68,
+    "S1+": 351.67,
+    "S1-": 351.67,
+    "S0": 1.3955e-13
+   },
+   "T_hot_from_MIITs_hand_K": 120.2,
+   "five_gauss_radial_m": {
+    "start": 2.4754,
+    "peak": 4.8481
+   },
+   "five_gauss_axial_m": {
+    "start": 3.81,
+    "peak": 6.3904
+   }
+  },
+  "fail_fine": {
+   "start": "M3+",
+   "heaters": false,
+   "strips": [],
+   "trip_s": null,
+   "t_half_s": 4.9915,
+   "t_1pct_s": 9.002,
+   "T_hot_K": 119.19,
+   "T_hot_coil": "M3+",
+   "MIITs": 0.57108,
+   "V_ground_max": 811.3,
+   "V_layer_max": 66.39,
+   "V_turn_max": 0.67135,
+   "I_max_ratio": 1.1145,
+   "E_coil_MJ": {
+    "M1+": 0.0,
+    "M1-": 0.0,
+    "M2+": 0.0,
+    "M2-": 0.0,
+    "M3+": 1.7361,
+    "M3-": 0.0,
+    "S1+": 0.0,
+    "S1-": 0.0,
+    "S0": 0.0
+   },
+   "E_shunt_MJ": 0.23987,
+   "E_ring_MJ": 0.0055631,
+   "E_shunt_sections_MJ": [
+    0.13381,
+    0.1048,
+    0.0012591
+   ],
+   "energy_error": 0.00012463,
+   "pair_force_imbalance_kN": 8.7311e-12,
+   "Fz_peak_kN": {
+    "M1+": 120.88,
+    "M1-": 120.88,
+    "M2+": 827.1,
+    "M2-": 827.1,
+    "M3+": 980.72,
+    "M3-": 980.72,
+    "S1+": 351.71,
+    "S1-": 351.71,
+    "S0": 1.6441e-13
+   },
+   "T_hot_from_MIITs_hand_K": 113.37
+  },
+  "half": {
+   "start": "M3+",
+   "heaters": true,
+   "strips": [
+    0.25
+   ],
+   "trip_s": 0.2,
+   "t_half_s": 3.9565,
+   "t_1pct_s": 14.732,
+   "T_hot_K": 87.788,
+   "T_hot_coil": "M3+",
+   "MIITs": 0.44638,
+   "V_ground_max": 134.99,
+   "V_layer_max": 25.115,
+   "V_turn_max": 0.5195,
+   "I_max_ratio": 1.0,
+   "E_coil_MJ": {
+    "M1+": 0.17152,
+    "M1-": 0.17127,
+    "M2+": 0.25332,
+    "M2-": 0.25125,
+    "M3+": 0.8374,
+    "M3-": 0.76877,
+    "S1+": 0.39013,
+    "S1-": 0.39201,
+    "S0": 0.092286
+   },
+   "E_shunt_MJ": 0.012713,
+   "E_ring_MJ": 0.031536,
+   "E_shunt_sections_MJ": [
+    0.0025392,
+    0.0011908,
+    0.0089829
+   ],
+   "energy_error": 0.00054333,
+   "pair_force_imbalance_kN": 8.1491e-12,
+   "Fz_peak_kN": {
+    "M1+": 29.538,
+    "M1-": 29.538,
+    "M2+": 204.01,
+    "M2-": 204.01,
+    "M3+": 980.68,
+    "M3-": 980.68,
+    "S1+": 321.2,
+    "S1-": 321.2,
+    "S0": 1.1179e-13
+   },
+   "T_hot_from_MIITs_hand_K": 84.37,
+   "five_gauss_radial_m": {
+    "start": 2.4754,
+    "peak": 4.2549
+   },
+   "five_gauss_axial_m": {
+    "start": 3.81,
+    "peak": 5.5896
+   }
+  }
+ },
+ "code_B": {
+  "M1_fail": {
+   "case": "M1_fail",
+   "code": "B",
+   "design_key": "([('M1', 70, 12, 0.0943, 0.521, 1), ('M2', 75, 16, 0.31013, 0.52, 1), ('M3', 77, 36, 0.65088, 0.498, 1), ('S1', 62, 26, 0.60378, 0.86, -1)], ('S0', 27, 8, 0.0, 0.86, -1), 382.151)",
+   "T_hot_K": 124.14,
+   "T_hot_coil": "M1+",
+   "t_half_s": 5.6335,
+   "MIITs": 0.67598,
+   "dt": 0.0007,
+   "steps": 42858,
+   "energy_fraction_in_coils": 0.34273,
+   "t_full": [
+    0.3325,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "wall_s": 524.15
+  },
+  "bare": {
+   "case": "bare",
+   "code": "B",
+   "design_key": "([('M1', 70, 12, 0.0943, 0.521, 1), ('M2', 75, 16, 0.31013, 0.52, 1), ('M3', 77, 36, 0.65088, 0.498, 1), ('S1', 62, 26, 0.60378, 0.86, -1)], ('S0', 27, 8, 0.0, 0.86, -1), 382.151)",
+   "T_hot_K": 131.19,
+   "T_hot_coil": "M3+",
+   "t_half_s": 5.4416,
+   "MIITs": 0.61943,
+   "dt": 0.0007,
+   "steps": 20262,
+   "energy_fraction_in_coils": 0.9996,
+   "t_full": [
+    null,
+    null,
+    null,
+    null,
+    0.455,
+    null,
+    null,
+    null,
+    null
+   ],
+   "wall_s": 354.02
+  },
+  "design": {
+   "case": "design",
+   "code": "B",
+   "design_key": "([('M1', 70, 12, 0.0943, 0.521, 1), ('M2', 75, 16, 0.31013, 0.52, 1), ('M3', 77, 36, 0.65088, 0.498, 1), ('S1', 62, 26, 0.60378, 0.86, -1)], ('S0', 27, 8, 0.0, 0.86, -1), 382.151)",
+   "T_hot_K": 72.324,
+   "T_hot_coil": "M3+",
+   "t_half_s": 3.4574,
+   "MIITs": 0.37341,
+   "dt": 0.0007,
+   "steps": 17255,
+   "energy_fraction_in_coils": 0.99567,
+   "t_full": [
+    0.245,
+    0.245,
+    0.2625,
+    0.2625,
+    0.2975,
+    0.3325,
+    0.28,
+    0.28,
+    0.14
+   ],
+   "wall_s": 543.24
+  },
+  "fail": {
+   "case": "fail",
+   "code": "B",
+   "design_key": "([('M1', 70, 12, 0.0943, 0.521, 1), ('M2', 75, 16, 0.31013, 0.52, 1), ('M3', 77, 36, 0.65088, 0.498, 1), ('S1', 62, 26, 0.60378, 0.86, -1)], ('S0', 27, 8, 0.0, 0.86, -1), 382.151)",
+   "T_hot_K": 99.969,
+   "T_hot_coil": "M3+",
+   "t_half_s": 4.5298,
+   "MIITs": 0.51437,
+   "dt": 0.0007,
+   "steps": 42858,
+   "energy_fraction_in_coils": 0.55301,
+   "t_full": [
+    null,
+    null,
+    null,
+    null,
+    0.455,
+    null,
+    null,
+    null,
+    null
+   ],
+   "wall_s": 532.48
+  }
+ },
+ "benchmark": {
+  "what": "MICE coupling coil, 13.1 MJ, no subdivision, no mandrel. Published figures are simulations by others, not measurements",
+  "source": "https://www.osti.gov/servlets/purl/1171358",
+  "ours": {
+   "E0_MJ": 13.131,
+   "T_hot_K": 158.03,
+   "V_ground_max": 2338.6,
+   "V_layer_max": 240.49
+  },
+  "published": {
+   "E_MJ": [
+    12.9,
+    13.2
+   ],
+   "T_hot_K_MIT": 135,
+   "V_ground_MIT": 2114,
+   "V_ground_Opera": 2800,
+   "V_layer_MIT": 155
+  }
+ },
+ "shunts": {
+  "sections": [
+   "M3 pair",
+   "M1, M2, S0",
+   "S1 pair"
+  ],
+  "worst_energy_MJ": [
+   0.90484,
+   1.323,
+   1.2763
+  ],
+  "copper_kg_each": [
+   18.0,
+   26.0,
+   25.0
+  ],
+  "temp_K": [
+   221.35,
+   223.01,
+   223.47
+  ],
+  "min_copper_kg_for_293K": [
+   11.659,
+   17.046,
+   16.445
+  ],
+  "note": "heaters-dead worst case over quench starts in every coil type (M1, M2, M3, S1, S0); 1 ohm resistor bonded to copper plate in helium; helium cooling ignored"
+ },
+ "shield_eddy_loads": {
+  "design": {
+   "shield shell": {
+    "hoop_stress_max_MPa": 0.16826,
+    "hoop_stress_min_MPa": -1.1118,
+    "current_per_ring_max_kA": 9.9987,
+    "pressure_max_kPa": 7.1731
+   },
+   "shield bore": {
+    "hoop_stress_max_MPa": 2.9084,
+    "hoop_stress_min_MPa": -0.00046986,
+    "current_per_ring_max_kA": 1.9936,
+    "pressure_max_kPa": 18.663
+   },
+   "former": {
+    "hoop_stress_max_MPa": 0.074612,
+    "hoop_stress_min_MPa": -2.7433e-05,
+    "current_per_ring_max_kA": 0.60475,
+    "pressure_max_kPa": 2.6282
+   }
+  },
+  "fail": {
+   "shield shell": {
+    "hoop_stress_max_MPa": 0.2526,
+    "hoop_stress_min_MPa": -0.41673,
+    "current_per_ring_max_kA": 2.1044,
+    "pressure_max_kPa": 2.6886
+   },
+   "shield bore": {
+    "hoop_stress_max_MPa": 2.4208,
+    "hoop_stress_min_MPa": -0.0016095,
+    "current_per_ring_max_kA": 1.7591,
+    "pressure_max_kPa": 15.535
+   },
+   "former": {
+    "hoop_stress_max_MPa": 0.022998,
+    "hoop_stress_min_MPa": -0.00026434,
+    "current_per_ring_max_kA": 0.19613,
+    "pressure_max_kPa": 0.81009
+   }
+  },
+  "S1_design": {
+   "shield shell": {
+    "hoop_stress_max_MPa": 0.18748,
+    "hoop_stress_min_MPa": -1.1209,
+    "current_per_ring_max_kA": 10.119,
+    "pressure_max_kPa": 7.2316
+   },
+   "shield bore": {
+    "hoop_stress_max_MPa": 2.9031,
+    "hoop_stress_min_MPa": -0.00021187,
+    "current_per_ring_max_kA": 1.9879,
+    "pressure_max_kPa": 18.63
+   },
+   "former": {
+    "hoop_stress_max_MPa": 0.074231,
+    "hoop_stress_min_MPa": -1.0493e-05,
+    "current_per_ring_max_kA": 0.60096,
+    "pressure_max_kPa": 2.6148
+   }
+  }
+ },
+ "vent": {
+  "design_DN100": {
+   "P_peak_bar_abs": 1.9637,
+   "mdot_peak_kg_s": 1.9942,
+   "Q_peak_kW": 69.498,
+   "boiled_L": 1416.3,
+   "t_end_s": 300.0,
+   "heat_to_helium_MJ": 3.3085,
+   "pipe": "straight, 100 mm all the way, 8 m: a comparison, not drawn"
+  },
+  "fail_DN100": {
+   "P_peak_bar_abs": 1.3093,
+   "mdot_peak_kg_s": 1.0681,
+   "Q_peak_kW": 13.066,
+   "boiled_L": 752.37,
+   "t_end_s": 300.0,
+   "heat_to_helium_MJ": 1.8467,
+   "pipe": "straight, 100 mm all the way, 8 m: a comparison, not drawn"
+  },
+  "loss_of_vacuum_6kW_m2_DN100": {
+   "P_peak_bar_abs": 4.0062,
+   "mdot_peak_kg_s": 4.1587,
+   "Q_peak_kW": 106.53,
+   "boiled_L": 2055.5,
+   "t_end_s": 60.0,
+   "heat_to_helium_MJ": 4.7048,
+   "pipe": "straight, 100 mm all the way, 8 m: a comparison, not drawn"
+  },
+  "design_DN125": {
+   "P_peak_bar_abs": 1.5131,
+   "mdot_peak_kg_s": 2.4789,
+   "Q_peak_kW": 69.506,
+   "boiled_L": 1348.5,
+   "t_end_s": 300.0,
+   "heat_to_helium_MJ": 3.3085,
+   "pipe": "as drawn: neck 125 mm, then 150 mm, 8 m, two bends"
+  },
+  "fail_DN125": {
+   "P_peak_bar_abs": 1.3093,
+   "mdot_peak_kg_s": 1.8973,
+   "Q_peak_kW": 13.066,
+   "boiled_L": 751.2,
+   "t_end_s": 300.0,
+   "heat_to_helium_MJ": 1.8467,
+   "pipe": "as drawn: neck 125 mm, then 150 mm, 8 m, two bends"
+  },
+  "loss_of_vacuum_6kW_m2_DN125": {
+   "P_peak_bar_abs": 2.3523,
+   "mdot_peak_kg_s": 4.2103,
+   "Q_peak_kW": 106.53,
+   "boiled_L": 2055.5,
+   "t_end_s": 60.0,
+   "heat_to_helium_MJ": 4.4382,
+   "pipe": "as drawn: neck 125 mm, then 150 mm, 8 m, two bends"
+  },
+  "design_DN200": {
+   "P_peak_bar_abs": 1.3092,
+   "mdot_peak_kg_s": 4.5234,
+   "Q_peak_kW": 69.534,
+   "boiled_L": 1324.7,
+   "t_end_s": 300.0,
+   "heat_to_helium_MJ": 3.3085,
+   "pipe": "straight, 200 mm all the way, 8 m: a comparison, not drawn"
+  },
+  "fail_DN200": {
+   "P_peak_bar_abs": 1.3093,
+   "mdot_peak_kg_s": 4.4567,
+   "Q_peak_kW": 13.066,
+   "boiled_L": 750.73,
+   "t_end_s": 300.0,
+   "heat_to_helium_MJ": 1.8467,
+   "pipe": "straight, 200 mm all the way, 8 m: a comparison, not drawn"
+  },
+  "loss_of_vacuum_6kW_m2_DN200": {
+   "P_peak_bar_abs": 1.3198,
+   "mdot_peak_kg_s": 4.6052,
+   "Q_peak_kW": 106.53,
+   "boiled_L": 1681.7,
+   "t_end_s": 60.0,
+   "heat_to_helium_MJ": 4.2033,
+   "pipe": "straight, 200 mm all the way, 8 m: a comparison, not drawn"
+  },
+  "design_DN125_film_x2": {
+   "P_peak_bar_abs": 2.0932,
+   "mdot_peak_kg_s": 3.7282,
+   "boiled_L": 1449.9
+  },
+  "design_DN125_film_half": {
+   "P_peak_bar_abs": 1.3298,
+   "mdot_peak_kg_s": 1.9695,
+   "boiled_L": 1332.4
+  },
+  "design_DN125_dt_half": {
+   "P_peak_bar_abs": 1.513,
+   "mdot_peak_kg_s": 2.4785,
+   "boiled_L": 1348.5
+  },
+  "design_DN125_line_80K": {
+   "P_peak_bar_abs": 1.7667,
+   "mdot_peak_kg_s": 2.1689,
+   "boiled_L": 1380.3
+  },
+  "design_DN125_line_16m": {
+   "P_peak_bar_abs": 1.5386,
+   "mdot_peak_kg_s": 2.4443,
+   "boiled_L": 1351.2
+  },
+  "design_both_necks": {
+   "P_peak_bar_abs": 1.5131,
+   "mdot_peak_kg_s": 2.4789,
+   "boiled_L": 1348.5
+  },
+  "design_film_x2_both_necks": {
+   "P_peak_bar_abs": 1.616,
+   "mdot_peak_kg_s": 5.5243,
+   "boiled_L": 1358.5
+  },
+  "loss_of_vacuum_6kW_m2_both_necks": {
+   "P_peak_bar_abs": 1.5991,
+   "mdot_peak_kg_s": 5.4439,
+   "boiled_L": 1710.5
+  },
+  "loss_of_vacuum_6kW_m2_first_blocked": {
+   "P_peak_bar_abs": 2.5591,
+   "mdot_peak_kg_s": 4.6726,
+   "boiled_L": 2055.5
+  }
+ },
+ "vent_choice": {
+  "vent_id_m": 0.125,
+  "necks": 2,
+  "opens_bar_abs": [
+   1.31,
+   1.6
+  ],
+  "P_quench_bar_abs": 1.5131,
+  "P_loss_of_vacuum_bar_abs": 1.5991,
+  "P_loss_of_vacuum_one_neck_blocked_bar_abs": 2.5591,
+  "vessel_design_bar_abs": 3.0,
+  "limits": "one fault: 3.0/1.3 = 2.31 bar. Two faults at once (vacuum lost and a neck blocked): 3.0 bar",
+  "pipe": "as drawn: loss number 2.92 on the area of the first neck, 2.74 on the second. The same function as in analysis/safety/relief.py",
+  "pipe_rule": {
+   "longest_m": 10,
+   "most_bends": 4,
+   "why": "As computed the double fault reaches 2.60 bar there, and 2.92 with a rougher turn, 30 kg more steel and twice the heat transfer in the pipe together. The heat of a lost vacuum, 6 kW/m2, is assumed and not among these. At 30 m it reaches 3.55, over the design pressure: a longer pipe needs a new sum. Source: analysis/quench/pipe_gas.json, field rule"
+  },
+  "ok": true,
+  "not_in_here": "gas only leaves. If liquid is thrown into the pipe the peaks are higher: analysis/safety/relief.json. The word ok speaks of gas only"
+ },
+ "heaters": "heaters.json"
+}

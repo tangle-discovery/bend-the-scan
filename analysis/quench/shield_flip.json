@@ -1,0 +1,311 @@
+{
+ "what": "lengthwise force on one shield coil through each quench, kN; + pushes it out, - pulls the pair together",
+ "cls": "computed",
+ "worst": {
+  "case": "M2_fail",
+  "S1_most_outward_kN": 321.2,
+  "S1_least_kN": -70.2,
+  "at_s": 12.0,
+  "share_of_full_current_then": {
+   "M1+": 0.13,
+   "M3+": 1.0,
+   "S1+": 0.76,
+   "S0": 0.13
+  },
+  "M3_range_kN": [
+   -980.7,
+   -0.0
+  ]
+ },
+ "bound": {
+  "note": "main coils and centre coil at zero, shield pair still at full current; cannot be passed without extra current in the shields",
+  "S1_kN": -145.7
+ },
+ "cases": {
+  "M1_design": {
+   "S1_most_outward_kN": 321.2,
+   "S1_least_kN": -0.2,
+   "at_s": 10.48,
+   "share_of_full_current_then": {
+    "M1+": 0.04,
+    "M3+": 0.04,
+    "S1+": -0.01,
+    "S0": 0.04
+   },
+   "M3_range_kN": [
+    -980.7,
+    -0.1
+   ]
+  },
+  "M1_fail": {
+   "S1_most_outward_kN": 321.2,
+   "S1_least_kN": -67.9,
+   "at_s": 13.68,
+   "share_of_full_current_then": {
+    "M1+": 0.12,
+    "M3+": 0.98,
+    "S1+": 0.75,
+    "S0": 0.12
+   },
+   "M3_range_kN": [
+    -980.7,
+    -0.0
+   ]
+  },
+  "M1_fail_fine": {
+   "S1_most_outward_kN": 321.2,
+   "S1_least_kN": -68.0,
+   "at_s": 13.32,
+   "share_of_full_current_then": {
+    "M1+": 0.12,
+    "M3+": 0.99,
+    "S1+": 0.75,
+    "S0": 0.12
+   },
+   "M3_range_kN": [
+    -980.7,
+    -2.8
+   ]
+  },
+  "M2_design": {
+   "S1_most_outward_kN": 321.2,
+   "S1_least_kN": -0.2,
+   "at_s": 10.48,
+   "share_of_full_current_then": {
+    "M1+": 0.04,
+    "M3+": 0.04,
+    "S1+": -0.01,
+    "S0": 0.04
+   },
+   "M3_range_kN": [
+    -980.7,
+    -0.1
+   ]
+  },
+  "M2_fail": {
+   "S1_most_outward_kN": 321.2,
+   "S1_least_kN": -70.2,
+   "at_s": 12.0,
+   "share_of_full_current_then": {
+    "M1+": 0.13,
+    "M3+": 1.0,
+    "S1+": 0.76,
+    "S0": 0.13
+   },
+   "M3_range_kN": [
+    -980.7,
+    -0.0
+   ]
+  },
+  "S0_design": {
+   "S1_most_outward_kN": 321.2,
+   "S1_least_kN": -0.2,
+   "at_s": 10.8,
+   "share_of_full_current_then": {
+    "M1+": 0.04,
+    "M3+": 0.04,
+    "S1+": -0.01,
+    "S0": 0.04
+   },
+   "M3_range_kN": [
+    -980.7,
+    -0.1
+   ]
+  },
+  "S0_fail": {
+   "S1_most_outward_kN": 321.2,
+   "S1_least_kN": -58.6,
+   "at_s": 15.44,
+   "share_of_full_current_then": {
+    "M1+": 0.15,
+    "M3+": 0.98,
+    "S1+": 0.75,
+    "S0": 0.15
+   },
+   "M3_range_kN": [
+    -980.7,
+    -0.0
+   ]
+  },
+  "S0_fail_fine": {
+   "S1_most_outward_kN": 321.2,
+   "S1_least_kN": -58.9,
+   "at_s": 15.96,
+   "share_of_full_current_then": {
+    "M1+": 0.14,
+    "M3+": 0.97,
+    "S1+": 0.74,
+    "S0": 0.14
+   },
+   "M3_range_kN": [
+    -980.7,
+    -6.5
+   ]
+  },
+  "S0_half": {
+   "S1_most_outward_kN": 321.2,
+   "S1_least_kN": -0.2,
+   "at_s": 10.88,
+   "share_of_full_current_then": {
+    "M1+": 0.04,
+    "M3+": 0.04,
+    "S1+": -0.01,
+    "S0": 0.04
+   },
+   "M3_range_kN": [
+    -980.7,
+    -0.1
+   ]
+  },
+  "S1_design": {
+   "S1_most_outward_kN": 321.2,
+   "S1_least_kN": -0.2,
+   "at_s": 10.32,
+   "share_of_full_current_then": {
+    "M1+": 0.04,
+    "M3+": 0.04,
+    "S1+": -0.01,
+    "S0": 0.04
+   },
+   "M3_range_kN": [
+    -980.8,
+    -0.1
+   ]
+  },
+  "S1_fail": {
+   "S1_most_outward_kN": 321.2,
+   "S1_least_kN": 0.0,
+   "at_s": 256.4,
+   "share_of_full_current_then": {
+    "M1+": 0.01,
+    "M3+": 0.01,
+    "S1+": 0.0,
+    "S0": 0.01
+   },
+   "M3_range_kN": [
+    -980.9,
+    -0.1
+   ]
+  },
+  "bare": {
+   "S1_most_outward_kN": 321.2,
+   "S1_least_kN": 0.0,
+   "at_s": 16.8,
+   "share_of_full_current_then": {
+    "M1+": 0.01,
+    "M3+": 0.01,
+    "S1+": 0.01,
+    "S0": 0.01
+   },
+   "M3_range_kN": [
+    -980.7,
+    -0.1
+   ]
+  },
+  "bare_wilson": {
+   "S1_most_outward_kN": 321.2,
+   "S1_least_kN": 0.0,
+   "at_s": 16.08,
+   "share_of_full_current_then": {
+    "M1+": 0.01,
+    "M3+": 0.01,
+    "S1+": 0.01,
+    "S0": 0.01
+   },
+   "M3_range_kN": [
+    -980.7,
+    -0.1
+   ]
+  },
+  "design": {
+   "S1_most_outward_kN": 321.2,
+   "S1_least_kN": -0.2,
+   "at_s": 10.32,
+   "share_of_full_current_then": {
+    "M1+": 0.04,
+    "M3+": 0.04,
+    "S1+": -0.01,
+    "S0": 0.04
+   },
+   "M3_range_kN": [
+    -980.7,
+    -0.1
+   ]
+  },
+  "design_fine": {
+   "S1_most_outward_kN": 321.2,
+   "S1_least_kN": -0.0,
+   "at_s": 9.0,
+   "share_of_full_current_then": {
+    "M1+": 0.06,
+    "M3+": 0.07,
+    "S1+": -0.0,
+    "S0": 0.06
+   },
+   "M3_range_kN": [
+    -980.7,
+    -4.9
+   ]
+  },
+  "each_fail": {
+   "S1_most_outward_kN": 369.5,
+   "S1_least_kN": 0.0,
+   "at_s": 169.28,
+   "share_of_full_current_then": {
+    "M1+": 0.01,
+    "M3+": 0.0,
+    "S1+": 0.01,
+    "S0": 0.01
+   },
+   "M3_range_kN": [
+    -980.7,
+    -0.0
+   ]
+  },
+  "fail": {
+   "S1_most_outward_kN": 351.7,
+   "S1_least_kN": 0.0,
+   "at_s": 136.4,
+   "share_of_full_current_then": {
+    "M1+": 0.01,
+    "M3+": 0.0,
+    "S1+": 0.01,
+    "S0": 0.01
+   },
+   "M3_range_kN": [
+    -980.7,
+    -0.0
+   ]
+  },
+  "fail_fine": {
+   "S1_most_outward_kN": 351.7,
+   "S1_least_kN": 305.6,
+   "at_s": 9.0,
+   "share_of_full_current_then": {
+    "M1+": 1.07,
+    "M3+": 0.14,
+    "S1+": 0.69,
+    "S0": 1.07
+   },
+   "M3_range_kN": [
+    -980.7,
+    -153.6
+   ]
+  },
+  "half": {
+   "S1_most_outward_kN": 321.2,
+   "S1_least_kN": -0.2,
+   "at_s": 10.48,
+   "share_of_full_current_then": {
+    "M1+": 0.04,
+    "M3+": 0.04,
+    "S1+": -0.01,
+    "S0": 0.04
+   },
+   "M3_range_kN": [
+    -980.7,
+    -0.1
+   ]
+  }
+ }
+}

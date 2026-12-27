@@ -1,0 +1,50 @@
+{
+ "susceptibility": {
+  "brain_ppm_p1_p50_p99": [
+   -0.6962011790771309,
+   -1.8947806286936004e-08,
+   0.3331911292055641
+  ],
+  "max_ppm": 0.6395857930183411,
+  "min_ppm": -0.8912150263786316
+ },
+ "rf_eta": 0.1996,
+ "noise_T1w": {
+  "M0_A_per_m": 0.004665351221727018,
+  "snr_per_sample": 0.09858006332217036,
+  "snr_water_voxel_full_signal": 25.23649621047561,
+  "eta_uT_per_sqrtW": 0.1996,
+  "noise_figure_dB": 1.0,
+  "cls": "computed from rf eta; noise figure and 310 K assumed; one average, body coil receives"
+ },
+ "T1w sagittal: perfect": {
+  "spins": 4048403,
+  "nrmse_vs_perfect": 0.0,
+  "nrmse_corrected": 4.487683443307602e-15
+ },
+ "T1w sagittal: as designed": {
+  "spins": 4048403,
+  "nrmse_vs_perfect": 0.13833366897737379,
+  "nrmse_corrected": 0.13835766500872287
+ },
+ "T1w sagittal: as built, unshimmed": {
+  "spins": 3461951,
+  "nrmse_vs_perfect": 0.47141207108915795,
+  "nrmse_corrected": 0.28629089767478644
+ },
+ "T1w sagittal: as built, linear shim": {
+  "spins": 3757658,
+  "nrmse_vs_perfect": 0.36074239132149555,
+  "nrmse_corrected": 0.20260973025089044
+ },
+ "T1w sagittal: iron + linear shim": {
+  "spins": 4048403,
+  "nrmse_vs_perfect": 0.14129748787515078,
+  "nrmse_corrected": 0.13908132599171047
+ },
+ "T1w sagittal: M3 1 mm along bore, linear shim": {
+  "spins": 3856545,
+  "nrmse_vs_perfect": 0.38635099385087307,
+  "nrmse_corrected": 0.17239797162042408
+ }
+}

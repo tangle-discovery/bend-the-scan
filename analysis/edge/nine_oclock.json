@@ -1,0 +1,48 @@
+{
+ "cls": "computed (nine_oclock.py)",
+ "field_T": 0.15,
+ "echo_ms": 10.0,
+ "still_field": 2e-16,
+ "rows": [
+  {
+   "wander_ppm_rms": 0.05,
+   "hz": 0.32,
+   "degrees_per_line": 1.1,
+   "haunted": 0.01,
+   "after_cure_1": 0.0086,
+   "after_cure_2": null
+  },
+  {
+   "wander_ppm_rms": 0.1,
+   "hz": 0.64,
+   "degrees_per_line": 2.3,
+   "haunted": 0.019,
+   "after_cure_1": 0.011,
+   "after_cure_2": null
+  },
+  {
+   "wander_ppm_rms": 0.5,
+   "hz": 3.19,
+   "degrees_per_line": 11.5,
+   "haunted": 0.11,
+   "after_cure_1": 0.0092,
+   "after_cure_2": 0.00045
+  },
+  {
+   "wander_ppm_rms": 1.5,
+   "hz": 9.58,
+   "degrees_per_line": 34.5,
+   "haunted": 0.23,
+   "after_cure_1": 0.0081,
+   "after_cure_2": 0.0016
+  },
+  {
+   "wander_ppm_rms": 5.0,
+   "hz": 31.93,
+   "degrees_per_line": 115.0,
+   "haunted": 0.48,
+   "after_cure_1": 0.0093,
+   "after_cure_2": 0.017
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "checked": [
+  {
+   "part": "s1_bobbin_p",
+   "direction": "+z",
+   "step": "s1_fit",
+   "free": true,
+   "blocked_by": [],
+   "smallest_gap_mm": 2.02,
+   "next_to": "bolts_tie"
+  },
+  {
+   "part": "s1_bobbin_m",
+   "direction": "-z",
+   "step": "s1_fit",
+   "free": true,
+   "blocked_by": [],
+   "smallest_gap_mm": 2.02,
+   "next_to": "bolts_tie"
+  },
+  {
+   "part": "keeper_p",
+   "direction": "+z",
+   "step": "wind_main",
+   "free": true,
+   "blocked_by": [],
+   "smallest_gap_mm": 0.1,
+   "next_to": "former_main"
+  },
+  {
+   "part": "keeper_m",
+   "direction": "-z",
+   "step": "wind_main",
+   "free": true,
+   "blocked_by": [],
+   "smallest_gap_mm": 0.1,
+   "next_to": "former_main"
+  },
+  {
+   "part": "he_shell",
+   "direction": "-z",
+   "step": "he_close",
+   "free": true,
+   "blocked_by": [],
+   "smallest_gap_mm": 1.1,
+   "next_to": "joints"
+  },
+  {
+   "part": "he_bore",
+   "direction": "+z",
+   "step": "he_close",
+   "free": true,
+   "blocked_by": [],
+   "smallest_gap_mm": 2.0,
+   "next_to": "former_main"
+  },
+  {
+   "part": "he_end_p",
+   "direction": "+z",
+   "step": "he_close",
+   "free": true,
+   "blocked_by": [],
+   "smallest_gap_mm": 0.2,
+   "next_to": "former_main"
+  },
+  {
+   "part": "he_end_m",
+   "direction": "-z",
+   "step": "he_close",
+   "free": true,
+   "blocked_by": [],
+   "smallest_gap_mm": 0.2,
+   "next_to": "former_main"
+  },
+  {
+   "part": "shield_bore",
+   "direction": "+z",
+   "step": "shield",
+   "free": true,
+   "blocked_by": [],
+   "smallest_gap_mm": 0.5,
+   "next_to": "mli_he"
+  },
+  {
+   "part": "shield_end_p",
+   "direction": "+z",
+   "step": "shield",
+   "free": true,
+   "blocked_by": [],
+   "smallest_gap_mm": 5.0,
+   "next_to": "shield_shell"
+  },
+  {
+   "part": "shield_end_m",
+   "direction": "-z",
+   "step": "shield",
+   "free": true,
+   "blocked_by": [],
+   "smallest_gap_mm": 5.0,
+   "next_to": "shield_shell"
+  },
+  {
+   "part": "vac_shell",
+   "direction": "-z",
+   "step": "vac_shell",
+   "free": true,
+   "blocked_by": [],
+   "smallest_gap_mm": 5.95,
+   "next_to": "straps"
+  },
+  {
+   "part": "vac_bore",
+   "direction": "+z",
+   "step": "vac_close",
+   "free": true,
+   "blocked_by": [],
+   "smallest_gap_mm": 2.5,
+   "next_to": "mli_shield"
+  },
+  {
+   "part": "vac_end_p",
+   "direction": "+z",
+   "step": "vac_close",
+   "free": true,
+   "blocked_by": [],
+   "smallest_gap_mm": 5.0,
+   "next_to": "vac_shell"
+  },
+  {
+   "part": "vac_end_m",
+   "direction": "-z",
+   "step": "vac_close",
+   "free": true,
+   "blocked_by": [],
+   "smallest_gap_mm": 5.0,
+   "next_to": "vac_shell"
+  },
+  {
+   "part": "grad_body",
+   "direction": "+z",
+   "step": "grad_in",
+   "free": true,
+   "blocked_by": [],
+   "smallest_gap_mm": 11.0,
+   "next_to": "vac_bore"
+  },
+  {
+   "part": "rf_shield",
+   "direction": "+z",
+   "step": "rf_in",
+   "free": true,
+   "blocked_by": [],
+   "smallest_gap_mm": 4.5,
+   "next_to": "grad_body"
+  },
+  {
+   "part": "bore_liner",
+   "direction": "+z",
+   "step": "rf_in",
+   "free": true,
+   "blocked_by": [],
+   "smallest_gap_mm": 9.31,
+   "next_to": "rf_shield"
+  },
+  {
+   "part": "cover_front",
+   "direction": "+z",
+   "step": "covers",
+   "free": true,
+   "blocked_by": [],
+   "smallest_gap_mm": 14.71,
+   "next_to": "bore_liner"
+  },
+  {
+   "part": "cover_rear",
+   "direction": "-z",
+   "step": "covers",
+   "free": true,
+   "blocked_by": [],
+   "smallest_gap_mm": 14.71,
+   "next_to": "bore_liner"
+  }
+ ],
+ "not_axial": {
+  "web_p": "welded to the former before turning",
+  "web_m": "same",
+  "coil_*": "wound in place, wire fed radially",
+  "s0_bobbin": "two halves, radially: as a closed ring it would have to pass the webs",
+  "tie_bars": "radially between the webs",
+  "shield_shell": "three staves, radially, around the strap lugs",
+  "mli_*": "wrapped",
+  "turret, neck, cold head": "down their own axis from outside"
+ },
+ "note": "gaps at cold size; a part already touching at rest is measured once it has moved 10 mm"
+}

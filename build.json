@@ -1,0 +1,2044 @@
+{
+ "hours_per_day": 24,
+ "note": "hours are elapsed. attended=false steps run round the clock without people. Times are engineering estimates unless the source says otherwise.",
+ "winding_sheet": {
+  "coils": {
+   "M1": {
+    "coils": 2,
+    "turns_per_layer": 70,
+    "layers": 12,
+    "wire_km_each": 2.797,
+    "pieces": [
+     {
+      "layers": [
+       1,
+       12
+      ],
+      "km": 2.797
+     }
+    ],
+    "ends_out_each": 2,
+    "joints_inside_winding": 0,
+    "jogs": {
+     "length_mm": 100.0,
+     "climb_mm": 100.0,
+     "at": "one place per layer",
+     "drift_allowed_deg": 0.52,
+     "step_back_per_layer_deg": 24,
+     "steps_before_two_layers_share_a_place": 15,
+     "why": "the wire that climbs still fills the end slot of the next layer for the length of the wedge, so that layer must step out of the slot before it comes round to the wedge",
+     "buildup_at_step_mm": 0.0,
+     "buildup_why": "flat wire lies on flat wire: a sideways step changes neither thickness. The climb rises exactly one layer, over a wedge in the slot it leaves",
+     "strain_step": 0.00126,
+     "strain_climb": 0.00063,
+     "turns_lost_to_wedges": 0.73,
+     "share_of_turns": 0.000873,
+     "slots_checked": {
+      "least_gap_same_place_mm": 0.099,
+      "least_gap_15_degrees_per_turn_mm": -2.0,
+      "next_layer_clears_wedge_by_mm": 18.6
+     }
+    }
+   },
+   "M2": {
+    "coils": 2,
+    "turns_per_layer": 75,
+    "layers": 16,
+    "wire_km_each": 4.011,
+    "pieces": [
+     {
+      "layers": [
+       1,
+       12
+      ],
+      "km": 2.991
+     },
+     {
+      "layers": [
+       13,
+       16
+      ],
+      "km": 1.02
+     }
+    ],
+    "ends_out_each": 4,
+    "joints_inside_winding": 0,
+    "jogs": {
+     "length_mm": 100.0,
+     "climb_mm": 100.0,
+     "at": "one place per layer",
+     "drift_allowed_deg": 0.52,
+     "step_back_per_layer_deg": 24,
+     "steps_before_two_layers_share_a_place": 15,
+     "why": "the wire that climbs still fills the end slot of the next layer for the length of the wedge, so that layer must step out of the slot before it comes round to the wedge",
+     "buildup_at_step_mm": 0.0,
+     "buildup_why": "flat wire lies on flat wire: a sideways step changes neither thickness. The climb rises exactly one layer, over a wedge in the slot it leaves",
+     "strain_step": 0.00126,
+     "strain_climb": 0.00063,
+     "turns_lost_to_wedges": 1.0,
+     "share_of_turns": 0.000833,
+     "slots_checked": {
+      "least_gap_same_place_mm": 0.099,
+      "least_gap_15_degrees_per_turn_mm": -2.0,
+      "next_layer_clears_wedge_by_mm": 18.1
+     }
+    }
+   },
+   "M3": {
+    "coils": 2,
+    "turns_per_layer": 77,
+    "layers": 36,
+    "wire_km_each": 9.144,
+    "pieces": [
+     {
+      "layers": [
+       1,
+       12
+      ],
+      "km": 2.943
+     },
+     {
+      "layers": [
+       13,
+       22
+      ],
+      "km": 2.533
+     },
+     {
+      "layers": [
+       23,
+       32
+      ],
+      "km": 2.605
+     },
+     {
+      "layers": [
+       33,
+       36
+      ],
+      "km": 1.062
+     }
+    ],
+    "ends_out_each": 8,
+    "joints_inside_winding": 0,
+    "jogs": {
+     "length_mm": 100.0,
+     "climb_mm": 100.0,
+     "at": "one place per layer",
+     "drift_allowed_deg": 0.55,
+     "step_back_per_layer_deg": 25,
+     "steps_before_two_layers_share_a_place": 72,
+     "why": "the wire that climbs still fills the end slot of the next layer for the length of the wedge, so that layer must step out of the slot before it comes round to the wedge",
+     "buildup_at_step_mm": 0.0,
+     "buildup_why": "flat wire lies on flat wire: a sideways step changes neither thickness. The climb rises exactly one layer, over a wedge in the slot it leaves",
+     "strain_step": 0.00126,
+     "strain_climb": 0.00063,
+     "turns_lost_to_wedges": 2.43,
+     "share_of_turns": 0.000877,
+     "slots_checked": {
+      "least_gap_same_place_mm": 0.099,
+      "least_gap_15_degrees_per_turn_mm": -2.0,
+      "next_layer_clears_wedge_by_mm": 17.6
+     }
+    }
+   },
+   "S1": {
+    "coils": 2,
+    "turns_per_layer": 62,
+    "layers": 26,
+    "wire_km_each": 8.908,
+    "pieces": [
+     {
+      "layers": [
+       1,
+       8
+      ],
+      "km": 2.699
+     },
+     {
+      "layers": [
+       9,
+       16
+      ],
+      "km": 2.736
+     },
+     {
+      "layers": [
+       17,
+       24
+      ],
+      "km": 2.774
+     },
+     {
+      "layers": [
+       25,
+       26
+      ],
+      "km": 0.699
+     }
+    ],
+    "ends_out_each": 8,
+    "joints_inside_winding": 0,
+    "jogs": {
+     "length_mm": 100.0,
+     "climb_mm": 100.0,
+     "at": "one place per layer",
+     "drift_allowed_deg": 0.32,
+     "step_back_per_layer_deg": 15,
+     "steps_before_two_layers_share_a_place": 24,
+     "why": "the wire that climbs still fills the end slot of the next layer for the length of the wedge, so that layer must step out of the slot before it comes round to the wedge",
+     "buildup_at_step_mm": 0.0,
+     "buildup_why": "flat wire lies on flat wire: a sideways step changes neither thickness. The climb rises exactly one layer, over a wedge in the slot it leaves",
+     "strain_step": 0.00126,
+     "strain_climb": 0.00063,
+     "turns_lost_to_wedges": 1.04,
+     "share_of_turns": 0.000646,
+     "slots_checked": {
+      "least_gap_same_place_mm": 0.099,
+      "least_gap_15_degrees_per_turn_mm": -2.0,
+      "next_layer_clears_wedge_by_mm": 25.3
+     }
+    }
+   },
+   "S0": {
+    "coils": 1,
+    "turns_per_layer": 27,
+    "layers": 8,
+    "wire_km_each": 1.175,
+    "pieces": [
+     {
+      "layers": [
+       1,
+       8
+      ],
+      "km": 1.175
+     }
+    ],
+    "ends_out_each": 2,
+    "joints_inside_winding": 0,
+    "jogs": {
+     "length_mm": 100.0,
+     "climb_mm": 100.0,
+     "at": "one place per layer",
+     "drift_allowed_deg": 0.32,
+     "step_back_per_layer_deg": 15,
+     "steps_before_two_layers_share_a_place": 24,
+     "why": "the wire that climbs still fills the end slot of the next layer for the length of the wedge, so that layer must step out of the slot before it comes round to the wedge",
+     "buildup_at_step_mm": 0.0,
+     "buildup_why": "flat wire lies on flat wire: a sideways step changes neither thickness. The climb rises exactly one layer, over a wedge in the slot it leaves",
+     "strain_step": 0.00126,
+     "strain_climb": 0.00063,
+     "turns_lost_to_wedges": 0.29,
+     "share_of_turns": 0.00135,
+     "slots_checked": {
+      "least_gap_same_place_mm": 0.099,
+      "least_gap_15_degrees_per_turn_mm": -2.0,
+      "next_layer_clears_wedge_by_mm": 25.3
+     }
+    }
+   }
+  },
+  "piece_limit_km": 3.0,
+  "piece_limit_class": "assumed; published minimum 1 km: https://pmc.ncbi.nlm.nih.gov/articles/PMC5472374/",
+  "pieces": 23,
+  "joints": 24,
+  "joint_rule": "all coils and the switch in one series loop: joints = pieces + 1 switch",
+  "resistance_ohm": 2.4e-10,
+  "resistance_class": "assumed 1e-11 ohm per joint (upper limit asked for in refs drift_supply)",
+  "layer_wind": "each turn is a flat circle, then steps sideways by one pitch over 100 mm. All turns of a layer step at the same place: with 2.0 mm wire on a 2.1 mm pitch a turn may step at most 0.6 degrees away from its neighbour before the two want the same slot. At the cheek the wire climbs one layer over 100 mm on a cut glass-epoxy wedge, just ahead of the step. The step of the next layer lies 15 to 25 degrees back (see jogs), so that its first turn is out of the slot before the wedge comes round again",
+  "lead_exit": "every layer count is even, so both ends of every piece leave at the inner cheek, through a 12 x 6 mm lined slot in the cheek at the top of the magnet, then run in the bus trough"
+ },
+ "steps": [
+  {
+   "id": "former_main",
+   "name": "Make the main former",
+   "desc": "Roll and weld the centre tube, shrink on the two web plates and thrust flanges, weld, solution anneal, then turn all pockets and faces without unclamping. The two shield coil seats are cut 0.17 mm nearer the middle than nominal, because the field pushes those coils out by that much.",
+   "waits_for": [],
+   "hours": 160,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "magnet",
+   "where_tool": "Vertical turning lathe, 2 m table; coordinate measuring arm",
+   "check": "Pocket radii and axial faces within 0.1 mm of each other; roundness; 300 series steel stays below permeability 1.01 at the welds",
+   "parts": [
+    "former_main",
+    "web_p",
+    "web_m"
+   ],
+   "insertion": [
+    {
+     "part": "former_main",
+     "direction": "on the winding mandrel",
+     "clearance_mm": null
+    },
+    {
+     "part": "web_p",
+     "direction": "axially over the centre tube, before the flanges of M1 and M2 are welded on",
+     "clearance_mm": 0.1
+    },
+    {
+     "part": "web_m",
+     "direction": "axially over the centre tube, before the flanges of M1 and M2 are welded on",
+     "clearance_mm": 0.1
+    }
+   ],
+   "start_h": 0,
+   "finish_h": 160,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 0.0,
+   "one_shift_critical": true
+  },
+  {
+   "id": "bobbins",
+   "name": "Make the shield bobbins and tie bars",
+   "desc": "Turn two S1 bobbins, the centre bobbin (then split it) and twelve tie bars faced to one length.",
+   "waits_for": [],
+   "hours": 90,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "magnet",
+   "where_tool": "Vertical lathe, bandsaw, surface grinder",
+   "check": "Tie bar lengths alike within 0.02 mm",
+   "parts": [],
+   "insertion": [],
+   "start_h": 0,
+   "finish_h": 90,
+   "slack_h": 265,
+   "critical": false,
+   "one_shift_start_day": 0.0,
+   "one_shift_critical": false
+  },
+  {
+   "id": "wind_main",
+   "name": "Wind the main coils",
+   "desc": "Line each pocket with 1 mm glass-epoxy, then lay the wire layer on layer under tension: the inner pairs between the webs, the end pair outside them. Wire comes in pieces of up to 3 km, always an even number of layers, so both ends come out at the inner cheek and no joint is buried. The keeper rings go on after winding.",
+   "waits_for": [
+    "former_main"
+   ],
+   "hours": 165,
+   "duration_source": "computed: wire length from cad/winding_sheet.py at 600 m/h, 0.5 h per layer change, 8 h setup per coil. The three rates are assumed; a winding shop log would settle them",
+   "class": "assumed",
+   "attended": true,
+   "line": "magnet",
+   "where_tool": "Horizontal winding machine, wire payoff with tension control and turn counter",
+   "check": "Turn count per layer; outside diameter of every layer; coil to ground above 1 gigaohm at 2.5 kV",
+   "parts": [
+    "coil_M1p",
+    "coil_M1m",
+    "coil_M2p",
+    "coil_M2m",
+    "coil_M3p",
+    "coil_M3m",
+    "coil_insul",
+    "keeper_p",
+    "keeper_m",
+    "bolts_keeper"
+   ],
+   "insertion": [
+    {
+     "part": "coil_M1p",
+     "direction": "wound in place, wire fed radially between the webs",
+     "clearance_mm": 1.0
+    },
+    {
+     "part": "coil_M1m",
+     "direction": "wound in place, wire fed radially between the webs",
+     "clearance_mm": 1.0
+    },
+    {
+     "part": "coil_M2p",
+     "direction": "wound in place, wire fed radially between the webs",
+     "clearance_mm": 1.0
+    },
+    {
+     "part": "coil_M2m",
+     "direction": "wound in place, wire fed radially between the webs",
+     "clearance_mm": 1.0
+    },
+    {
+     "part": "coil_M3p",
+     "direction": "wound in place",
+     "clearance_mm": 1.0
+    },
+    {
+     "part": "coil_M3m",
+     "direction": "wound in place",
+     "clearance_mm": 1.0
+    },
+    {
+     "part": "coil_insul",
+     "direction": "radially, in 120 degree segments",
+     "clearance_mm": 0.1
+    },
+    {
+     "part": "keeper_p",
+     "direction": "axially",
+     "clearance_mm": 0.1
+    },
+    {
+     "part": "keeper_m",
+     "direction": "axially",
+     "clearance_mm": 0.1
+    },
+    {
+     "part": "bolts_keeper",
+     "direction": "radially outward",
+     "clearance_mm": 2.2
+    }
+   ],
+   "start_h": 160,
+   "finish_h": 325,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 28.0,
+   "one_shift_critical": true
+  },
+  {
+   "id": "impreg",
+   "name": "Fill the main coils with epoxy and band them",
+   "desc": "Close the former in a tank, pump it out, let warm resin in, press it with nitrogen, cure. Then wrap two heater foils on each coil and wind a steel wire band over them, under high tension.",
+   "waits_for": [
+    "wind_main"
+   ],
+   "hours": 120,
+   "duration_source": "assumed: 24 h dry-out, 8 h fill, 48 h gel and cure, 16 h slow cool, 24 h banding. The resin maker's cure schedule would settle it",
+   "class": "assumed",
+   "attended": false,
+   "line": "magnet",
+   "where_tool": "Vacuum pressure impregnation tank, 2 m diameter; curing oven",
+   "check": "Vacuum below 0.1 mbar before resin; resin take-up by weight; ring test for voids; heater foils 3.6 ohm each and 2.5 kV to ground",
+   "parts": [
+    "coil_bands",
+    "q_heaters"
+   ],
+   "insertion": [
+    {
+     "part": "coil_bands",
+     "direction": "wound in place",
+     "clearance_mm": 4.2
+    },
+    {
+     "part": "q_heaters",
+     "direction": "wrapped on",
+     "clearance_mm": 0.05
+    }
+   ],
+   "start_h": 325,
+   "finish_h": 445,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 56.9,
+   "one_shift_critical": true
+  },
+  {
+   "id": "wind_s1",
+   "name": "Wind the two shield coils",
+   "desc": "At a second machine, on their own bobbins, while the main coils are being wound.",
+   "waits_for": [
+    "bobbins"
+   ],
+   "hours": 72,
+   "duration_source": "computed: wire length from cad/winding_sheet.py at 600 m/h, 0.5 h per layer change, 8 h setup per coil. The three rates are assumed; a winding shop log would settle them",
+   "class": "assumed",
+   "attended": true,
+   "line": "magnet",
+   "where_tool": "Second winding machine",
+   "check": "Turn count, outside diameter, ground test",
+   "parts": [
+    "coil_S1p",
+    "coil_S1m",
+    "s1_bobbin_p",
+    "s1_bobbin_m"
+   ],
+   "insertion": [
+    {
+     "part": "coil_S1p",
+     "direction": "wound in place",
+     "clearance_mm": 1.0
+    },
+    {
+     "part": "coil_S1m",
+     "direction": "wound in place",
+     "clearance_mm": 1.0
+    },
+    {
+     "part": "s1_bobbin_p",
+     "direction": "axially from +z, already wound and impregnated",
+     "clearance_mm": 0.05
+    },
+    {
+     "part": "s1_bobbin_m",
+     "direction": "axially from -z, already wound and impregnated",
+     "clearance_mm": 0.05
+    }
+   ],
+   "start_h": 90,
+   "finish_h": 162,
+   "slack_h": 265,
+   "critical": false,
+   "one_shift_start_day": 15.8,
+   "one_shift_critical": false
+  },
+  {
+   "id": "impreg_s1",
+   "name": "Fill and band the shield coils",
+   "desc": "Same tank recipe, both coils in one charge.",
+   "waits_for": [
+    "wind_s1"
+   ],
+   "hours": 112,
+   "duration_source": "assumed: as for the main coils with less banding",
+   "class": "assumed",
+   "attended": false,
+   "line": "magnet",
+   "where_tool": "Impregnation tank",
+   "check": "As for the main coils",
+   "parts": [],
+   "insertion": [],
+   "start_h": 162,
+   "finish_h": 274,
+   "slack_h": 265,
+   "critical": false,
+   "one_shift_start_day": 28.4,
+   "one_shift_critical": false
+  },
+  {
+   "id": "tie",
+   "name": "Fit the tie bars",
+   "desc": "Drop twelve bars in between the webs and screw them from the outside faces.",
+   "waits_for": [
+    "impreg",
+    "bobbins"
+   ],
+   "hours": 16,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "magnet",
+   "where_tool": "Assembly stand, torque wrench",
+   "check": "Web faces parallel within 0.05 mm; bolt stretch",
+   "parts": [
+    "tie_bars",
+    "bolts_tie"
+   ],
+   "insertion": [
+    {
+     "part": "tie_bars",
+     "direction": "radially inwards between the webs, then the end screws",
+     "clearance_mm": 0.05
+    },
+    {
+     "part": "bolts_tie",
+     "direction": "axially",
+     "clearance_mm": 1.0
+    }
+   ],
+   "start_h": 445,
+   "finish_h": 461,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 61.9,
+   "one_shift_critical": true
+  },
+  {
+   "id": "wind_s0",
+   "name": "Close the split bobbin and wind the centre shield coil",
+   "desc": "The two bobbin halves close on ground saddle shims on the tie bars. The coil is wound wet with epoxy, in place, turning the whole cold mass.",
+   "waits_for": [
+    "tie"
+   ],
+   "hours": 78,
+   "duration_source": "computed: wire length from cad/winding_sheet.py at 600 m/h, 0.5 h per layer change, 8 h setup per coil. The three rates are assumed; a winding shop log would settle them; plus 16 h to fit the bobbin and 48 h room-temperature cure (assumed)",
+   "class": "assumed",
+   "attended": true,
+   "line": "magnet",
+   "where_tool": "Winding machine with the whole former on it",
+   "check": "Bobbin centred to the main coils within 0.1 mm before winding",
+   "parts": [
+    "coil_S0",
+    "s0_bobbin",
+    "s0_saddles"
+   ],
+   "insertion": [
+    {
+     "part": "coil_S0",
+     "direction": "wound in place, wire fed radially between the webs",
+     "clearance_mm": 1.0
+    },
+    {
+     "part": "s0_bobbin",
+     "direction": "radially, as two halves: a closed ring cannot pass over the webs",
+     "clearance_mm": 2.0
+    },
+    {
+     "part": "s0_saddles",
+     "direction": "radially",
+     "clearance_mm": 0
+    }
+   ],
+   "start_h": 461,
+   "finish_h": 539,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 64.7,
+   "one_shift_critical": true
+  },
+  {
+   "id": "s1_fit",
+   "name": "Bolt on the shield coils",
+   "desc": "Offer each finished shield coil to its web face and pull it home from inside with 36 screws. It now sits 0.17 mm too near the middle; the field will push it true.",
+   "waits_for": [
+    "wind_s0",
+    "impreg_s1"
+   ],
+   "hours": 16,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "magnet",
+   "where_tool": "Crane, dowels, torque wrench",
+   "check": "Coil-to-coil position by laser tracker: every coil centre and tilt written down for the shim calculation",
+   "parts": [
+    "bolts_s1"
+   ],
+   "insertion": [
+    {
+     "part": "bolts_s1",
+     "direction": "axially, from between the webs",
+     "clearance_mm": 300
+    }
+   ],
+   "start_h": 539,
+   "finish_h": 555,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 78.3,
+   "one_shift_critical": true
+  },
+  {
+   "id": "joints",
+   "name": "Join the wires, fit switch and quench protection",
+   "desc": "Lay every wire end in the bus trough to the block on top of the tie bars, where the field is only 0.27 to 0.47 T. Etch the copper off, cast the filaments together in solder cups: 24 joints for 23 wire pieces and the switch. Fit the persistent switch, then bolt on the copper heat sinks with their diodes, up to 26 kg each: a hoist for these. Clip in their connecting straps.",
+   "waits_for": [
+    "s1_fit"
+   ],
+   "hours": 60,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "magnet",
+   "where_tool": "Fume hood, acid bath, solder pot; the block is on the outside of the cold mass, at the top",
+   "check": "Sample joints tested cold at 382 A in 0.5 T, because no published test covers that current: all 24 together below 1e-9 ohm (about 0.1 ppm per hour); coil resistances and polarity of every coil",
+   "parts": [
+    "bus_plates",
+    "joints",
+    "pswitch",
+    "q_sinks",
+    "bolts_sinks",
+    "sink_straps",
+    "qprot",
+    "lead_socket",
+    "bus"
+   ],
+   "insertion": [
+    {
+     "part": "bus_plates",
+     "direction": "radially",
+     "clearance_mm": 5.0
+    },
+    {
+     "part": "joints",
+     "direction": "radially",
+     "clearance_mm": 5.0
+    },
+    {
+     "part": "pswitch",
+     "direction": "radially",
+     "clearance_mm": 9.41
+    },
+    {
+     "part": "q_sinks",
+     "direction": "radially",
+     "clearance_mm": 5.0
+    },
+    {
+     "part": "bolts_sinks",
+     "direction": "radially",
+     "clearance_mm": 5.0
+    },
+    {
+     "part": "sink_straps",
+     "direction": "radially",
+     "clearance_mm": 5.0
+    },
+    {
+     "part": "qprot",
+     "direction": "radially",
+     "clearance_mm": 5.0
+    },
+    {
+     "part": "lead_socket",
+     "direction": "radially",
+     "clearance_mm": 5.0
+    },
+    {
+     "part": "bus",
+     "direction": "laid in from outside",
+     "clearance_mm": 8
+    }
+   ],
+   "start_h": 555,
+   "finish_h": 615,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 81.1,
+   "one_shift_critical": true
+  },
+  {
+   "id": "warm_map",
+   "name": "Map the field warm",
+   "desc": "Put about an ampere through the coils and measure the tiny field. A coil out of place shows up now, while it can still be fixed.",
+   "waits_for": [
+    "joints"
+   ],
+   "hours": 16,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "magnet",
+   "where_tool": "Mapping rig, current source, magnetometer",
+   "check": "Harmonics agree with the laser tracker positions; polarity right",
+   "parts": [],
+   "insertion": [],
+   "start_h": 615,
+   "finish_h": 631,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 91.6,
+   "one_shift_critical": true
+  },
+  {
+   "id": "he_make",
+   "name": "Make the helium vessel",
+   "desc": "Roll and weld shell and bore tube, turn the end plates with their lips, machine eight strap lugs. Cut the three holes for the necks and the cold head and butt weld a thicker ring into each. Mill the eight stop pads to length and weld them to the service end plate.",
+   "waits_for": [],
+   "hours": 120,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "cryostat",
+   "where_tool": "Plate rolls, TIG and plasma welding, dye penetrant",
+   "check": "Weld radiographs; shell round within 2 mm",
+   "parts": [],
+   "insertion": [],
+   "start_h": 0,
+   "finish_h": 120,
+   "slack_h": 511,
+   "critical": false,
+   "one_shift_start_day": 0.0,
+   "one_shift_critical": false
+  },
+  {
+   "id": "he_close",
+   "name": "Close the helium vessel",
+   "desc": "Bore tube through first, then the beam through the bore tube to carry the cold mass. Slide the shell over from the service end, carried 2 mm high, so that its three port rings pass over the shield coil bobbins without touching. Slide in the end plates: their bore lips go into the ends of the former with 0.2 mm of air and carry it, and eight pads on the service end plate stop it lengthwise. Butt weld them to the bore tube from inside and to the shell from outside. Grind and check these welds, then weld on the strap lugs.",
+   "waits_for": [
+    "warm_map",
+    "he_make"
+   ],
+   "hours": 60,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "magnet",
+   "where_tool": "Crane, rail trolley, orbital TIG with copper chill bars",
+   "check": "Temperature of the nearest coil stays below 80 C during welding; dye penetrant on each pass",
+   "parts": [
+    "axial_stop",
+    "he_bore",
+    "port_rings",
+    "port_collars",
+    "he_shell",
+    "he_end_p",
+    "he_end_m",
+    "he_lugs"
+   ],
+   "insertion": [
+    {
+     "part": "axial_stop",
+     "direction": "with the end plate",
+     "clearance_mm": 0.2
+    },
+    {
+     "part": "he_bore",
+     "direction": "along z through the main former",
+     "clearance_mm": 2.0
+    },
+    {
+     "part": "port_rings",
+     "direction": "with the shell",
+     "clearance_mm": 1.5
+    },
+    {
+     "part": "port_collars",
+     "direction": "with the shell",
+     "clearance_mm": 1.5
+    },
+    {
+     "part": "he_shell",
+     "direction": "along z over the cold mass",
+     "clearance_mm": 7.0
+    },
+    {
+     "part": "he_end_p",
+     "direction": "axially, bore lip under the end coil tube",
+     "clearance_mm": 2.0
+    },
+    {
+     "part": "he_end_m",
+     "direction": "axially, bore lip under the end coil tube",
+     "clearance_mm": 2.0
+    },
+    {
+     "part": "he_lugs",
+     "direction": "welded on after the end plate weld is ground and checked",
+     "clearance_mm": 2.0
+    }
+   ],
+   "start_h": 631,
+   "finish_h": 691,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 94.4,
+   "one_shift_critical": true
+  },
+  {
+   "id": "he_test",
+   "name": "Pressure and leak test the helium vessel",
+   "desc": "Press with nitrogen, then pump out and spray helium on every weld.",
+   "waits_for": [
+    "he_close"
+   ],
+   "hours": 24,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "magnet",
+   "where_tool": "Helium mass spectrometer leak detector",
+   "check": "Leak rate below 1e-9 mbar l/s; holds 1.43 times its design pressure",
+   "parts": [],
+   "insertion": [],
+   "start_h": 691,
+   "finish_h": 715,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 104.9,
+   "one_shift_critical": true
+  },
+  {
+   "id": "mli_he",
+   "name": "Wrap the helium vessel",
+   "desc": "Ten layers in the bore, twenty outside, every edge overlapped.",
+   "waits_for": [
+    "he_test"
+   ],
+   "hours": 24,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "magnet",
+   "where_tool": "Clean area, gloves",
+   "check": "Layer count; no bare metal; layers not squashed",
+   "parts": [
+    "mli_he"
+   ],
+   "insertion": [
+    {
+     "part": "mli_he",
+     "direction": "wrapped; bore blanket drawn through on a sleeve",
+     "clearance_mm": 0.5
+    }
+   ],
+   "start_h": 715,
+   "finish_h": 739,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 109.1,
+   "one_shift_critical": true
+  },
+  {
+   "id": "shield_make",
+   "name": "Make the 50 K shield",
+   "desc": "Roll aluminium staves and end plates, slit the bore tube and bond in a glass strip.",
+   "waits_for": [],
+   "hours": 60,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "cryostat",
+   "where_tool": "Rolls, laser cutter, riveter",
+   "check": "Electrical break in the bore tube is open",
+   "parts": [],
+   "insertion": [],
+   "start_h": 0,
+   "finish_h": 60,
+   "slack_h": 679,
+   "critical": false,
+   "one_shift_start_day": 0.0,
+   "one_shift_critical": false
+  },
+  {
+   "id": "shield",
+   "name": "Close the shield around it",
+   "desc": "Bore tube through, three outer staves around the strap lugs, two end plates.",
+   "waits_for": [
+    "mli_he",
+    "shield_make"
+   ],
+   "hours": 24,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "magnet",
+   "where_tool": "Riveter, screwdrivers",
+   "check": "No touch to the helium vessel: electrical check between the two",
+   "parts": [
+    "shield_bore",
+    "shield_shell",
+    "shield_end_p",
+    "shield_end_m"
+   ],
+   "insertion": [
+    {
+     "part": "shield_bore",
+     "direction": "along z",
+     "clearance_mm": 5.0
+    },
+    {
+     "part": "shield_shell",
+     "direction": "radially, three staves closed around the strap lugs",
+     "clearance_mm": 5.0
+    },
+    {
+     "part": "shield_end_p",
+     "direction": "axially",
+     "clearance_mm": 0.5
+    },
+    {
+     "part": "shield_end_m",
+     "direction": "axially",
+     "clearance_mm": 0.5
+    }
+   ],
+   "start_h": 739,
+   "finish_h": 763,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 113.3,
+   "one_shift_critical": true
+  },
+  {
+   "id": "mli_shield",
+   "name": "Wrap the shield",
+   "desc": "Thirty layers in the bore, forty outside.",
+   "waits_for": [
+    "shield"
+   ],
+   "hours": 32,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "magnet",
+   "where_tool": "Clean area",
+   "check": "Layer count and overlap",
+   "parts": [
+    "mli_shield"
+   ],
+   "insertion": [
+    {
+     "part": "mli_shield",
+     "direction": "wrapped; bore blanket drawn through on a sleeve",
+     "clearance_mm": 2.5
+    }
+   ],
+   "start_h": 763,
+   "finish_h": 795,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 117.5,
+   "one_shift_critical": true
+  },
+  {
+   "id": "vac_make",
+   "name": "Make the vacuum vessel",
+   "desc": "Roll and weld shell and bore tube, weld on the doubler plates where the straps pull and the feet will stand, cut the ports, turn the end plates, make three turrets: one for the cold head, two for the helium necks.",
+   "waits_for": [],
+   "hours": 140,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "cryostat",
+   "where_tool": "Plate rolls, plasma cutter, TIG",
+   "check": "Shell round within 3 mm; ports in place",
+   "parts": [],
+   "insertion": [],
+   "start_h": 0,
+   "finish_h": 140,
+   "slack_h": 663,
+   "critical": false,
+   "one_shift_start_day": 0.0,
+   "one_shift_critical": false
+  },
+  {
+   "id": "pin_straps",
+   "name": "Pin the straps",
+   "desc": "The wrapped cold mass sits on a cantilever beam that goes through its bore from the patient end. Pin the inner end of all eight straps to their lugs and tie them down flat.",
+   "waits_for": [
+    "mli_shield"
+   ],
+   "hours": 8,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "magnet",
+   "where_tool": "Cantilever beam, 6 t, held at the patient end",
+   "check": "Pins locked; straps lie inside 0.975 m radius",
+   "parts": [
+    "straps"
+   ],
+   "insertion": [
+    {
+     "part": "straps",
+     "direction": "laid against the shield, rod threaded out through the wall port",
+     "clearance_mm": 3
+    }
+   ],
+   "start_h": 795,
+   "finish_h": 803,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 123.1,
+   "one_shift_critical": true
+  },
+  {
+   "id": "vac_shell",
+   "name": "Slide on the vacuum shell",
+   "desc": "Still on the beam. The outer shell rolls over from the service end, where nothing is in the way.",
+   "waits_for": [
+    "pin_straps",
+    "vac_make"
+   ],
+   "hours": 12,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "magnet",
+   "where_tool": "Same beam, rail trolley for the shell",
+   "check": "Clearance to the blankets by feeler all round: 23 mm nominal",
+   "parts": [
+    "vac_shell",
+    "doublers"
+   ],
+   "insertion": [
+    {
+     "part": "vac_shell",
+     "direction": "along z over the shield and its blankets",
+     "clearance_mm": 23.5
+    },
+    {
+     "part": "doublers",
+     "direction": "laid on",
+     "clearance_mm": 0
+    }
+   ],
+   "start_h": 803,
+   "finish_h": 815,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 124.5,
+   "one_shift_critical": true
+  },
+  {
+   "id": "suspend",
+   "name": "Hang the cold mass on its straps",
+   "desc": "Screw the eight rods to the straps through the wall ports and tension them in turn until the beam carries nothing. Then draw the beam out.",
+   "waits_for": [
+    "vac_shell"
+   ],
+   "hours": 24,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "cryostat",
+   "where_tool": "Eight load cells, laser tracker",
+   "check": "Strap loads within 10 percent; cold mass centred in the shell with the known cooldown shift set in",
+   "parts": [
+    "strap_rods",
+    "strap_washers",
+    "strap_ports",
+    "shield_ties",
+    "shield_tie_lugs"
+   ],
+   "insertion": [
+    {
+     "part": "strap_rods",
+     "direction": "outwards through the wall port as the shell goes on",
+     "clearance_mm": 5
+    },
+    {
+     "part": "strap_washers",
+     "direction": "over the rod, before the nut",
+     "clearance_mm": 0.3
+    },
+    {
+     "part": "strap_ports",
+     "direction": "part of the shell; trimmed inside to stand 16 mm proud of the wall, 28 mm clear of the shield",
+     "clearance_mm": 14
+    },
+    {
+     "part": "shield_ties",
+     "direction": "sideways through the open end",
+     "clearance_mm": 3
+    },
+    {
+     "part": "shield_tie_lugs",
+     "direction": "through the open end",
+     "clearance_mm": 3
+    }
+   ],
+   "start_h": 815,
+   "finish_h": 839,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 126.6,
+   "one_shift_critical": true
+  },
+  {
+   "id": "turret",
+   "name": "Weld in the neck and the cold head sleeve",
+   "desc": "Lower the thin helium tubes to the inner shell, weld, solder on their 50 K rings, screw the copper braids to the shield, close the vacuum jackets.",
+   "waits_for": [
+    "suspend"
+   ],
+   "hours": 40,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "magnet",
+   "where_tool": "Orbital TIG, borescope",
+   "check": "Local helium leak test of each inner weld before the jacket hides it",
+   "parts": [
+    "ch_sleeve",
+    "turret",
+    "sh_chimney",
+    "neck_he",
+    "neck_sh",
+    "neck_vac",
+    "neck_he2",
+    "neck_sh2",
+    "neck_vac2"
+   ],
+   "insertion": [
+    {
+     "part": "ch_sleeve",
+     "direction": "down the turret axis",
+     "clearance_mm": 0.8
+    },
+    {
+     "part": "turret",
+     "direction": "along the turret axis",
+     "clearance_mm": 0.5
+    },
+    {
+     "part": "sh_chimney",
+     "direction": "down the turret axis",
+     "clearance_mm": 20
+    },
+    {
+     "part": "neck_he",
+     "direction": "down the neck",
+     "clearance_mm": 0.8
+    },
+    {
+     "part": "neck_sh",
+     "direction": "down the neck",
+     "clearance_mm": 8
+    },
+    {
+     "part": "neck_vac",
+     "direction": "down the neck",
+     "clearance_mm": 0.5
+    },
+    {
+     "part": "neck_he2",
+     "direction": "down the neck",
+     "clearance_mm": 0.8
+    },
+    {
+     "part": "neck_sh2",
+     "direction": "down the neck",
+     "clearance_mm": 8
+    },
+    {
+     "part": "neck_vac2",
+     "direction": "down the neck",
+     "clearance_mm": 0.5
+    }
+   ],
+   "start_h": 839,
+   "finish_h": 879,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 130.8,
+   "one_shift_critical": true
+  },
+  {
+   "id": "vac_close",
+   "name": "Close the vacuum vessel",
+   "desc": "Slide the bore tube through, set the end plates, make the closure welds.",
+   "waits_for": [
+    "suspend"
+   ],
+   "hours": 48,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "magnet",
+   "where_tool": "TIG, chill bars",
+   "check": "Dye penetrant; bore straight within 1 mm so the gradient coil will pass",
+   "parts": [
+    "vac_bore",
+    "vac_end_p",
+    "vac_end_m",
+    "vac_valve",
+    "vac_relief"
+   ],
+   "insertion": [
+    {
+     "part": "vac_bore",
+     "direction": "along z from the patient end through the shield bore",
+     "clearance_mm": 2.5
+    },
+    {
+     "part": "vac_end_p",
+     "direction": "axially",
+     "clearance_mm": 10.5
+    },
+    {
+     "part": "vac_end_m",
+     "direction": "axially",
+     "clearance_mm": 10.5
+    },
+    {
+     "part": "vac_valve",
+     "direction": "axially",
+     "clearance_mm": 10
+    },
+    {
+     "part": "vac_relief",
+     "direction": "axially",
+     "clearance_mm": 60
+    }
+   ],
+   "start_h": 839,
+   "finish_h": 887,
+   "slack_h": 4,
+   "critical": false,
+   "one_shift_start_day": 130.8,
+   "one_shift_critical": false
+  },
+  {
+   "id": "vent",
+   "name": "Fit the vent, valves and lead port",
+   "desc": "On each neck its own header with burst disc and relief valve, and its own pipe outdoors; they never join. Then feedthroughs and the socket for the pull-out leads.",
+   "waits_for": [
+    "turret"
+   ],
+   "hours": 16,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "magnet",
+   "where_tool": "Torque wrench, indium seals",
+   "check": "Rating plates: first disc 1.31 bar absolute, second 1.60; relief valves 1.15 and 1.20; both pipes open to the sky; insulation of the lead socket",
+   "parts": [
+    "neck_top",
+    "burst",
+    "quench_pipe",
+    "neck_top2",
+    "burst2",
+    "quench_pipe2",
+    "bolts_neck",
+    "bolts_burst",
+    "relief_valve",
+    "leads",
+    "instr"
+   ],
+   "insertion": [
+    {
+     "part": "neck_top",
+     "direction": "down the neck",
+     "clearance_mm": 0.5
+    },
+    {
+     "part": "burst",
+     "direction": "axially from the service end",
+     "clearance_mm": 5
+    },
+    {
+     "part": "quench_pipe",
+     "direction": "axially",
+     "clearance_mm": 20
+    },
+    {
+     "part": "neck_top2",
+     "direction": "down the neck",
+     "clearance_mm": 0.5
+    },
+    {
+     "part": "burst2",
+     "direction": "axially from the service end",
+     "clearance_mm": 5
+    },
+    {
+     "part": "quench_pipe2",
+     "direction": "axially",
+     "clearance_mm": 20
+    },
+    {
+     "part": "bolts_neck",
+     "direction": "from above",
+     "clearance_mm": 8
+    },
+    {
+     "part": "bolts_burst",
+     "direction": "axially",
+     "clearance_mm": 60
+    },
+    {
+     "part": "relief_valve",
+     "direction": "sideways",
+     "clearance_mm": 5
+    },
+    {
+     "part": "leads",
+     "direction": "down the neck",
+     "clearance_mm": 8
+    },
+    {
+     "part": "instr",
+     "direction": "sideways",
+     "clearance_mm": 10
+    }
+   ],
+   "start_h": 879,
+   "finish_h": 895,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 137.8,
+   "one_shift_critical": true
+  },
+  {
+   "id": "feet",
+   "name": "Set it on its feet",
+   "desc": "Weld the feet to their doubler plates on the cradle, before pumping, and set it on its pads.",
+   "waits_for": [
+    "vac_close"
+   ],
+   "hours": 12,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "magnet",
+   "where_tool": "Crane, level",
+   "check": "Bore level within 0.2 mm/m",
+   "parts": [
+    "feet",
+    "pads"
+   ],
+   "insertion": [
+    {
+     "part": "feet",
+     "direction": "upward",
+     "clearance_mm": 1
+    },
+    {
+     "part": "pads",
+     "direction": "slid under with the magnet jacked",
+     "clearance_mm": 5
+    }
+   ],
+   "start_h": 887,
+   "finish_h": 899,
+   "slack_h": 4,
+   "critical": false,
+   "one_shift_start_day": 139.2,
+   "one_shift_critical": false
+  },
+  {
+   "id": "coldhead",
+   "name": "Fit the cold head and condenser",
+   "desc": "Lower the cold head down its sleeve until the taper of its first stage seats, then draw the flange screws down on their springs.",
+   "waits_for": [
+    "vent"
+   ],
+   "hours": 8,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "magnet",
+   "where_tool": "Hoist with 0.5 m of free height",
+   "check": "First stage contact resistance",
+   "parts": [
+    "recond",
+    "coldhead",
+    "ch_plate",
+    "bolts_turret"
+   ],
+   "insertion": [
+    {
+     "part": "recond",
+     "direction": "with the cold head",
+     "clearance_mm": 12
+    },
+    {
+     "part": "coldhead",
+     "direction": "along the turret axis",
+     "clearance_mm": 10
+    },
+    {
+     "part": "ch_plate",
+     "direction": "two halves, sideways under the ports, then down",
+     "clearance_mm": 0.3
+    },
+    {
+     "part": "bolts_turret",
+     "direction": "along the turret axis",
+     "clearance_mm": 60
+    }
+   ],
+   "start_h": 895,
+   "finish_h": 903,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 140.6,
+   "one_shift_critical": true
+  },
+  {
+   "id": "vac_test",
+   "name": "Pump out and find every leak",
+   "desc": "Pump the insulation space, warm it to 60 C to dry the blankets, spray helium outside.",
+   "waits_for": [
+    "vac_close",
+    "turret",
+    "coldhead",
+    "feet"
+   ],
+   "hours": 120,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": false,
+   "line": "magnet",
+   "where_tool": "Turbo pump, leak detector",
+   "check": "Below 1e-4 mbar and still falling; leak rate below 1e-9 mbar l/s; rate-of-rise test",
+   "parts": [],
+   "insertion": [],
+   "start_h": 903,
+   "finish_h": 1023,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 142.0,
+   "one_shift_critical": true
+  },
+  {
+   "id": "cooldown",
+   "name": "Cool it to 4.2 K",
+   "desc": "Liquid nitrogen first, blown out completely, then liquid helium: about 2055 litres stay inside. The cold head alone would need months for 4.6 tonnes.",
+   "waits_for": [
+    "vac_test"
+   ],
+   "hours": 192,
+   "duration_source": "published for the alternative, assumed for this one: https://www.osti.gov/servlets/purl/925747 p.45 gives about 0.6 h per kg on an RDK-415D cold head alone, which is over 100 days for this cold mass. With nitrogen and helium we allow 5 days to 80 K and 3 days to 4.2 K",
+   "class": "assumed",
+   "attended": false,
+   "line": "magnet",
+   "where_tool": "Nitrogen tanker, helium dewars, temperature logger",
+   "check": "No two parts of the cold mass more than 50 K apart above 100 K; shield below 60 K; level steady",
+   "parts": [],
+   "insertion": [],
+   "start_h": 1023,
+   "finish_h": 1215,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 147.0,
+   "one_shift_critical": true
+  },
+  {
+   "id": "ramp",
+   "name": "Ramp to 1.5 T and train",
+   "desc": "Feed in 382 A, let the switch go cold, pull the leads. If a coil quenches, recool and go again.",
+   "waits_for": [
+    "cooldown"
+   ],
+   "hours": 80,
+   "duration_source": "computed ramp: 46.2 H x 382 A at 5 V = 1.0 h; Iseult takes 5 h (https://link.springer.com/article/10.1007/s10334-023-01063-5). The rest is assumed: two training quenches at 24 h each to recool, 24 h drift watch",
+   "class": "assumed",
+   "attended": false,
+   "line": "magnet",
+   "where_tool": "500 A supply, pull-out leads, Hall probe, quench recorder",
+   "check": "Reaches 103 percent of working current; drift below 0.1 ppm per hour over the last day",
+   "parts": [],
+   "insertion": [],
+   "start_h": 1215,
+   "finish_h": 1295,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 155.0,
+   "one_shift_critical": true
+  },
+  {
+   "id": "bare_map",
+   "name": "Map the field at full strength",
+   "desc": "A rig of 24 probes turns through the 45 cm sphere. Its harmonics give the first shim plan.",
+   "waits_for": [
+    "ramp"
+   ],
+   "hours": 12,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "magnet",
+   "where_tool": "NMR field camera",
+   "check": "Raw field error in the range the shim trays can fix",
+   "parts": [],
+   "insertion": [],
+   "start_h": 1295,
+   "finish_h": 1307,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 158.4,
+   "one_shift_critical": true
+  },
+  {
+   "id": "ramp_down",
+   "name": "Take the field off",
+   "desc": "Leads back in, current out, magnet stays cold.",
+   "waits_for": [
+    "bare_map"
+   ],
+   "hours": 6,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "magnet",
+   "where_tool": "Power supply",
+   "check": "Field below 0.5 mT before steel tools come near",
+   "parts": [],
+   "insertion": [],
+   "start_h": 1307,
+   "finish_h": 1313,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 160.5,
+   "one_shift_critical": true
+  },
+  {
+   "id": "grad_copper",
+   "name": "Cut the gradient copper",
+   "desc": "Waterjet each fingerprint pattern from 4 mm plate, roll it to its radius, wind the Z conductor.",
+   "waits_for": [],
+   "hours": 80,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "gradient",
+   "where_tool": "Waterjet, three-roll bender",
+   "check": "Track width and resistance of each quadrant",
+   "parts": [],
+   "insertion": [],
+   "start_h": 0,
+   "finish_h": 80,
+   "slack_h": 913,
+   "critical": false,
+   "one_shift_start_day": 0.0,
+   "one_shift_critical": false
+  },
+  {
+   "id": "grad_wind",
+   "name": "Stack the gradient coil",
+   "desc": "From the inside out: X, Y, Z primaries, cooling tubes, shim slots, more cooling, then Z, Y, X shield layers. Glass cloth between.",
+   "waits_for": [
+    "grad_copper"
+   ],
+   "hours": 160,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "gradient",
+   "where_tool": "Layup mandrel, brazing set, glass tape winder",
+   "check": "Layer positions within 0.5 mm; 5 kV between layers; water flow in every tube",
+   "parts": [
+    "grad_X",
+    "grad_Y",
+    "grad_Z",
+    "grad_leads",
+    "grad_cool"
+   ],
+   "insertion": [
+    {
+     "part": "grad_X",
+     "direction": "radially (quadrants), or wound",
+     "clearance_mm": 0.5
+    },
+    {
+     "part": "grad_Y",
+     "direction": "radially (quadrants), or wound",
+     "clearance_mm": 0.5
+    },
+    {
+     "part": "grad_Z",
+     "direction": "radially (quadrants), or wound",
+     "clearance_mm": 0.5
+    },
+    {
+     "part": "grad_leads",
+     "direction": "with the stack",
+     "clearance_mm": 8
+    },
+    {
+     "part": "grad_cool",
+     "direction": "wound",
+     "clearance_mm": 0
+    }
+   ],
+   "start_h": 80,
+   "finish_h": 240,
+   "slack_h": 913,
+   "critical": false,
+   "one_shift_start_day": 14.0,
+   "one_shift_critical": false
+  },
+  {
+   "id": "grad_vpi",
+   "name": "Fill the gradient coil with epoxy",
+   "desc": "Steel mould, vacuum, filled epoxy, slow cure.",
+   "waits_for": [
+    "grad_wind"
+   ],
+   "hours": 120,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": false,
+   "line": "gradient",
+   "where_tool": "Mould, vacuum pump, oven",
+   "check": "Partial discharge test at working voltage; weight against drawing",
+   "parts": [
+    "grad_body"
+   ],
+   "insertion": [
+    {
+     "part": "grad_body",
+     "direction": "along z from the patient end into the warm bore",
+     "clearance_mm": 11.0
+    }
+   ],
+   "start_h": 240,
+   "finish_h": 360,
+   "slack_h": 913,
+   "critical": false,
+   "one_shift_start_day": 42.0,
+   "one_shift_critical": false
+  },
+  {
+   "id": "grad_test",
+   "name": "Test the gradient coil on the bench",
+   "desc": "Resistance, inductance, water, field shape at low current.",
+   "waits_for": [
+    "grad_vpi"
+   ],
+   "hours": 40,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "gradient",
+   "where_tool": "Field scanner, water rig",
+   "check": "Efficiency and linearity against analysis/gradient",
+   "parts": [],
+   "insertion": [],
+   "start_h": 360,
+   "finish_h": 400,
+   "slack_h": 913,
+   "critical": false,
+   "one_shift_start_day": 47.0,
+   "one_shift_critical": false
+  },
+  {
+   "id": "grad_in",
+   "name": "Slide the gradient coil into the bore",
+   "desc": "On a cantilever beam from the patient end, then draw up eight wedges.",
+   "waits_for": [
+    "ramp_down",
+    "grad_test"
+   ],
+   "hours": 16,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "final",
+   "where_tool": "Cantilever insertion beam",
+   "check": "Coaxial with the magnet within 0.5 mm; not touching the bore tube",
+   "parts": [
+    "grad_mounts"
+   ],
+   "insertion": [
+    {
+     "part": "grad_mounts",
+     "direction": "along z",
+     "clearance_mm": 0.5
+    }
+   ],
+   "start_h": 1313,
+   "finish_h": 1329,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 161.5,
+   "one_shift_critical": true
+  },
+  {
+   "id": "rf_shield",
+   "name": "Make the RF shield",
+   "desc": "Etch slotted copper foil and bond it to its tube.",
+   "waits_for": [],
+   "hours": 40,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "rf",
+   "where_tool": "Etch line, vacuum bag",
+   "check": "No slot shorted",
+   "parts": [
+    "rf_shield",
+    "rf_spacers"
+   ],
+   "insertion": [
+    {
+     "part": "rf_shield",
+     "direction": "along z",
+     "clearance_mm": 4.5
+    },
+    {
+     "part": "rf_spacers",
+     "direction": "along z with the shield",
+     "clearance_mm": 0
+    }
+   ],
+   "start_h": 0,
+   "finish_h": 40,
+   "slack_h": 1337,
+   "critical": false,
+   "one_shift_start_day": 0.0,
+   "one_shift_critical": false
+  },
+  {
+   "id": "rf_coil",
+   "name": "Build and tune the birdcage",
+   "desc": "Copper strips and capacitors on the outside of the patient tube, tuned inside a dummy shield.",
+   "waits_for": [],
+   "hours": 60,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "rf",
+   "where_tool": "Bench, network analyser",
+   "check": "63.87 MHz with the shield on; two modes more than 20 dB apart",
+   "parts": [
+    "bore_liner",
+    "bc_rungs",
+    "bc_rings",
+    "bc_caps"
+   ],
+   "insertion": [
+    {
+     "part": "bore_liner",
+     "direction": "along z",
+     "clearance_mm": 20.0
+    },
+    {
+     "part": "bc_rungs",
+     "direction": "radially on the bench",
+     "clearance_mm": 20
+    },
+    {
+     "part": "bc_rings",
+     "direction": "radially on the bench",
+     "clearance_mm": 20
+    },
+    {
+     "part": "bc_caps",
+     "direction": "radially on the bench",
+     "clearance_mm": 9
+    }
+   ],
+   "start_h": 0,
+   "finish_h": 60,
+   "slack_h": 1317,
+   "critical": false,
+   "one_shift_start_day": 0.0,
+   "one_shift_critical": false
+  },
+  {
+   "id": "shim",
+   "name": "Shim with steel",
+   "desc": "Ramp up, map, ramp the magnet down, change the trays, ramp up, map again. Usually two or three rounds. Never move a tray with the field on: pulled halfway out, a full one is at its breaking point and tears back in (analysis/structure/shim_tray.json).",
+   "waits_for": [
+    "grad_in"
+   ],
+   "hours": 48,
+   "duration_source": "assumed: three rounds of 16 h. Iseult carries 30 kg of shim iron (https://link.springer.com/article/10.1007/s10334-023-01063-5)",
+   "class": "assumed",
+   "attended": true,
+   "line": "final",
+   "where_tool": "Field camera, shim solver, tray puller",
+   "check": "Peak to peak over 45 cm on target; see tolerances/",
+   "parts": [
+    "shim_trays",
+    "shim_iron"
+   ],
+   "insertion": [
+    {
+     "part": "shim_trays",
+     "direction": "along z from the service end",
+     "clearance_mm": 1.0
+    },
+    {
+     "part": "shim_iron",
+     "direction": "into the tray",
+     "clearance_mm": 0.5
+    }
+   ],
+   "start_h": 1329,
+   "finish_h": 1377,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 164.3,
+   "one_shift_critical": true
+  },
+  {
+   "id": "rf_in",
+   "name": "Slide in the RF coil",
+   "desc": "Shield tube, then the patient tube with the birdcage on it, from the patient end.",
+   "waits_for": [
+    "shim",
+    "rf_shield",
+    "rf_coil"
+   ],
+   "hours": 12,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "final",
+   "where_tool": "Two people, slide rails",
+   "check": "Tuning has not moved; no loose metal",
+   "parts": [],
+   "insertion": [],
+   "start_h": 1377,
+   "finish_h": 1389,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 172.7,
+   "one_shift_critical": true
+  },
+  {
+   "id": "table_make",
+   "name": "Make the table and covers",
+   "desc": "Moulded skins, welded pedestal, drive.",
+   "waits_for": [],
+   "hours": 100,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "patient",
+   "where_tool": "Presses, resin transfer moulds",
+   "check": "2.5 times working load on the tabletop",
+   "parts": [],
+   "insertion": [],
+   "start_h": 0,
+   "finish_h": 100,
+   "slack_h": 1289,
+   "critical": false,
+   "one_shift_start_day": 0.0,
+   "one_shift_critical": false
+  },
+  {
+   "id": "table",
+   "name": "Fit the bridge and table",
+   "desc": "Bridge through the finished bore onto its end brackets, table docked in front.",
+   "waits_for": [
+    "covers"
+   ],
+   "hours": 12,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "final",
+   "where_tool": "Hand tools, non-magnetic",
+   "check": "Tabletop level with the bridge; full travel; no rattle with the gradients running",
+   "parts": [
+    "bridge",
+    "bridge_brackets",
+    "tabletop",
+    "pedestal"
+   ],
+   "insertion": [
+    {
+     "part": "bridge",
+     "direction": "along z",
+     "clearance_mm": 5
+    },
+    {
+     "part": "bridge_brackets",
+     "direction": "axially, before the covers, whose two halves close round them",
+     "clearance_mm": 3
+    },
+    {
+     "part": "tabletop",
+     "direction": "along z",
+     "clearance_mm": 2
+    },
+    {
+     "part": "pedestal",
+     "direction": "wheeled in from the front",
+     "clearance_mm": 30
+    }
+   ],
+   "start_h": 1397,
+   "finish_h": 1409,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 176.2,
+   "one_shift_critical": true
+  },
+  {
+   "id": "covers",
+   "name": "Close the covers",
+   "desc": "Front, rear, then sides. This has to come before the table: with the bridge through the bore, neither end cover can pass.",
+   "waits_for": [
+    "rf_in",
+    "table_make"
+   ],
+   "hours": 8,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "final",
+   "where_tool": "By hand",
+   "check": "Gap to the bore tube even all round",
+   "parts": [
+    "bore_rings",
+    "cover_front",
+    "cover_rear",
+    "cover_studs",
+    "cover_barrel"
+   ],
+   "insertion": [
+    {
+     "part": "bore_rings",
+     "direction": "axially over the end of the bore tube",
+     "clearance_mm": 0
+    },
+    {
+     "part": "cover_front",
+     "direction": "axially",
+     "clearance_mm": 10
+    },
+    {
+     "part": "cover_rear",
+     "direction": "axially",
+     "clearance_mm": 10
+    },
+    {
+     "part": "cover_studs",
+     "direction": "axially",
+     "clearance_mm": 5
+    },
+    {
+     "part": "cover_barrel",
+     "direction": "hood from above, sides sideways",
+     "clearance_mm": 4
+    }
+   ],
+   "start_h": 1389,
+   "finish_h": 1397,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 174.8,
+   "one_shift_critical": true
+  },
+  {
+   "id": "accept",
+   "name": "Take the first pictures",
+   "desc": "Phantom scans: signal, uniformity, straightness of the picture, eddy currents, noise, stray field.",
+   "waits_for": [
+    "table"
+   ],
+   "hours": 60,
+   "duration_source": "assumed: engineering estimate, no factory log found in the open; a manufacturer routing sheet would settle it",
+   "class": "assumed",
+   "attended": true,
+   "line": "final",
+   "where_tool": "Phantoms, sound meter, gaussmeter",
+   "check": "Everything against the numbers in analysis/. Teaching design: no patient is ever scanned",
+   "parts": [],
+   "insertion": [],
+   "start_h": 1409,
+   "finish_h": 1469,
+   "slack_h": 0,
+   "critical": true,
+   "one_shift_start_day": 178.3,
+   "one_shift_critical": true
+  }
+ ],
+ "critical_path": [
+  "former_main",
+  "wind_main",
+  "impreg",
+  "tie",
+  "wind_s0",
+  "s1_fit",
+  "joints",
+  "warm_map",
+  "he_close",
+  "he_test",
+  "mli_he",
+  "shield",
+  "mli_shield",
+  "pin_straps",
+  "vac_shell",
+  "suspend",
+  "turret",
+  "vent",
+  "coldhead",
+  "vac_test",
+  "cooldown",
+  "ramp",
+  "bare_map",
+  "ramp_down",
+  "grad_in",
+  "shim",
+  "rf_in",
+  "covers",
+  "table",
+  "accept"
+ ],
+ "totals": {
+  "critical_path_h": 1469,
+  "days_round_the_clock": 61.2,
+  "days_one_shift": 189,
+  "sum_of_all_steps_h": 2723,
+  "parallel_gain": 1.85,
+  "computed_by": "cad/critical_path.py"
+ }
+}

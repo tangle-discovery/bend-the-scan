@@ -1,0 +1,51 @@
+{
+ "cls": "computed (nerve_1892.py)",
+ "what_was_felt": "light seen, most likely made in the retina; not nerve twitching, and no test of the scanner limit",
+ "rows": [
+  {
+   "who": "Peterson and Kennelly 1892",
+   "hz": 140,
+   "B_peak_mT": 15.7,
+   "dBdt_peak_T_s": 13.8,
+   "E_eye_V_m": 0.55,
+   "felt": "no effect whatever"
+  },
+  {
+   "who": "Thompson 1910",
+   "hz": 50,
+   "B_peak_mT": 33.5,
+   "dBdt_peak_T_s": 10.5,
+   "E_eye_V_m": 0.42,
+   "felt": "faint flicker, every person tried"
+  },
+  {
+   "who": "Dunlap 1911, 60 Hz, 200 A",
+   "hz": 60,
+   "B_peak_mT": 29.9,
+   "dBdt_peak_T_s": 11.3,
+   "E_eye_V_m": 0.45,
+   "felt": "some saw it, some did not"
+  },
+  {
+   "who": "Dunlap 1911, 60 Hz, 440 A",
+   "hz": 60,
+   "B_peak_mT": 65.7,
+   "dBdt_peak_T_s": 24.8,
+   "E_eye_V_m": 0.99,
+   "felt": "seen by those who had missed it"
+  },
+  {
+   "who": "Dunlap 1911, 25 Hz, 480 A",
+   "hz": 25,
+   "B_peak_mT": 71.7,
+   "dBdt_peak_T_s": 11.3,
+   "E_eye_V_m": 0.45,
+   "felt": "intensely disagreeable"
+  }
+ ],
+ "thompson_gauss_rms": {
+  "printed": 1000,
+  "from_his_coil": 237,
+  "endless_coil": 356
+ }
+}

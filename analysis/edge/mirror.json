@@ -1,0 +1,9 @@
+{
+ "cls": "computed (mirror.py)",
+ "reason": "the sign of the gradients against the main field; the sense in which the spins turn does not matter by itself",
+ "field_reversed_vs_slice_at_minus_z_turned_both_ways": 9.75e-15,
+ "field_and_gradients_reversed_vs_right_picture": 0.0,
+ "swapped_leads_vs_mirrored_picture": 0.00243,
+ "total_signal_ratio_swapped": 1.0,
+ "likeness_of_head_to_its_own_mirror_image": 0.961
+}

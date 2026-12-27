@@ -1,0 +1,50 @@
+{
+ "susceptibility": {
+  "brain_ppm_p1_p50_p99": [
+   -0.6962011790771309,
+   -1.8947806286936004e-08,
+   0.3331911292055641
+  ],
+  "max_ppm": 0.6395857930183411,
+  "min_ppm": -0.8912150263786316
+ },
+ "rf_eta": 0.1996,
+ "noise_T2w": {
+  "M0_A_per_m": 0.004665351221727018,
+  "snr_per_sample": 0.09858006332217036,
+  "snr_water_voxel_full_signal": 25.23649621047561,
+  "eta_uT_per_sqrtW": 0.1996,
+  "noise_figure_dB": 1.0,
+  "cls": "computed from rf eta; noise figure and 310 K assumed; one average, body coil receives"
+ },
+ "T2w axial: perfect": {
+  "spins": 3721483,
+  "nrmse_vs_perfect": 0.0,
+  "nrmse_corrected": 3.706000256322514e-15
+ },
+ "T2w axial: as designed": {
+  "spins": 3721483,
+  "nrmse_vs_perfect": 0.08213222538514672,
+  "nrmse_corrected": 0.08083884811418167
+ },
+ "T2w axial: as built, unshimmed": {
+  "spins": 3288095,
+  "nrmse_vs_perfect": 0.460736190853817,
+  "nrmse_corrected": 0.3046005687368266
+ },
+ "T2w axial: as built, linear shim": {
+  "spins": 3458793,
+  "nrmse_vs_perfect": 0.2868023589549216,
+  "nrmse_corrected": 0.13027483360807898
+ },
+ "T2w axial: iron + linear shim": {
+  "spins": 3721483,
+  "nrmse_vs_perfect": 0.08303532285350795,
+  "nrmse_corrected": 0.08096597979748076
+ },
+ "T2w axial: M3 1 mm along bore, linear shim": {
+  "spins": 3721483,
+  "nrmse_vs_perfect": 0.38091580005724335,
+  "nrmse_corrected": 0.14567692157919201
+ }
+}

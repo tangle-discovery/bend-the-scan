@@ -1,0 +1,106 @@
+{
+ "fid": {
+  "what": "free decay 37 Hz off resonance, T2 70 ms, against exp(-t/T2 - 2 pi i f t)",
+  "max_error": 5.49e-15,
+  "tol": 1e-09,
+  "unit": "",
+  "ok": true
+ },
+ "inversion_recovery": {
+  "what": "Mz after a 180, T1 833 ms, against 1-2exp(-TI/T1)",
+  "max_error": 8.1e-15,
+  "tol": 1e-06,
+  "unit": "",
+  "ok": true
+ },
+ "spin_echo": {
+  "what": "echo of 4001 spins over +-500 Hz at TE 80 ms, T2 80 ms, against exp(-1); just before the 180 the sum was 1.5e-04",
+  "max_error": 2.22e-16,
+  "tol": 1e-05,
+  "unit": "",
+  "ok": true
+ },
+ "slice_profile_small_tip": {
+  "what": "5 degree sinc: |Mxy|/sin(5 deg) against the Fourier transform of the pulse",
+  "max_error": 0.00127,
+  "tol": 0.004,
+  "unit": "",
+  "ok": true
+ },
+ "slice_profile_90_vs_ODE": {
+  "what": "90 degree sinc at six offsets: this code (256 rotations) against scipy RK45 on dM/dt = gamma M x B",
+  "max_error": 5.76e-05,
+  "tol": 0.002,
+  "unit": "",
+  "ok": true
+ },
+ "slice_width": {
+  "what": "FWHM of the simulated slice, nominal 5 mm",
+  "excitation_mm": 5.47,
+  "spin_echo_mm": 4.13,
+  "ok": true
+ },
+ "ernst_angle": {
+  "what": "best flip angle after 120 repetitions, TR 50 ms T1 500 ms, against acos(exp(-TR/T1)) = 25.20 deg",
+  "max_error": 0.00797,
+  "tol": 0.1,
+  "unit": "deg",
+  "ok": true
+ },
+ "spoiled_gre_signal": {
+  "what": "same run, signal against sin a (1-E1)/(1-cos a E1)",
+  "max_error": 2.56e-08,
+  "tol": 0.0001,
+  "unit": "",
+  "ok": true
+ },
+ "point_spread_width": {
+  "what": "FWHM of one spin, 1 mm pixel, against 1.2067 pixel of |sinc|",
+  "max_error": 2.4e-05,
+  "tol": 0.01,
+  "unit": "mm",
+  "ok": true
+ },
+ "point_position": {
+  "what": "where it lands",
+  "max_error": 0.00313,
+  "tol": 0.02,
+  "unit": "mm",
+  "ok": true
+ },
+ "shepp_logan_kspace": {
+  "what": "ten ellipses: summed 0.125 mm spins against the closed-form Bessel k-space, relative rms (edge staircase; falls with spin size)",
+  "max_error": 0.00359,
+  "tol": 0.005,
+  "unit": "",
+  "ok": true,
+  "by_spin_size": {
+   "1 mm": 0.0804,
+   "0.5 mm": 0.0284,
+   "0.25 mm": 0.00975,
+   "0.125 mm": 0.00359
+  }
+ },
+ "nufft_vs_direct": {
+  "what": "fast sum against the plain signal equation, relative rms",
+  "max_error": 6.02e-07,
+  "tol": 1e-05,
+  "unit": "",
+  "ok": true
+ },
+ "whole_sequence_one_shot": {
+  "what": "16x16 spin echo of 21 600 spins (24 columns through a real bent slice, computed gradients, as-built field): fast engine against brute-force Bloch through every RF, crusher and phase-encode sample, both starting each repetition from the same Mz; relative rms of k-space",
+  "max_error": 0.00409,
+  "tol": 0.02,
+  "ok": true
+ },
+ "whole_sequence": {
+  "what": "same, brute force carrying Mz through 9 dummy repetitions (phase encoding already stepping) and 16 lines (TR 500 ms) with nothing reset: relative rms of k-space",
+  "max_error": 0.0019,
+  "without_stored_magnetisation": 0.0858,
+  "tol": 0.02,
+  "ok": true,
+  "history": "was 0.48, then 0.20 (TR 200 ms, and the 180 widened in between): (a) the brute-force run let 0.06 ms of the ADC-side gradient plateau fall between two time steps (test bug); (b) the edges of the 180 store crushed magnetisation as Mz and return it next repetition (engine left it out). (a) fixed in verify.py, (b) added to the engine: mri.echo_all_paths"
+ },
+ "seconds": 46.4
+}

@@ -1,0 +1,635 @@
+{
+ "class": "computed from the discrete copper paths in patterns.json by analyse.py unless a key says assumed",
+ "assumed": {
+  "plate_mm": 4.0,
+  "kerf_mm": 1.2,
+  "max_strip_mm": 8.0,
+  "z_conductor": "7x7 mm hollow copper, 4 mm bore",
+  "amp_V": 2000.0,
+  "rms_fraction": 0.3,
+  "ac_loss": "power uses DC resistance; Rac_over_Rdc_1kHz_own_field is the strip eddy estimate w^3 t (omega B)^2/24 rho in the coil own field"
+ },
+ "X": {
+  "eta_uT_m_A": 63.017,
+  "G_max_mT_m": 39.997,
+  "I_nom_A": 634.7,
+  "nonlinearity_45cm_sphere_max_pct": 6.5771,
+  "nonlinearity_rms_pct": 2.3051,
+  "nonlinearity_45cm_inplane_or_axis_max_pct": 1.2153,
+  "gradient_nonuniformity_max_pct": {
+   "45cm": 29.64,
+   "40cm": 18.83,
+   "30cm": 6.14,
+   "20cm": 1.41
+  },
+  "turns": {
+   "primary": 112,
+   "shield": 48
+  },
+  "copper_length_m": 280.36,
+  "copper_mass_kg": 79.701,
+  "narrowest_strip_mm": 6.494,
+  "L_uH": 664.18,
+  "R20_mOhm": 152.13,
+  "Rhot_mOhm": 176.04,
+  "T_hot_C": 60.0,
+  "Rac_over_Rdc_1kHz_own_field": 1.3227,
+  "slew_T_m_s_at_2kV": 179.16,
+  "slew_zero_current": 189.76,
+  "rise_time_us": 223.25,
+  "stored_energy_J": 133.78,
+  "I_rms_A": 190.41,
+  "power_rms_W": 6382.7,
+  "net_force_N": [
+   -21.461,
+   -0.08525,
+   -0.0054153
+  ],
+  "net_torque_Nm": [
+   -0.090338,
+   -0.31292,
+   -0.001043
+  ],
+  "peak_line_force_N_per_m": 1385.5,
+  "sum_of_abs_force_N": 235640.0,
+  "force_1mm_axial_offset_N": [
+   -22.11,
+   0.030558,
+   -0.018283
+  ],
+  "force_1mm_radial_offset_N": [
+   -22.206,
+   0.036679,
+   -0.014257
+  ],
+  "torque_1mrad_tilt_Nm": [
+   -0.058971,
+   -0.70883,
+   -0.0016679
+  ],
+  "torque_1mm_axial_offset_Nm": [
+   -0.061923,
+   -0.94173,
+   -0.0016456
+  ],
+  "leak_Br_peak_warm_bore_uT_at_Gmax": 2002.1,
+  "leak_Br_peak_cold_shield_uT_at_Gmax": 1206.9,
+  "leak_unshielded_uT": 20142.0,
+  "shielding_factor": 16.689,
+  "eddy_gradient_pct_of_G_cold_shield": -1.9221,
+  "eddy_gradient_pct_unshielded": -27.768,
+  "eddy_gradient_pct_of_G_warm_bore": -2.2117,
+  "eddy_K2_A2_at_Gmax_cold_shield": 1685400.0
+ },
+ "Y": {
+  "eta_uT_m_A": 62.943,
+  "G_max_mT_m": 40.001,
+  "I_nom_A": 635.5,
+  "nonlinearity_45cm_sphere_max_pct": 6.8177,
+  "nonlinearity_rms_pct": 2.3991,
+  "nonlinearity_45cm_inplane_or_axis_max_pct": 0.97949,
+  "gradient_nonuniformity_max_pct": {
+   "45cm": 30.33,
+   "40cm": 19.44,
+   "30cm": 6.47,
+   "20cm": 1.52
+  },
+  "turns": {
+   "primary": 120,
+   "shield": 52
+  },
+  "copper_length_m": 298.3,
+  "copper_mass_kg": 84.185,
+  "narrowest_strip_mm": 6.1473,
+  "L_uH": 732.81,
+  "R20_mOhm": 163.24,
+  "Rhot_mOhm": 188.9,
+  "T_hot_C": 60.0,
+  "Rac_over_Rdc_1kHz_own_field": 1.3515,
+  "slew_T_m_s_at_2kV": 161.48,
+  "slew_zero_current": 171.79,
+  "rise_time_us": 247.72,
+  "stored_energy_J": 147.98,
+  "I_rms_A": 190.65,
+  "power_rms_W": 6866.0,
+  "net_force_N": [
+   0.039827,
+   -48.073,
+   0.0033152
+  ],
+  "net_torque_Nm": [
+   0.23805,
+   0.0087999,
+   -0.00038705
+  ],
+  "peak_line_force_N_per_m": 1431.7,
+  "sum_of_abs_force_N": 252620.0,
+  "force_1mm_axial_offset_N": [
+   -0.013375,
+   -48.504,
+   0.0076317
+  ],
+  "force_1mm_radial_offset_N": [
+   -0.0172,
+   -48.578,
+   0.012543
+  ],
+  "torque_1mrad_tilt_Nm": [
+   0.43466,
+   0.007949,
+   0.00016921
+  ],
+  "torque_1mm_axial_offset_Nm": [
+   1.8046,
+   0.0069622,
+   -1.8827e-05
+  ],
+  "leak_Br_peak_warm_bore_uT_at_Gmax": 2022.2,
+  "leak_Br_peak_cold_shield_uT_at_Gmax": 1167.8,
+  "leak_unshielded_uT": 22400.0,
+  "shielding_factor": 19.181,
+  "eddy_gradient_pct_of_G_cold_shield": -1.8409,
+  "eddy_gradient_pct_unshielded": -29.891,
+  "eddy_gradient_pct_of_G_warm_bore": -1.9394,
+  "eddy_K2_A2_at_Gmax_cold_shield": 1723500.0
+ },
+ "Z": {
+  "eta_uT_m_A": 61.909,
+  "G_max_mT_m": 39.999,
+  "I_nom_A": 646.1,
+  "nonlinearity_45cm_sphere_max_pct": 3.6566,
+  "nonlinearity_rms_pct": 2.0494,
+  "nonlinearity_45cm_inplane_or_axis_max_pct": 3.6566,
+  "gradient_nonuniformity_max_pct": {
+   "45cm": 19.5,
+   "40cm": 12.19,
+   "30cm": 3.41,
+   "20cm": 0.66
+  },
+  "turns": {
+   "primary": 54,
+   "shield": 32
+  },
+  "copper_length_m": 208.64,
+  "copper_mass_kg": 68.11,
+  "narrowest_strip_mm": 7.0,
+  "L_uH": 447.13,
+  "R20_mOhm": 98.498,
+  "Rhot_mOhm": 113.98,
+  "T_hot_C": 60.0,
+  "Rac_over_Rdc_1kHz_own_field": 1.2823,
+  "slew_T_m_s_at_2kV": 266.72,
+  "slew_zero_current": 276.92,
+  "rise_time_us": 149.97,
+  "stored_energy_J": 93.326,
+  "I_rms_A": 193.83,
+  "power_rms_W": 4282.3,
+  "net_force_N": [
+   1.4211e-14,
+   1.7343e-12,
+   0.3011
+  ],
+  "net_torque_Nm": [
+   7.6383e-14,
+   2.4869e-14,
+   0.0
+  ],
+  "peak_line_force_N_per_m": 1497.5,
+  "sum_of_abs_force_N": 204340.0,
+  "force_1mm_axial_offset_N": [
+   1.8119e-13,
+   5.0415e-13,
+   1.3191
+  ],
+  "force_1mm_radial_offset_N": [
+   -1.5987e-13,
+   -1.9895e-13,
+   1.3995
+  ],
+  "torque_1mrad_tilt_Nm": [
+   3.8758e-13,
+   -6.6791e-13,
+   1.1102e-16
+  ],
+  "torque_1mm_axial_offset_Nm": [
+   -1.5543e-15,
+   -6.7502e-14,
+   0.0
+  ],
+  "leak_Br_peak_warm_bore_uT_at_Gmax": 3370.6,
+  "leak_Br_peak_cold_shield_uT_at_Gmax": 871.4,
+  "leak_unshielded_uT": 9797.3,
+  "shielding_factor": 11.243,
+  "eddy_gradient_pct_of_G_cold_shield": -1.0121,
+  "eddy_gradient_pct_unshielded": -35.355,
+  "eddy_gradient_pct_of_G_warm_bore": -1.1961,
+  "eddy_K2_A2_at_Gmax_cold_shield": 1739800.0
+ },
+ "cooling": {
+  "power_total_W": 17531.0,
+  "flow_l_min": 40,
+  "water_rise_K": 6.3418,
+  "z_circuits": 8,
+  "z_speed_m_s": 2.0,
+  "z_flow_l_min": 12.064,
+  "z_reynolds": 12209.0,
+  "z_pressure_drop_bar": 3.8936,
+  "z_film_dT_K": 0.13531,
+  "heat_flux_xy_primary_W_m2": 3569.0,
+  "epoxy_dT_X_to_water_K": 30.903,
+  "k_epoxy_W_mK": 0.8,
+  "note": "assumed: 40 l/min total, 8 parallel Z circuits, alumina-filled epoxy 0.8 W/mK, one-dimensional conduction outward through 3 mm gaps to the Z layer"
+ },
+ "hand": {
+  "Z_ring_sum_uT_m_A": 61.901,
+  "Z_maxwell_pair_same_turns_uT_m_A": 168.83,
+  "Z_primary_alone_uT_m_A": 129.03,
+  "Z_shield_robs_pct": 52.026,
+  "X_sheet_integral_uT_m_A": 62.987,
+  "X_primary_alone_uT_m_A": 118.3,
+  "X_golay_same_turns_uT_m_A": 235.07,
+  "Y_sheet_integral_uT_m_A": 63.011,
+  "Y_primary_alone_uT_m_A": 118.62,
+  "Y_golay_same_turns_uT_m_A": 234.62
+ },
+ "link_error_X_pct_of_G_R": 0.059189,
+ "segment_convergence_X": [
+  {
+   "chord_tol_mm": 1.2,
+   "segments": 8567,
+   "eta_uT_m_A": 62.9995,
+   "nonlinearity_45cm_pct": 6.568
+  },
+  {
+   "chord_tol_mm": 0.3,
+   "segments": 17267,
+   "eta_uT_m_A": 63.0167,
+   "nonlinearity_45cm_pct": 6.577
+  },
+  {
+   "chord_tol_mm": 0.05,
+   "segments": 42430,
+   "eta_uT_m_A": 63.0198,
+   "nonlinearity_45cm_pct": 6.58
+  }
+ ],
+ "second_method_fem": {
+  "X": {
+   "eta_uT_m_A": 62.99781501451126,
+   "L_uH": 653.681977045657,
+   "eta_gap_pct": -0.03044414283247532,
+   "L_gap_pct": -1.5805990777112977,
+   "convergence": [
+    {
+     "h_mm": 6.0,
+     "nodes": 23555,
+     "L_uH": 653.9228717958091,
+     "eta_uT_m_A": 62.998518863218635
+    },
+    {
+     "h_mm": 4.0,
+     "nodes": 36788,
+     "L_uH": 653.7941826992918,
+     "eta_uT_m_A": 62.997878753105255
+    },
+    {
+     "h_mm": 2.5,
+     "nodes": 63653,
+     "L_uH": 653.681977045657,
+     "eta_uT_m_A": 62.99781501451126
+    }
+   ]
+  },
+  "Y": {
+   "eta_uT_m_A": 62.9268737629047,
+   "L_uH": 723.0825814805748,
+   "eta_gap_pct": -0.0256203820842682,
+   "L_gap_pct": -1.3274134522488934,
+   "convergence": [
+    {
+     "h_mm": 6.0,
+     "nodes": 23592,
+     "L_uH": 723.3088244489477,
+     "eta_uT_m_A": 62.928809651777854
+    },
+    {
+     "h_mm": 4.0,
+     "nodes": 36892,
+     "L_uH": 723.1465445331024,
+     "eta_uT_m_A": 62.927883240719254
+    },
+    {
+     "h_mm": 2.5,
+     "nodes": 63949,
+     "L_uH": 723.0825814805748,
+     "eta_uT_m_A": 62.9268737629047
+    }
+   ]
+  },
+  "Z": {
+   "eta_uT_m_A": 61.90491673098604,
+   "L_uH": 450.82045638313485,
+   "eta_gap_pct": -0.006595598400815916,
+   "L_gap_pct": 0.8253654156811008,
+   "convergence": [
+    {
+     "h_mm": 6.0,
+     "nodes": 24017,
+     "L_uH": 451.1393232317967,
+     "eta_uT_m_A": 61.903016362906996
+    },
+    {
+     "h_mm": 4.0,
+     "nodes": 37885,
+     "L_uH": 450.9169177864291,
+     "eta_uT_m_A": 61.90392884950803
+    },
+    {
+     "h_mm": 2.5,
+     "nodes": 70953,
+     "L_uH": 450.82045638313485,
+     "eta_uT_m_A": 61.90491673098604
+    }
+   ]
+  }
+ },
+ "nerve_stimulation": {
+  "X": {
+   "dBdt_at_hardware_slew": 78.17,
+   "hardware_slew": 179.2,
+   "0_to_40": {
+    "usable_slew_normal": 54.73,
+    "usable_slew_first_level": 78.02,
+    "over_first_level": 1.496
+   },
+   "minus40_to_40": {
+    "usable_slew_normal": 43.91,
+    "usable_slew_first_level": 57.75,
+    "over_first_level": 2.164
+   }
+  },
+  "Y": {
+   "dBdt_at_hardware_slew": 69.51,
+   "hardware_slew": 161.5,
+   "0_to_40": {
+    "usable_slew_normal": 55.85,
+    "usable_slew_first_level": 79.85,
+    "over_first_level": 1.417
+   },
+   "minus40_to_40": {
+    "usable_slew_normal": 44.63,
+    "usable_slew_first_level": 58.74,
+    "over_first_level": 2.013
+   }
+  },
+  "Z": {
+   "dBdt_at_hardware_slew": 95.57,
+   "hardware_slew": 266.7,
+   "0_to_40": {
+    "usable_slew_normal": 74.65,
+    "usable_slew_first_level": 112.1,
+    "over_first_level": 1.405
+   },
+   "minus40_to_40": {
+    "usable_slew_normal": 55.88,
+    "usable_slew_first_level": 74.53,
+    "over_first_level": 2.172
+   }
+  },
+  "XYZ": {
+   "dBdt_at_hardware_slew": 131.5,
+   "hardware_slew": 161.5,
+   "0_to_40": {
+    "usable_slew_normal": 23.86,
+    "usable_slew_first_level": 31.51,
+    "over_first_level": 2.681
+   },
+   "minus40_to_40": {
+    "usable_slew_normal": 21.54,
+    "usable_slew_first_level": 27.6,
+    "over_first_level": 3.809
+   }
+  }
+ },
+ "acoustic": {
+  "epi_worst_nominal_dBA": 133.5,
+  "epi_median_nominal_dBA": 117.25,
+  "spread_of_material_cases_rms_dB": 7.608684730841023,
+  "model_form_1sigma_dB_assumed": 6.0,
+  "band_2sigma_dB": 19.379585478883012,
+  "published": "1.5 T EPI: 123 dB peak, 115 dB SPL line at 1 kHz (refs/published.json spec_noise_15)",
+  "wall_motion_um_per_40mTm_peak": {
+   "X": 41.1505855811336,
+   "Y": 44.72912821759131,
+   "Z": 40.374009158874244
+  },
+  "sequences_dBA": {
+   "T1w": 92.2,
+   "T2w": 92.0,
+   "GRE": 92.3,
+   "T1w_fast": 93.2,
+   "page": 91.6
+  }
+ },
+ "DSV_m": 0.45,
+ "B0_T": 1.5,
+ "key_note": "45cm in a key name means the imaging sphere of diameter DSV_m",
+ "by_size": {
+  "45cm": {
+   "X": {
+    "local_min_pct": -29.65,
+    "local_max_pct": 25.39,
+    "at_min_m": [
+     0.0,
+     0.0,
+     0.225
+    ],
+    "at_max_m": [
+     0.153,
+     0.0,
+     -0.165
+    ],
+    "diffusion_low_pct": -50.51,
+    "diffusion_high_pct": 57.24,
+    "diffusion_worst_pct": 57.24,
+    "field_error_pct": 6.56,
+    "shift_mm": 14.76
+   },
+   "Y": {
+    "local_min_pct": -30.34,
+    "local_max_pct": 25.66,
+    "at_min_m": [
+     0.0,
+     0.0,
+     0.225
+    ],
+    "at_max_m": [
+     -0.0,
+     -0.153,
+     -0.165
+    ],
+    "diffusion_low_pct": -51.47,
+    "diffusion_high_pct": 57.92,
+    "diffusion_worst_pct": 57.92,
+    "field_error_pct": 6.82,
+    "shift_mm": 15.35
+   },
+   "Z": {
+    "local_min_pct": -19.49,
+    "local_max_pct": 13.87,
+    "at_min_m": [
+     0.0,
+     0.0,
+     -0.225
+    ],
+    "at_max_m": [
+     0.0,
+     0.168,
+     -0.149
+    ],
+    "diffusion_low_pct": -35.19,
+    "diffusion_high_pct": 29.67,
+    "diffusion_worst_pct": 35.19,
+    "field_error_pct": 3.66,
+    "shift_mm": 8.23
+   }
+  },
+  "48cm": {
+   "X": {
+    "local_min_pct": -37.77,
+    "local_max_pct": 35.87,
+    "at_min_m": [
+     0.0,
+     0.0,
+     0.24
+    ],
+    "at_max_m": [
+     0.163,
+     0.0,
+     -0.176
+    ],
+    "diffusion_low_pct": -61.28,
+    "diffusion_high_pct": 84.6,
+    "diffusion_worst_pct": 84.6,
+    "field_error_pct": 8.53,
+    "shift_mm": 20.48
+   },
+   "Y": {
+    "local_min_pct": -38.48,
+    "local_max_pct": 36.37,
+    "at_min_m": [
+     0.0,
+     0.0,
+     0.24
+    ],
+    "at_max_m": [
+     -0.0,
+     -0.172,
+     -0.168
+    ],
+    "diffusion_low_pct": -62.15,
+    "diffusion_high_pct": 85.96,
+    "diffusion_worst_pct": 85.96,
+    "field_error_pct": 8.83,
+    "shift_mm": 21.18
+   },
+   "Z": {
+    "local_min_pct": -24.91,
+    "local_max_pct": 18.55,
+    "at_min_m": [
+     0.0,
+     0.0,
+     0.24
+    ],
+    "at_max_m": [
+     -0.18,
+     0.0,
+     0.159
+    ],
+    "diffusion_low_pct": -43.61,
+    "diffusion_high_pct": 40.55,
+    "diffusion_worst_pct": 43.61,
+    "field_error_pct": 4.81,
+    "shift_mm": 11.55
+   }
+  },
+  "50cm": {
+   "X": {
+    "local_min_pct": -43.88,
+    "local_max_pct": 45.02,
+    "at_min_m": [
+     0.0,
+     0.0,
+     0.25
+    ],
+    "at_max_m": [
+     0.179,
+     0.0,
+     -0.175
+    ],
+    "diffusion_low_pct": -68.51,
+    "diffusion_high_pct": 110.3,
+    "diffusion_worst_pct": 110.3,
+    "field_error_pct": 10.08,
+    "shift_mm": 25.2
+   },
+   "Y": {
+    "local_min_pct": -44.57,
+    "local_max_pct": 45.6,
+    "at_min_m": [
+     0.0,
+     0.0,
+     0.25
+    ],
+    "at_max_m": [
+     -0.0,
+     -0.179,
+     -0.175
+    ],
+    "diffusion_low_pct": -69.28,
+    "diffusion_high_pct": 111.99,
+    "diffusion_worst_pct": 111.99,
+    "field_error_pct": 10.39,
+    "shift_mm": 25.97
+   },
+   "Z": {
+    "local_min_pct": -28.94,
+    "local_max_pct": 22.49,
+    "at_min_m": [
+     0.0,
+     0.0,
+     -0.25
+    ],
+    "at_max_m": [
+     -0.0,
+     -0.195,
+     -0.157
+    ],
+    "diffusion_low_pct": -49.51,
+    "diffusion_high_pct": 50.04,
+    "diffusion_worst_pct": 50.04,
+    "field_error_pct": 5.69,
+    "shift_mm": 14.24
+   }
+  },
+  "mesh_check_X_48cm_double": {
+   "local_min_pct": -37.77,
+   "local_max_pct": 36.11,
+   "at_min_m": [
+    0.0,
+    0.0,
+    0.24
+   ],
+   "at_max_m": [
+    0.167,
+    0.0,
+    -0.173
+   ],
+   "diffusion_low_pct": -61.28,
+   "diffusion_high_pct": 85.26,
+   "diffusion_worst_pct": 85.26,
+   "field_error_pct": 8.55,
+   "shift_mm": 20.52
+  }
+ }
+}

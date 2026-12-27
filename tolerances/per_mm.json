@@ -1,0 +1,166 @@
+{
+ "units": "ppm of 1.5 T peak to peak over the 45 cm sphere per mm (tilt: per mm of run-out at the coil mean radius)",
+ "note": "linear and curved do not add up to the total: their extremes sit at different places. The - coils mirror the + coils.",
+ "coils": {
+  "M1+": {
+   "dz": {
+    "total": 817.5,
+    "linear": 924.6,
+    "curved": 456.0
+   },
+   "dx": {
+    "total": 737.6,
+    "linear": 462.3,
+    "curved": 318.6
+   },
+   "ty": {
+    "total": 679.8,
+    "linear": 370.8,
+    "curved": 478.9
+   },
+   "dr": {
+    "total": 594.3,
+    "linear": 533.0,
+    "curved": 466.9
+   },
+   "dh": {
+    "total": 62.3,
+    "linear": 59.2,
+    "curved": 54.0
+   },
+   "ovc": {
+    "total": 356.9,
+    "linear": 0.0,
+    "curved": 356.9
+   }
+  },
+  "M2+": {
+   "dz": {
+    "total": 453.9,
+    "linear": 183.2,
+    "curved": 486.7
+   },
+   "dx": {
+    "total": 329.7,
+    "linear": 91.6,
+    "curved": 369.3
+   },
+   "ty": {
+    "total": 856.5,
+    "linear": 659.4,
+    "curved": 262.2
+   },
+   "dr": {
+    "total": 709.8,
+    "linear": 827.5,
+    "curved": 289.5
+   },
+   "dh": {
+    "total": 63.2,
+    "linear": 55.1,
+    "curved": 38.5
+   },
+   "ovc": {
+    "total": 171.3,
+    "linear": 0.0,
+    "curved": 171.3
+   }
+  },
+  "M3+": {
+   "dz": {
+    "total": 811.1,
+    "linear": 820.6,
+    "curved": 182.5
+   },
+   "dx": {
+    "total": 481.5,
+    "linear": 410.3,
+    "curved": 136.4
+   },
+   "ty": {
+    "total": 444.0,
+    "linear": 248.6,
+    "curved": 277.9
+   },
+   "dr": {
+    "total": 255.0,
+    "linear": 0.8,
+    "curved": 239.9
+   },
+   "dh": {
+    "total": 26.3,
+    "linear": 30.9,
+    "curved": 8.5
+   },
+   "ovc": {
+    "total": 171.3,
+    "linear": 0.0,
+    "curved": 171.3
+   }
+  },
+  "S1+": {
+   "dz": {
+    "total": 108.3,
+    "linear": 115.1,
+    "curved": 49.1
+   },
+   "dx": {
+    "total": 71.9,
+    "linear": 57.5,
+    "curved": 36.0
+   },
+   "ty": {
+    "total": 183.3,
+    "linear": 160.9,
+    "curved": 45.0
+   },
+   "dr": {
+    "total": 189.8,
+    "linear": 187.5,
+    "curved": 54.6
+   },
+   "dh": {
+    "total": 5.8,
+    "linear": 4.3,
+    "curved": 3.4
+   },
+   "ovc": {
+    "total": 28.2,
+    "linear": 0.0,
+    "curved": 28.2
+   }
+  },
+  "S0": {
+   "dz": {
+    "total": 60.9,
+    "linear": 71.7,
+    "curved": 7.2
+   },
+   "dx": {
+    "total": 40.8,
+    "linear": 35.8,
+    "curved": 6.1
+   },
+   "ty": {
+    "total": 18.3,
+    "linear": 0.0,
+    "curved": 18.3
+   },
+   "dr": {
+    "total": 20.0,
+    "linear": 0.0,
+    "curved": 20.0
+   },
+   "dh": {
+    "total": 0.5,
+    "linear": 0.0,
+    "curved": 0.5
+   },
+   "ovc": {
+    "total": 13.1,
+    "linear": 0.0,
+    "curved": 13.1
+   }
+  }
+ }
+}

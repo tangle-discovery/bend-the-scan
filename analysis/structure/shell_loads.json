@@ -1,0 +1,744 @@
+{
+ "what": "How the two vessels carry the weight between the points where it enters and leaves: helium vessel (wedge keys in, strap lugs out) and vacuum vessel (strap ports in, feet out). -> shell_loads.json\nCalculiX S8R shells, half of the vacuum vessel, a quarter of the helium vessel (mirror planes), real thicknesses, no openings for the turrets. Cases: standing at rest, cold; and 4 g downward in transport.",
+ "cls": "computed, linear shell; the atmosphere is in vessels.json and is not added here",
+ "units": "kN, MPa, mm",
+ "yields_MPa": {
+  "cold_316L_4K": 431,
+  "warm_annealed_plate_minimum": 170,
+  "note": "431 published, 170 from memory of the standard"
+ },
+ "proposed": {
+  "why": "as drawn the wedge keys press on a bare 6 mm shell 184 mm away from the lugs that hold it up",
+  "change": [
+   "the former rests at each end in the bore lip of the end plate: a 12 mm wide land, lip 487.8 mm in radius in the 488.0 mm bore of the former; the web keys stay out",
+   "strap lugs moved outward along the bore, middle at 748 mm instead of 700, onto the thick lip of the end plate",
+   "20 mm strap pins instead of 12, cheeks close to the strap",
+   "8 mm doubler plates under the feet and round the strap ports of the vacuum shell"
+  ],
+  "numbers_mm": {
+   "lug_middle_z": 748.0,
+   "pin_radius_from_axis": 934.0,
+   "seat_z": [
+    755.0,
+    766.7
+   ],
+   "doubler": 8.0
+  }
+ },
+ "cases": {
+  "helium_vessel, proposed, 1 g, coarse": {
+   "strap_upper_kN": 23.45085017187183,
+   "strap_lower_kN": 5.359766873777662,
+   "largest_key_kN": 8.363025,
+   "key_pressure_MPa": 6.788015816155188,
+   "beside_lugs_vonMises_MPa": 42.32941072094082,
+   "at_keys_vonMises_MPa": 1.5179725025064652,
+   "elsewhere_vonMises_MPa": 18.896541828922032,
+   "largest_movement_mm": 0.055401260984024536,
+   "unbalanced_load_N": -0.6491205145789318,
+   "elements": 4698,
+   "factor_cold_431": 10.182045831948697
+  },
+  "vacuum_vessel, proposed, 1 g, coarse": {
+   "weight_on_feet_kN": 75.60567,
+   "per_foot_kN": 18.9014175,
+   "at_strap_ports_vonMises_MPa": 29.251451150835234,
+   "at_feet_vonMises_MPa": 34.17905868942689,
+   "elsewhere_vonMises_MPa": 34.17905868942689,
+   "largest_movement_mm": 0.7570180303445999,
+   "unbalanced_load_N": 1.2982410257321364,
+   "port_z_mm": 638.7554978156801,
+   "elements": 10692,
+   "factor_warm_170": 4.97380578981798
+  },
+  "helium_vessel, proposed, 1 g": {
+   "strap_upper_kN": 23.45085017187183,
+   "strap_lower_kN": 5.359766873777662,
+   "largest_key_kN": 8.363025,
+   "key_pressure_MPa": 6.788015816155188,
+   "beside_lugs_vonMises_MPa": 52.34624044530747,
+   "at_keys_vonMises_MPa": 1.5291063067596051,
+   "elsewhere_vonMises_MPa": 31.874607042186415,
+   "largest_movement_mm": 0.05600779667519514,
+   "unbalanced_load_N": -0.6491205147185446,
+   "elements": 9280,
+   "factor_cold_431": 8.23363810530612
+  },
+  "vacuum_vessel, proposed, 1 g": {
+   "weight_on_feet_kN": 75.60567,
+   "per_foot_kN": 18.9014175,
+   "at_strap_ports_vonMises_MPa": 30.94072216541372,
+   "at_feet_vonMises_MPa": 34.04099371980304,
+   "elsewhere_vonMises_MPa": 34.04099371980304,
+   "largest_movement_mm": 0.7532960246493821,
+   "unbalanced_load_N": 1.2982410310821004,
+   "port_z_mm": 638.7554978156801,
+   "elements": 19800,
+   "factor_warm_170": 4.9939787715745805
+  },
+  "helium_vessel, proposed, 4 g, coarse": {
+   "strap_upper_kN": 83.36433319237668,
+   "strap_lower_kN": 11.0,
+   "largest_key_kN": 33.4521,
+   "key_pressure_MPa": 27.15206326462075,
+   "beside_lugs_vonMises_MPa": 150.42758053966068,
+   "at_keys_vonMises_MPa": 3.2055132448529986,
+   "elsewhere_vonMises_MPa": 67.1914324765829,
+   "largest_movement_mm": 0.19716964940580992,
+   "unbalanced_load_N": -2.5964820576099594,
+   "elements": 4698,
+   "factor_cold_431": 2.8651660716324927
+  },
+  "vacuum_vessel, proposed, 4 g, coarse": {
+   "weight_on_feet_kN": 302.42268,
+   "per_foot_kN": 75.60567,
+   "at_strap_ports_vonMises_MPa": 104.11871046487994,
+   "at_feet_vonMises_MPa": 136.43095446367002,
+   "elsewhere_vonMises_MPa": 136.43095446367002,
+   "largest_movement_mm": 3.004100062072209,
+   "unbalanced_load_N": 5.192964102350107,
+   "port_z_mm": 638.7554978156801,
+   "elements": 10692,
+   "factor_warm_170": 1.2460515333070474
+  },
+  "helium_vessel, proposed, 4 g": {
+   "strap_upper_kN": 83.36433319237668,
+   "strap_lower_kN": 11.0,
+   "largest_key_kN": 33.4521,
+   "key_pressure_MPa": 27.15206326462075,
+   "beside_lugs_vonMises_MPa": 186.1341216373312,
+   "at_keys_vonMises_MPa": 3.2368361917747706,
+   "elsewhere_vonMises_MPa": 113.31494922438434,
+   "largest_movement_mm": 0.19934511187036918,
+   "unbalanced_load_N": -2.596482056676839,
+   "elements": 9280,
+   "factor_cold_431": 2.315534605953508
+  },
+  "vacuum_vessel, proposed, 4 g": {
+   "weight_on_feet_kN": 302.42268,
+   "per_foot_kN": 75.60567,
+   "at_strap_ports_vonMises_MPa": 124.31505170563166,
+   "at_feet_vonMises_MPa": 135.99919311387953,
+   "elsewhere_vonMises_MPa": 135.99919311387953,
+   "largest_movement_mm": 2.9898309253528104,
+   "unbalanced_load_N": 5.192964125958216,
+   "port_z_mm": 638.7554978156801,
+   "elements": 19800,
+   "factor_warm_170": 1.2500074162767256
+  },
+  "helium_vessel, as drawn, 1 g, coarse": {
+   "strap_upper_kN": 24.665541649047086,
+   "strap_lower_kN": 6.574458350952915,
+   "largest_key_kN": 8.363025,
+   "key_pressure_MPa": 6.788015816155188,
+   "beside_lugs_vonMises_MPa": 191.4285724357396,
+   "at_keys_vonMises_MPa": 235.60894664367,
+   "elsewhere_vonMises_MPa": 114.4345112228258,
+   "largest_movement_mm": 0.9188082420418746,
+   "unbalanced_load_N": 0.6835783164841871,
+   "elements": 4930,
+   "factor_cold_431": 1.8293023509494963
+  },
+  "vacuum_vessel, as drawn, 1 g, coarse": {
+   "weight_on_feet_kN": 75.60567,
+   "per_foot_kN": 18.9014175,
+   "at_strap_ports_vonMises_MPa": 68.29396003049904,
+   "at_feet_vonMises_MPa": 74.01233703340748,
+   "elsewhere_vonMises_MPa": 74.01233703340748,
+   "largest_movement_mm": 1.3062592323385278,
+   "unbalanced_load_N": -1.3671566299651081,
+   "port_z_mm": 586.4283087961688,
+   "elements": 10428,
+   "factor_warm_170": 2.296914363388713
+  },
+  "helium_vessel, as drawn, 1 g": {
+   "strap_upper_kN": 24.665541649047086,
+   "strap_lower_kN": 6.574458350952915,
+   "largest_key_kN": 8.363025,
+   "key_pressure_MPa": 6.788015816155188,
+   "beside_lugs_vonMises_MPa": 192.3833682526281,
+   "at_keys_vonMises_MPa": 232.16225667942606,
+   "elsewhere_vonMises_MPa": 115.55509417766648,
+   "largest_movement_mm": 0.9257166865693846,
+   "unbalanced_load_N": 0.683578316670231,
+   "elements": 9440,
+   "factor_cold_431": 1.8564602453668115
+  },
+  "vacuum_vessel, as drawn, 1 g": {
+   "weight_on_feet_kN": 75.60567,
+   "per_foot_kN": 18.9014175,
+   "at_strap_ports_vonMises_MPa": 69.33841564337689,
+   "at_feet_vonMises_MPa": 74.19049722737408,
+   "elsewhere_vonMises_MPa": 74.19049722737408,
+   "largest_movement_mm": 1.3011431540735863,
+   "unbalanced_load_N": -1.367156639712825,
+   "port_z_mm": 586.4283087961688,
+   "elements": 19712,
+   "factor_warm_170": 2.2913985800498864
+  },
+  "helium_vessel, as drawn, 4 g, coarse": {
+   "strap_upper_kN": 82.36433319237668,
+   "strap_lower_kN": 10.0,
+   "largest_key_kN": 33.4521,
+   "key_pressure_MPa": 27.15206326462075,
+   "beside_lugs_vonMises_MPa": 639.2732745451666,
+   "at_keys_vonMises_MPa": 942.4117390116768,
+   "elsewhere_vonMises_MPa": 457.91479724694886,
+   "largest_movement_mm": 3.661703378536663,
+   "unbalanced_load_N": 2.7343132658858167,
+   "elements": 4930,
+   "factor_cold_431": 0.45733725733509756
+  },
+  "vacuum_vessel, as drawn, 4 g, coarse": {
+   "weight_on_feet_kN": 302.42268,
+   "per_foot_kN": 75.60567,
+   "at_strap_ports_vonMises_MPa": 228.19618181890667,
+   "at_feet_vonMises_MPa": 291.86328612909904,
+   "elsewhere_vonMises_MPa": 291.86328612909904,
+   "largest_movement_mm": 5.170434317857738,
+   "unbalanced_load_N": -5.468626518070547,
+   "port_z_mm": 586.4283087961688,
+   "elements": 10428,
+   "factor_warm_170": 0.5824644896405518
+  },
+  "helium_vessel, as drawn, 4 g": {
+   "strap_upper_kN": 82.36433319237668,
+   "strap_lower_kN": 10.0,
+   "largest_key_kN": 33.4521,
+   "key_pressure_MPa": 27.15206326462075,
+   "beside_lugs_vonMises_MPa": 642.4613965647121,
+   "at_keys_vonMises_MPa": 928.6290216274856,
+   "elsewhere_vonMises_MPa": 462.3718523978617,
+   "largest_movement_mm": 3.6894188597186086,
+   "unbalanced_load_N": 2.7343132667427694,
+   "elements": 9440,
+   "factor_cold_431": 0.4641250595901506
+  },
+  "vacuum_vessel, as drawn, 4 g": {
+   "weight_on_feet_kN": 302.42268,
+   "per_foot_kN": 75.60567,
+   "at_strap_ports_vonMises_MPa": 231.67697872757577,
+   "at_feet_vonMises_MPa": 292.6043565069051,
+   "elsewhere_vonMises_MPa": 292.6043565069051,
+   "largest_movement_mm": 5.159042691554412,
+   "unbalanced_load_N": -5.468626554012788,
+   "port_z_mm": 586.4283087961688,
+   "elements": 19712,
+   "factor_warm_170": 0.5809892990981089
+  }
+ },
+ "worst_places": {
+  "helium_vessel, proposed, 1 g, coarse": [
+   {
+    "MPa": 42,
+    "theta_deg": 43.6,
+    "r_mm": 924,
+    "z_mm": 776
+   },
+   {
+    "MPa": 38,
+    "theta_deg": 46.4,
+    "r_mm": 921,
+    "z_mm": 720
+   },
+   {
+    "MPa": 16,
+    "theta_deg": 46.4,
+    "r_mm": 918,
+    "z_mm": 658
+   },
+   {
+    "MPa": 15,
+    "theta_deg": -45.5,
+    "r_mm": 480,
+    "z_mm": 732
+   },
+   {
+    "MPa": 12,
+    "theta_deg": 51.0,
+    "r_mm": 906,
+    "z_mm": 771
+   }
+  ],
+  "vacuum_vessel, proposed, 1 g, coarse": [
+   {
+    "MPa": 34,
+    "theta_deg": -57.5,
+    "r_mm": 989,
+    "z_mm": 270
+   },
+   {
+    "MPa": 34,
+    "theta_deg": -57.5,
+    "r_mm": 989,
+    "z_mm": -270
+   },
+   {
+    "MPa": 33,
+    "theta_deg": -56.5,
+    "r_mm": 973,
+    "z_mm": -200
+   },
+   {
+    "MPa": 33,
+    "theta_deg": -56.5,
+    "r_mm": 973,
+    "z_mm": 200
+   },
+   {
+    "MPa": 31,
+    "theta_deg": 56.5,
+    "r_mm": 977,
+    "z_mm": 769
+   }
+  ],
+  "helium_vessel, proposed, 1 g": [
+   {
+    "MPa": 52,
+    "theta_deg": 46.4,
+    "r_mm": 924,
+    "z_mm": 764
+   },
+   {
+    "MPa": 32,
+    "theta_deg": 46.4,
+    "r_mm": 918,
+    "z_mm": 692
+   },
+   {
+    "MPa": 19,
+    "theta_deg": -45.7,
+    "r_mm": 480,
+    "z_mm": 740
+   },
+   {
+    "MPa": 14,
+    "theta_deg": 60.7,
+    "r_mm": 918,
+    "z_mm": 0
+   },
+   {
+    "MPa": 13,
+    "theta_deg": -53.4,
+    "r_mm": 474,
+    "z_mm": 740
+   }
+  ],
+  "vacuum_vessel, proposed, 1 g": [
+   {
+    "MPa": 34,
+    "theta_deg": -56.8,
+    "r_mm": 989,
+    "z_mm": 270
+   },
+   {
+    "MPa": 34,
+    "theta_deg": -56.8,
+    "r_mm": 989,
+    "z_mm": -270
+   },
+   {
+    "MPa": 33,
+    "theta_deg": -56.0,
+    "r_mm": 973,
+    "z_mm": 200
+   },
+   {
+    "MPa": 33,
+    "theta_deg": -56.0,
+    "r_mm": 973,
+    "z_mm": -200
+   },
+   {
+    "MPa": 32,
+    "theta_deg": 56.0,
+    "r_mm": 977,
+    "z_mm": 754
+   }
+  ],
+  "helium_vessel, proposed, 4 g, coarse": [
+   {
+    "MPa": 150,
+    "theta_deg": 43.6,
+    "r_mm": 924,
+    "z_mm": 776
+   },
+   {
+    "MPa": 134,
+    "theta_deg": 46.4,
+    "r_mm": 921,
+    "z_mm": 720
+   },
+   {
+    "MPa": 59,
+    "theta_deg": -45.5,
+    "r_mm": 480,
+    "z_mm": 732
+   },
+   {
+    "MPa": 55,
+    "theta_deg": 46.4,
+    "r_mm": 918,
+    "z_mm": 658
+   },
+   {
+    "MPa": 43,
+    "theta_deg": 51.0,
+    "r_mm": 906,
+    "z_mm": 771
+   }
+  ],
+  "vacuum_vessel, proposed, 4 g, coarse": [
+   {
+    "MPa": 136,
+    "theta_deg": -57.5,
+    "r_mm": 989,
+    "z_mm": -270
+   },
+   {
+    "MPa": 136,
+    "theta_deg": -57.5,
+    "r_mm": 989,
+    "z_mm": 270
+   },
+   {
+    "MPa": 133,
+    "theta_deg": -55.5,
+    "r_mm": 973,
+    "z_mm": 200
+   },
+   {
+    "MPa": 133,
+    "theta_deg": -55.5,
+    "r_mm": 973,
+    "z_mm": -200
+   },
+   {
+    "MPa": 120,
+    "theta_deg": -55.5,
+    "r_mm": 989,
+    "z_mm": 490
+   }
+  ],
+  "helium_vessel, proposed, 4 g": [
+   {
+    "MPa": 186,
+    "theta_deg": 46.4,
+    "r_mm": 924,
+    "z_mm": 764
+   },
+   {
+    "MPa": 113,
+    "theta_deg": 46.4,
+    "r_mm": 918,
+    "z_mm": 692
+   },
+   {
+    "MPa": 74,
+    "theta_deg": -45.7,
+    "r_mm": 474,
+    "z_mm": 740
+   },
+   {
+    "MPa": 50,
+    "theta_deg": -53.4,
+    "r_mm": 474,
+    "z_mm": 740
+   },
+   {
+    "MPa": 50,
+    "theta_deg": -38.1,
+    "r_mm": 474,
+    "z_mm": 745
+   }
+  ],
+  "vacuum_vessel, proposed, 4 g": [
+   {
+    "MPa": 136,
+    "theta_deg": -56.4,
+    "r_mm": 989,
+    "z_mm": 270
+   },
+   {
+    "MPa": 136,
+    "theta_deg": -56.4,
+    "r_mm": 989,
+    "z_mm": -270
+   },
+   {
+    "MPa": 131,
+    "theta_deg": -55.3,
+    "r_mm": 973,
+    "z_mm": 200
+   },
+   {
+    "MPa": 131,
+    "theta_deg": -55.3,
+    "r_mm": 973,
+    "z_mm": -200
+   },
+   {
+    "MPa": 124,
+    "theta_deg": -53.6,
+    "r_mm": 985,
+    "z_mm": 582
+   }
+  ],
+  "helium_vessel, as drawn, 1 g, coarse": [
+   {
+    "MPa": 236,
+    "theta_deg": -90.0,
+    "r_mm": 918,
+    "z_mm": 516
+   },
+   {
+    "MPa": 191,
+    "theta_deg": 46.4,
+    "r_mm": 918,
+    "z_mm": 664
+   },
+   {
+    "MPa": 154,
+    "theta_deg": -45.0,
+    "r_mm": 918,
+    "z_mm": 516
+   },
+   {
+    "MPa": 91,
+    "theta_deg": -90.0,
+    "r_mm": 918,
+    "z_mm": 459
+   },
+   {
+    "MPa": 87,
+    "theta_deg": -90.0,
+    "r_mm": 918,
+    "z_mm": 571
+   }
+  ],
+  "vacuum_vessel, as drawn, 1 g, coarse": [
+   {
+    "MPa": 74,
+    "theta_deg": -59.4,
+    "r_mm": 985,
+    "z_mm": -280
+   },
+   {
+    "MPa": 74,
+    "theta_deg": -59.4,
+    "r_mm": 985,
+    "z_mm": 280
+   },
+   {
+    "MPa": 69,
+    "theta_deg": -59.4,
+    "r_mm": 985,
+    "z_mm": 480
+   },
+   {
+    "MPa": 69,
+    "theta_deg": -59.4,
+    "r_mm": 985,
+    "z_mm": -480
+   },
+   {
+    "MPa": 68,
+    "theta_deg": 66.1,
+    "r_mm": 985,
+    "z_mm": 592
+   }
+  ],
+  "helium_vessel, as drawn, 1 g": [
+   {
+    "MPa": 232,
+    "theta_deg": -90.0,
+    "r_mm": 918,
+    "z_mm": 516
+   },
+   {
+    "MPa": 192,
+    "theta_deg": 46.4,
+    "r_mm": 918,
+    "z_mm": 664
+   },
+   {
+    "MPa": 152,
+    "theta_deg": -45.0,
+    "r_mm": 918,
+    "z_mm": 514
+   },
+   {
+    "MPa": 96,
+    "theta_deg": -90.0,
+    "r_mm": 918,
+    "z_mm": 463
+   },
+   {
+    "MPa": 78,
+    "theta_deg": -90.0,
+    "r_mm": 918,
+    "z_mm": 577
+   }
+  ],
+  "vacuum_vessel, as drawn, 1 g": [
+   {
+    "MPa": 74,
+    "theta_deg": -59.4,
+    "r_mm": 985,
+    "z_mm": -283
+   },
+   {
+    "MPa": 74,
+    "theta_deg": -59.4,
+    "r_mm": 985,
+    "z_mm": 283
+   },
+   {
+    "MPa": 69,
+    "theta_deg": 64.9,
+    "r_mm": 985,
+    "z_mm": -588
+   },
+   {
+    "MPa": 69,
+    "theta_deg": 64.9,
+    "r_mm": 985,
+    "z_mm": 588
+   },
+   {
+    "MPa": 69,
+    "theta_deg": -59.4,
+    "r_mm": 985,
+    "z_mm": -477
+   }
+  ],
+  "helium_vessel, as drawn, 4 g, coarse": [
+   {
+    "MPa": 942,
+    "theta_deg": -90.0,
+    "r_mm": 918,
+    "z_mm": 516
+   },
+   {
+    "MPa": 639,
+    "theta_deg": 46.4,
+    "r_mm": 918,
+    "z_mm": 664
+   },
+   {
+    "MPa": 618,
+    "theta_deg": -45.5,
+    "r_mm": 918,
+    "z_mm": 516
+   },
+   {
+    "MPa": 364,
+    "theta_deg": -90.0,
+    "r_mm": 918,
+    "z_mm": 459
+   },
+   {
+    "MPa": 346,
+    "theta_deg": -90.0,
+    "r_mm": 918,
+    "z_mm": 571
+   }
+  ],
+  "vacuum_vessel, as drawn, 4 g, coarse": [
+   {
+    "MPa": 292,
+    "theta_deg": -59.4,
+    "r_mm": 985,
+    "z_mm": 280
+   },
+   {
+    "MPa": 292,
+    "theta_deg": -59.4,
+    "r_mm": 985,
+    "z_mm": -280
+   },
+   {
+    "MPa": 269,
+    "theta_deg": -59.4,
+    "r_mm": 985,
+    "z_mm": -480
+   },
+   {
+    "MPa": 269,
+    "theta_deg": -59.4,
+    "r_mm": 985,
+    "z_mm": 480
+   },
+   {
+    "MPa": 240,
+    "theta_deg": -51.8,
+    "r_mm": 985,
+    "z_mm": 270
+   }
+  ],
+  "helium_vessel, as drawn, 4 g": [
+   {
+    "MPa": 929,
+    "theta_deg": -90.0,
+    "r_mm": 918,
+    "z_mm": 516
+   },
+   {
+    "MPa": 642,
+    "theta_deg": 46.4,
+    "r_mm": 918,
+    "z_mm": 664
+   },
+   {
+    "MPa": 611,
+    "theta_deg": -45.0,
+    "r_mm": 918,
+    "z_mm": 514
+   },
+   {
+    "MPa": 383,
+    "theta_deg": -90.0,
+    "r_mm": 918,
+    "z_mm": 463
+   },
+   {
+    "MPa": 314,
+    "theta_deg": -90.0,
+    "r_mm": 918,
+    "z_mm": 577
+   }
+  ],
+  "vacuum_vessel, as drawn, 4 g": [
+   {
+    "MPa": 293,
+    "theta_deg": -59.4,
+    "r_mm": 985,
+    "z_mm": -283
+   },
+   {
+    "MPa": 293,
+    "theta_deg": -59.4,
+    "r_mm": 985,
+    "z_mm": 283
+   },
+   {
+    "MPa": 270,
+    "theta_deg": -59.4,
+    "r_mm": 985,
+    "z_mm": 477
+   },
+   {
+    "MPa": 270,
+    "theta_deg": -59.4,
+    "r_mm": 985,
+    "z_mm": -477
+   },
+   {
+    "MPa": 247,
+    "theta_deg": -52.3,
+    "r_mm": 985,
+    "z_mm": -270
+   }
+  ]
+ }
+}

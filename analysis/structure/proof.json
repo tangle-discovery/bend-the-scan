@@ -1,0 +1,203 @@
+{
+ "units": "MPa, mm, Pa",
+ "cls": "computed, elastic, axisymmetric; no neck or cold head openings, no welds; warm 316L, yield 170 MPa from memory",
+ "design_pressure_difference_Pa": 300000.0,
+ "test_pressure_difference_Pa": 429000.0,
+ "yield_MPa": 170,
+ "cases": {
+  "as_was_rounded_only": [
+   {
+    "h_mm": 2.0,
+    "cells": 2315,
+    "fenicsx": {
+     "peak_vonMises_MPa": 338.22354019560714,
+     "at": [
+      0.4802,
+      0.767
+     ],
+     "peak_away_from_corners_MPa": 143.32862370263467,
+     "at_away": [
+      0.912,
+      0.7437
+     ]
+    },
+    "calculix": {
+     "peak_vonMises_MPa": 331.1856423718728,
+     "at": [
+      0.48,
+      0.766
+     ],
+     "peak_away_from_corners_MPa": 141.98937821163807,
+     "at_away": [
+      0.912,
+      0.7437
+     ]
+    }
+   },
+   {
+    "h_mm": 1.0,
+    "cells": 3294,
+    "fenicsx": {
+     "peak_vonMises_MPa": 343.1133329010147,
+     "at": [
+      0.48,
+      0.766
+     ],
+     "peak_away_from_corners_MPa": 132.94812405343623,
+     "at_away": [
+      0.912,
+      0.7416
+     ]
+    },
+    "calculix": {
+     "peak_vonMises_MPa": 342.4964842659118,
+     "at": [
+      0.4801,
+      0.7665
+     ],
+     "peak_away_from_corners_MPa": 140.49164447763974,
+     "at_away": [
+      0.912,
+      0.7435
+     ]
+    }
+   },
+   {
+    "h_mm": 0.5,
+    "cells": 5784,
+    "fenicsx": {
+     "peak_vonMises_MPa": 345.4611448935172,
+     "at": [
+      0.4801,
+      0.7665
+     ],
+     "peak_away_from_corners_MPa": 146.759765913694,
+     "at_away": [
+      0.912,
+      0.7446
+     ]
+    },
+    "calculix": {
+     "peak_vonMises_MPa": 344.50754148700736,
+     "at": [
+      0.4801,
+      0.7662
+     ],
+     "peak_away_from_corners_MPa": 145.79743827539312,
+     "at_away": [
+      0.912,
+      0.7446
+     ]
+    }
+   }
+  ],
+  "end_rings": [
+   {
+    "h_mm": 2.0,
+    "cells": 2515,
+    "fenicsx": {
+     "peak_vonMises_MPa": 145.5898306274902,
+     "at": [
+      0.48,
+      0.731
+     ],
+     "peak_away_from_corners_MPa": 145.5898306274902,
+     "at_away": [
+      0.48,
+      0.731
+     ]
+    },
+    "calculix": {
+     "peak_vonMises_MPa": 139.4041152644713,
+     "at": [
+      0.4864,
+      0.7679
+     ],
+     "peak_away_from_corners_MPa": 136.9616566831867,
+     "at_away": [
+      0.48,
+      0.731
+     ]
+    }
+   },
+   {
+    "h_mm": 1.0,
+    "cells": 3641,
+    "fenicsx": {
+     "peak_vonMises_MPa": 145.0947905178948,
+     "at": [
+      0.48,
+      0.731
+     ],
+     "peak_away_from_corners_MPa": 145.0947905178948,
+     "at_away": [
+      0.48,
+      0.731
+     ]
+    },
+    "calculix": {
+     "peak_vonMises_MPa": 141.28050127554755,
+     "at": [
+      0.4863,
+      0.7674
+     ],
+     "peak_away_from_corners_MPa": 136.79034308009466,
+     "at_away": [
+      0.48,
+      0.731
+     ]
+    }
+   },
+   {
+    "h_mm": 0.5,
+    "cells": 6304,
+    "fenicsx": {
+     "peak_vonMises_MPa": 145.30848649788064,
+     "at": [
+      0.48,
+      0.731
+     ],
+     "peak_away_from_corners_MPa": 145.30848649788064,
+     "at_away": [
+      0.48,
+      0.731
+     ]
+    },
+    "calculix": {
+     "peak_vonMises_MPa": 142.2660651334467,
+     "at": [
+      0.4862,
+      0.7672
+     ],
+     "peak_away_from_corners_MPa": 136.7165677646645,
+     "at_away": [
+      0.48,
+      0.731
+     ]
+    }
+   }
+  ]
+ },
+ "result": {
+  "peak_at_test_MPa": 145.30848649788064,
+  "factor_on_warm_yield": 1.169924786206341,
+  "passes": true,
+  "was_MPa": 345.4611448935172
+ },
+ "change": {
+  "corner_radius_mm": 10.0,
+  "bore_tube_lip": {
+   "outer_radius_mm": 486.00000000000006,
+   "full_from_z_mm": 755.0,
+   "taper_starts_z_mm": 731.0
+  },
+  "shell_lip": {
+   "inner_radius_mm": 900.0,
+   "full_from_z_mm": 740.0,
+   "taper_starts_z_mm": 692.0
+  },
+  "former_M3_tube_and_keeper": "bore opened to radius 488 mm from z 729 mm outwards, both ends",
+  "added_mass_kg_each_end": 36.71959240766805,
+  "outside_dimensions": "unchanged"
+ }
+}

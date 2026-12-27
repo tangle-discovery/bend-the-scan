@@ -1,0 +1,379 @@
+{
+ "what": "A closed superconducting loop against slow outside fields (a passing lift): what one maker's magnet does, what ours does without a loop, what a loop would do. -> lift_loop.json. Seconds.",
+ "status": "a proposal; not in the machine, not in the drawings",
+ "curve": {
+  "points": [
+   [
+    0.9621,
+    1213.0
+   ],
+   [
+    1.754,
+    805.9
+   ],
+   [
+    2.66,
+    646.3
+   ],
+   [
+    3.565,
+    566.5
+   ],
+   [
+    4.471,
+    521.3
+   ],
+   [
+    6.282,
+    465.4
+   ],
+   [
+    8.319,
+    430.9
+   ],
+   [
+    12.62,
+    398.9
+   ],
+   [
+    18.05,
+    430.9
+   ],
+   [
+    22.13,
+    465.4
+   ],
+   [
+    25.52,
+    497.3
+   ],
+   [
+    28.92,
+    531.9
+   ],
+   [
+    32.31,
+    563.8
+   ],
+   [
+    35.71,
+    598.4
+   ],
+   [
+    38.88,
+    633.0
+   ],
+   [
+    42.28,
+    667.6
+   ],
+   [
+    45.33,
+    696.8
+   ],
+   [
+    48.5,
+    734.0
+   ],
+   [
+    52.12,
+    768.6
+   ],
+   [
+    55.4,
+    803.2
+   ],
+   [
+    59.48,
+    835.1
+   ],
+   [
+    64.57,
+    869.7
+   ],
+   [
+    71.02,
+    904.3
+   ],
+   [
+    75.33,
+    933.5
+   ],
+   [
+    100.0,
+    933.5
+   ]
+  ],
+  "cls": "read off a graph",
+  "read_from": "GE Direction 5133303 revision 6 (5 April 2007), page 185, picture titled \"LCC300 milliGauss to produce 1Hz shift\". Pixels of the line against the grid lines: 8.835 pixels a second, 18.8 a milligauss. Reading: +-5 nT and +-0.3 s. The line itself goes in steps of about 33 nT, so take +-17 nT. From 4 s on each point is the middle of a step. Before 1 s the line runs off the top, above 1600 nT.",
+  "lowest_nT": 400,
+  "lowest_from_to_s": [
+   10,
+   16
+  ],
+  "published": [
+   {
+    "nT": 410,
+    "held_off": 0.943,
+    "when": "a lift that can stop for longer than 13 seconds",
+    "page": 184
+   },
+   {
+    "nT": 500,
+    "held_off": 0.953,
+    "when": "a subway, disturbance shorter than 5 seconds",
+    "page": 184
+   }
+  ],
+  "published_cls": "published in the text; not read off",
+  "left_inside": {
+   "cls": "our sum",
+   "nT": [
+    23.37,
+    23.5
+   ],
+   "Hz": [
+    0.995,
+    1.001
+   ]
+  },
+  "shape": "why it is worst at 10 to 16 seconds is not said. Our guess stays a guess: cold metal shells hold off the quick, superconducting circuits the lasting"
+ },
+ "ours": {
+  "cls": "computed",
+  "left_at_centre": 0.9935,
+  "Hz_for_410_nT": 17.34,
+  "current_change_in_magnet_A": -6.835e-07,
+  "unevenness_over_45_cm_ppm": 1.385e-08,
+  "check": {
+   "lift_tram_json": 0.9935
+  }
+ },
+ "loop": {
+  "one_pair": {
+   "why": "one pair of thin rings, put where the magnet does not reach it when it ramps",
+   "cls": "computed",
+   "pairs": [
+    {
+     "r_m": 0.89,
+     "z_m": 0.4373,
+     "turns_in_each_ring": 8,
+     "section_mm": [
+      4.4,
+      9.5
+     ]
+    }
+   ],
+   "turns_in_all": 16,
+   "wire_m": 89.47,
+   "left_at_centre": 0.619,
+   "left_nT_of_410": 253.8,
+   "left_Hz_of_410": 10.81,
+   "unevenness_over_45_cm_ppm": 0.000848,
+   "current_in_loop_A": -0.0188,
+   "current_change_in_magnet_A": -6.813e-07,
+   "ramp": {
+    "current_picked_up_without_switch_A": -2.442,
+    "field_it_would_leave_at_centre_ppm": -13.29,
+    "field_at_the_wire_T": 0.8361
+   },
+   "five_mm_off": {
+    "all_rings_5_mm_along_the_bore": {
+     "left": 0.619,
+     "ramp_current_without_switch_A": 4.868
+    },
+    "each_pair_5_mm_wider_apart": {
+     "left": 0.6177,
+     "ramp_current_without_switch_A": 377.5
+    },
+    "all_rings_5_mm_larger": {
+     "left": 0.6167,
+     "ramp_current_without_switch_A": 180.5
+    }
+   },
+   "distance_m_for_1Hz": {
+    "beside": 11.7,
+    "end_on": 15.1
+   }
+  },
+  "one_pair_spread_wide": {
+   "why": "one pair, its turns spread over all the room that is free there; the ramp reaches it",
+   "cls": "computed",
+   "pairs": [
+    {
+     "r_m": 0.878,
+     "z_m": 0.4475,
+     "turns_in_each_ring": 12,
+     "section_mm": [
+      45.4,
+      74.0
+     ]
+    }
+   ],
+   "turns_in_all": 24,
+   "wire_m": 132.4,
+   "left_at_centre": 0.4134,
+   "left_nT_of_410": 169.5,
+   "left_Hz_of_410": 7.216,
+   "unevenness_over_45_cm_ppm": 0.0008785,
+   "current_in_loop_A": -0.01939,
+   "current_change_in_magnet_A": -1.291e-06,
+   "ramp": {
+    "current_picked_up_without_switch_A": 449.5,
+    "field_it_would_leave_at_centre_ppm": 3640.0,
+    "field_at_the_wire_T": 1.287
+   },
+   "five_mm_off": {
+    "all_rings_5_mm_along_the_bore": {
+     "left": 0.4132,
+     "ramp_current_without_switch_A": 458.9
+    },
+    "each_pair_5_mm_wider_apart": {
+     "left": 0.4105,
+     "ramp_current_without_switch_A": 896.1
+    },
+    "all_rings_5_mm_larger": {
+     "left": 0.4096,
+     "ramp_current_without_switch_A": 675.9
+    }
+   },
+   "distance_m_for_1Hz": {
+    "beside": 10.2,
+    "end_on": 13.3
+   }
+  },
+  "three_pairs": {
+   "why": "three pairs in series, one circuit; the radius of the outer pair is set so that the pull of the ramp cancels",
+   "cls": "computed",
+   "pairs": [
+    {
+     "r_m": 0.878,
+     "z_m": 0.066,
+     "turns_in_each_ring": 9,
+     "section_mm": [
+      45.4,
+      38.0
+     ]
+    },
+    {
+     "r_m": 0.878,
+     "z_m": 0.4475,
+     "turns_in_each_ring": 20,
+     "section_mm": [
+      45.4,
+      74.0
+     ]
+    },
+    {
+     "r_m": 0.8504,
+     "z_m": 0.735,
+     "turns_in_each_ring": 20,
+     "section_mm": [
+      61.4,
+      50.0
+     ]
+    }
+   ],
+   "turns_in_all": 98,
+   "wire_m": 533.7,
+   "left_at_centre": 0.1315,
+   "left_nT_of_410": 53.91,
+   "left_Hz_of_410": 2.296,
+   "unevenness_over_45_cm_ppm": 0.002462,
+   "current_in_loop_A": -0.007714,
+   "current_change_in_magnet_A": -6.853e-07,
+   "ramp": {
+    "current_picked_up_without_switch_A": 0.3356,
+    "field_it_would_leave_at_centre_ppm": 10.25,
+    "field_at_the_wire_T": 1.287
+   },
+   "five_mm_off": {
+    "all_rings_5_mm_along_the_bore": {
+     "left": 0.1313,
+     "ramp_current_without_switch_A": 4.096
+    },
+    "each_pair_5_mm_wider_apart": {
+     "left": 0.1331,
+     "ramp_current_without_switch_A": 7.886
+    },
+    "all_rings_5_mm_larger": {
+     "left": 0.1258,
+     "ramp_current_without_switch_A": 106.2
+    }
+   },
+   "distance_m_for_1Hz": {
+    "beside": 7.1,
+    "end_on": 9.3
+   }
+  },
+  "verdict": "One pair cannot do it: it leaves 62 % as thin rings, 41 % when its turns are spread over the free room. Three pairs in one circuit leave 13 %. General Electric's magnet leaves 5.7 % at its worst moment.",
+  "free_room": "cls: read from cad/export/mri.glb. Between the webs the switch, joints, heat sinks and the necks take the rest of the length on the service side",
+  "ramp_note": "M times 1 / L2: the magnet pushes this current into a loop that stays closed while it ramps or quenches. A real loop gets a switch that opens for the ramp. In a quench it stays closed unless someone opens it, and picks up the same current the other way. On paper the pull cancels; 5 mm brings it back",
+  "our_magnet_runs_at_A": 382.2,
+  "assumed": [
+   "wire: our own magnet wire",
+   "thin round rings, no steel",
+   "turn positions exact",
+   "a uniform outside field along the bore"
+  ]
+ },
+ "hand_check": {
+  "M_shares_of_the_three_pairs_H": [
+   0.02234,
+   -0.002378,
+   -0.01997
+  ],
+  "M_note": "the shares nearly cancel, so the small sum rests on the third digit of each; the two ways of counting differ by about 4 A in the ramp",
+  "for_": "three pairs, 1 tesla outside",
+  "matrix_H": [
+   [
+    46.19,
+    -1.08e-05
+   ],
+   [
+    -1.08e-05,
+    0.0123
+   ]
+  ],
+  "flux_Wb": [
+   77.0,
+   231.5
+  ],
+  "field_per_ampere_T": [
+   0.003925,
+   4.581e-05
+  ],
+  "by_hand": {
+   "I2": "-(F2 - M F1/L1)/(L2 - M^2/L1)",
+   "I1_I2_A": [
+    -1.672,
+    -18810.0
+   ],
+   "left": 0.1315
+  },
+  "M_again_by_adding_up_the_field_through_each_ring": -0.0001412
+ },
+ "distance_m_for_1Hz": {
+  "cls": "computed; strength of the lift set from one published measurement (ISMRM 2020, 4231), could be off by two, which moves these by about a quarter",
+  "without_loop": {
+   "beside": 13.8,
+   "end_on": 17.6
+  },
+  "one_pair": {
+   "beside": 11.7,
+   "end_on": 15.1
+  },
+  "three_pairs": {
+   "beside": 7.1,
+   "end_on": 9.3
+  }
+ },
+ "not_worked_out": [
+  "How the answer changes with time: that needs the currents in our metal shells. So we cannot draw our own curve.",
+  "Why General Electric's curve climbs back over a minute.",
+  "Fields across the bore: these rings answer only a field along it.",
+  "Forces on the rings, their former, the switch, two more joints, and what they do in a quench.",
+  "Whether a better set of rings exists. We tried some forty sets of whole turns in three free belts, no more. The best without regard to the ramp left 11 % and picked up 617 A.",
+  "What the gradient coils push into the loop."
+ ]
+}

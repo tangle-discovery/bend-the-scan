@@ -1,0 +1,22 @@
+{
+ "median": {
+  "any_thickness": 5.810131702938634,
+  "steel_0p1": 7.6063257937451,
+  "steel_0p05": 6.964635714677456,
+  "steel_0p1_plus_nickel_0p1": 6.3567983620544055,
+  "kg_steel": 8.18598,
+  "kg_nickel": 0.7849799999999999,
+  "nickel_leaves": 294,
+  "most_nickel_leaves_in_a_pocket": 3
+ },
+ "p95": {
+  "any_thickness": 6.191813393005191,
+  "steel_0p1": 8.329402301705898,
+  "steel_0p05": 6.720872607553986,
+  "steel_0p1_plus_nickel_0p1": 6.570572440576939,
+  "kg_steel": 7.594875,
+  "kg_nickel": 0.8490600000000003,
+  "nickel_leaves": 318,
+  "most_nickel_leaves_in_a_pocket": 4
+ }
+}

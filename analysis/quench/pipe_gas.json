@@ -1,0 +1,574 @@
+{
+ "what": "How warm is the helium in the quench pipe? vent.py and relief.py take 40 K. Here the steel of the neck and pipe (0.6 m x 0.4 mm, then 2 mm wall) starts at 293 K and is cooled by the gas itself.",
+ "cls": "computed; heat transfer rule from memory; pipe length, bends and heat flux are assumed, as in vent.py",
+ "limits_bar_abs": {
+  "two_faults": 3.0,
+  "one_fault": 2.31,
+  "proof_test": 4.29
+ },
+ "rule": {
+  "longest_pipe_m": 10,
+  "most_bends": 4,
+  "wall_mm": 2,
+  "bore_mm": 150,
+  "two_faults_bar_abs": 2.603,
+  "two_faults_all_bad_together_bar_abs": 2.916,
+  "at_12_m_all_bad_together_bar_abs": 3.044,
+  "one_fault_quench_first_blocked_bar_abs": 2.001,
+  "all_bad_together": "turn in the header 0.5 and not 0.32, 30 kg more steel, twice the heat transfer in the pipe, four bends",
+  "why": "the longest round length run that keeps 3.0 bar with every one of these doubts against us. It was 12 m at first; the doubts had been run at 8 m only",
+  "a_longer_pipe": "needs a new sum"
+ },
+ "two_faults_vacuum_lost_first_neck_blocked": {
+  "as_drawn_8_m": {
+   "peak_bar_abs": 2.273,
+   "at_s": 12.8,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 6.89,
+   "gas_at_pipe_end_at_peak_K": 14.5,
+   "gas_at_pipe_end_hottest_K": 81.8
+  },
+  "8_m_finer_steps": {
+   "peak_bar_abs": 2.271,
+   "at_s": 12.8,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 6.87,
+   "gas_at_pipe_end_at_peak_K": 14.5,
+   "gas_at_pipe_end_hottest_K": 82.2
+  },
+  "8_m_gas_only": {
+   "peak_bar_abs": 1.91,
+   "at_s": 13.7,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 5.3,
+   "gas_at_pipe_end_at_peak_K": 16.9,
+   "gas_at_pipe_end_hottest_K": 84.5
+  },
+  "8_m_each_loss_at_its_own_gas_temperature": {
+   "peak_bar_abs": 1.968,
+   "at_s": 13.5,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 10.07,
+   "gas_at_pipe_end_at_peak_K": 4.6,
+   "gas_at_pipe_end_hottest_K": 73.8
+  },
+  "8_m_heat_transfer_half": {
+   "peak_bar_abs": 2.186,
+   "at_s": 16.0,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 8.92,
+   "gas_at_pipe_end_at_peak_K": 8.0,
+   "gas_at_pipe_end_hottest_K": 38.7
+  },
+  "8_m_heat_transfer_x2": {
+   "peak_bar_abs": 2.276,
+   "at_s": 11.3,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 6.84,
+   "gas_at_pipe_end_at_peak_K": 14.6,
+   "gas_at_pipe_end_hottest_K": 156.4
+  },
+  "8_m_30_kg_more_steel": {
+   "peak_bar_abs": 2.505,
+   "at_s": 14.7,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 6.55,
+   "gas_at_pipe_end_at_peak_K": 19.5,
+   "gas_at_pipe_end_hottest_K": 82.0
+  },
+  "8_m_all_bad_together": {
+   "peak_bar_abs": 2.775,
+   "at_s": 13.6,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 6.06,
+   "gas_at_pipe_end_at_peak_K": 22.3,
+   "gas_at_pipe_end_hottest_K": 160.3
+  },
+  "held_at_40K": {
+   "peak_bar_abs": 2.911,
+   "at_s": 23.0,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 5.32,
+   "gas_at_pipe_end_at_peak_K": null,
+   "gas_at_pipe_end_hottest_K": null
+  },
+  "held_at_60K": {
+   "peak_bar_abs": 3.294,
+   "at_s": 24.7,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 4.91,
+   "gas_at_pipe_end_at_peak_K": null,
+   "gas_at_pipe_end_hottest_K": null
+  },
+  "held_at_80K": {
+   "peak_bar_abs": 3.592,
+   "at_s": 25.9,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 4.64,
+   "gas_at_pipe_end_at_peak_K": null,
+   "gas_at_pipe_end_hottest_K": null
+  },
+  "12_m": {
+   "peak_bar_abs": 2.598,
+   "at_s": 13.8,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 6.35,
+   "gas_at_pipe_end_at_peak_K": 21.5,
+   "gas_at_pipe_end_hottest_K": 119.7
+  },
+  "16_m": {
+   "peak_bar_abs": 2.86,
+   "at_s": 14.6,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 6.03,
+   "gas_at_pipe_end_at_peak_K": 28.0,
+   "gas_at_pipe_end_hottest_K": 153.0
+  },
+  "20_m": {
+   "peak_bar_abs": 3.084,
+   "at_s": 15.4,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 5.77,
+   "gas_at_pipe_end_at_peak_K": 34.4,
+   "gas_at_pipe_end_hottest_K": 181.1
+  },
+  "30_m": {
+   "peak_bar_abs": 3.553,
+   "at_s": 17.0,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 5.29,
+   "gas_at_pipe_end_at_peak_K": 50.6,
+   "gas_at_pipe_end_hottest_K": 230.7
+  },
+  "50_m": {
+   "peak_bar_abs": 4.27,
+   "at_s": 20.0,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 4.74,
+   "gas_at_pipe_end_at_peak_K": 79.8,
+   "gas_at_pipe_end_hottest_K": 274.8
+  },
+  "10_m_four_bends": {
+   "peak_bar_abs": 2.603,
+   "at_s": 13.8,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 6.32,
+   "gas_at_pipe_end_at_peak_K": 18.3,
+   "gas_at_pipe_end_hottest_K": 103.6
+  },
+  "12_m_four_bends": {
+   "peak_bar_abs": 2.758,
+   "at_s": 14.2,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 6.13,
+   "gas_at_pipe_end_at_peak_K": 21.6,
+   "gas_at_pipe_end_hottest_K": 122.3
+  },
+  "16_m_four_bends": {
+   "peak_bar_abs": 3.025,
+   "at_s": 15.1,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 5.8,
+   "gas_at_pipe_end_at_peak_K": 28.3,
+   "gas_at_pipe_end_hottest_K": 155.8
+  },
+  "20_m_four_bends": {
+   "peak_bar_abs": 3.255,
+   "at_s": 15.9,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 5.59,
+   "gas_at_pipe_end_at_peak_K": 34.3,
+   "gas_at_pipe_end_hottest_K": 183.8
+  },
+  "30_m_four_bends": {
+   "peak_bar_abs": 3.732,
+   "at_s": 17.6,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 5.16,
+   "gas_at_pipe_end_at_peak_K": 49.9,
+   "gas_at_pipe_end_hottest_K": 232.9
+  },
+  "10_m_all_bad_together": {
+   "peak_bar_abs": 2.916,
+   "at_s": 13.8,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 5.94,
+   "gas_at_pipe_end_at_peak_K": 25.2,
+   "gas_at_pipe_end_hottest_K": 187.2
+  },
+  "12_m_all_bad_together": {
+   "peak_bar_abs": 3.044,
+   "at_s": 14.1,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 5.74,
+   "gas_at_pipe_end_at_peak_K": 29.1,
+   "gas_at_pipe_end_hottest_K": 209.1
+  },
+  "10_m_all_bad_together_finer_steps": {
+   "peak_bar_abs": 2.914,
+   "at_s": 13.8,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 5.91,
+   "gas_at_pipe_end_at_peak_K": 25.5,
+   "gas_at_pipe_end_hottest_K": 187.9
+  },
+  "16_m_30_kg_more_steel": {
+   "peak_bar_abs": 3.02,
+   "at_s": 15.8,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 5.82,
+   "gas_at_pipe_end_at_peak_K": 33.5,
+   "gas_at_pipe_end_hottest_K": 153.1
+  },
+  "30_m_each_loss_at_its_own_gas_temperature": {
+   "peak_bar_abs": 2.67,
+   "at_s": 14.4,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 6.29,
+   "gas_at_pipe_end_at_peak_K": 54.3,
+   "gas_at_pipe_end_hottest_K": 220.7
+  },
+  "30_m_DN200": {
+   "peak_bar_abs": 3.425,
+   "at_s": 18.3,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 5.38,
+   "gas_at_pipe_end_at_peak_K": 59.8,
+   "gas_at_pipe_end_hottest_K": 199.9
+  },
+  "50_m_DN200": {
+   "peak_bar_abs": 3.991,
+   "at_s": 20.9,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 4.87,
+   "gas_at_pipe_end_at_peak_K": 94.6,
+   "gas_at_pipe_end_hottest_K": 255.6
+  },
+  "30_m_1_mm_wall": {
+   "peak_bar_abs": 2.899,
+   "at_s": 13.2,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 5.9,
+   "gas_at_pipe_end_at_peak_K": 27.0,
+   "gas_at_pipe_end_hottest_K": 230.3
+  },
+  "30_m_DN200_1_mm_wall": {
+   "peak_bar_abs": 2.915,
+   "at_s": 14.5,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 5.95,
+   "gas_at_pipe_end_at_peak_K": 35.2,
+   "gas_at_pipe_end_hottest_K": 199.6
+  }
+ },
+ "one_fault": {
+  "quench_first_blocked_8_m": {
+   "peak_bar_abs": 1.908,
+   "at_s": 18.7,
+   "disc_opens_s": 10.4,
+   "flow_at_peak_kg_s": 7.6,
+   "gas_at_pipe_end_at_peak_K": 8.1,
+   "gas_at_pipe_end_hottest_K": 81.8
+  },
+  "quench_first_blocked_16_m": {
+   "peak_bar_abs": 2.074,
+   "at_s": 22.0,
+   "disc_opens_s": 10.4,
+   "flow_at_peak_kg_s": 6.56,
+   "gas_at_pipe_end_at_peak_K": 12.3,
+   "gas_at_pipe_end_hottest_K": 153.0
+  },
+  "quench_first_blocked_20_m": {
+   "peak_bar_abs": 2.205,
+   "at_s": 21.8,
+   "disc_opens_s": 10.4,
+   "flow_at_peak_kg_s": 3.79,
+   "gas_at_pipe_end_at_peak_K": 40.6,
+   "gas_at_pipe_end_hottest_K": 181.1
+  },
+  "quench_first_blocked_30_m": {
+   "peak_bar_abs": 2.514,
+   "at_s": 23.9,
+   "disc_opens_s": 10.4,
+   "flow_at_peak_kg_s": 3.39,
+   "gas_at_pipe_end_at_peak_K": 61.7,
+   "gas_at_pipe_end_hottest_K": 230.7
+  },
+  "quench_first_blocked_10_m_four_bends": {
+   "peak_bar_abs": 2.001,
+   "at_s": 20.5,
+   "disc_opens_s": 10.4,
+   "flow_at_peak_kg_s": 7.08,
+   "gas_at_pipe_end_at_peak_K": 8.3,
+   "gas_at_pipe_end_hottest_K": 103.6
+  },
+  "quench_first_blocked_10_m_four_bends_film_x2": {
+   "peak_bar_abs": 2.764,
+   "at_s": 13.2,
+   "disc_opens_s": 6.0,
+   "flow_at_peak_kg_s": 6.26,
+   "gas_at_pipe_end_at_peak_K": 21.1,
+   "gas_at_pipe_end_hottest_K": 103.6
+  },
+  "vacuum_lost_both_open_10_m_four_bends": {
+   "peak_bar_abs": 2.1,
+   "at_s": 14.5,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 9.79,
+   "gas_at_pipe_end_at_peak_K": 19.5,
+   "gas_at_pipe_end_hottest_K": 103.6
+  },
+  "quench_first_blocked_16_m_four_bends": {
+   "peak_bar_abs": 2.174,
+   "at_s": 21.4,
+   "disc_opens_s": 10.4,
+   "flow_at_peak_kg_s": 3.85,
+   "gas_at_pipe_end_at_peak_K": 32.6,
+   "gas_at_pipe_end_hottest_K": 155.8
+  },
+  "quench_first_blocked_8_m_film_x2": {
+   "peak_bar_abs": 2.452,
+   "at_s": 12.4,
+   "disc_opens_s": 6.0,
+   "flow_at_peak_kg_s": 6.98,
+   "gas_at_pipe_end_at_peak_K": 16.4,
+   "gas_at_pipe_end_hottest_K": 81.8
+  },
+  "vacuum_lost_both_open_8_m": {
+   "peak_bar_abs": 1.97,
+   "at_s": 12.9,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 10.72,
+   "gas_at_pipe_end_at_peak_K": 17.7,
+   "gas_at_pipe_end_hottest_K": 81.8
+  },
+  "vacuum_lost_both_open_16_m": {
+   "peak_bar_abs": 2.197,
+   "at_s": 15.8,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 9.11,
+   "gas_at_pipe_end_at_peak_K": 28.8,
+   "gas_at_pipe_end_hottest_K": 153.0
+  },
+  "vacuum_lost_both_open_30_m": {
+   "peak_bar_abs": 2.712,
+   "at_s": 16.6,
+   "disc_opens_s": 5.8,
+   "flow_at_peak_kg_s": 6.22,
+   "gas_at_pipe_end_at_peak_K": 85.5,
+   "gas_at_pipe_end_hottest_K": 230.7
+  }
+ },
+ "longest_pipe_m": {
+  "two_faults_under_3p0_two_bends": 18.5,
+  "two_faults_under_3p0_four_bends": 15.6,
+  "one_fault_quench_first_blocked_under_2p31": 23.3,
+  "how": "straight line between the lengths run"
+ },
+ "gas_through_a_pipe_at_steady_flow": {
+  "as_drawn_5_kg_s": {
+   "gas_at_the_end_of_the_pipe_K": {
+    "0.5_s": 62.5,
+    "1_s": 54.2,
+    "2_s": 43.6,
+    "5_s": 20.4,
+    "10_s": 4.6,
+    "17_s": 4.6
+   },
+   "mean_along_the_pipe_K": {
+    "0.5_s": 34.7,
+    "1_s": 29.4,
+    "2_s": 24.0,
+    "5_s": 12.2,
+    "10_s": 4.6,
+    "17_s": 4.6
+   },
+   "end_below_80K_after_s": 0.04,
+   "end_below_60K_after_s": 0.68,
+   "end_below_40K_after_s": 2.4000000000000012,
+   "heat_in_the_steel_MJ": 5.39,
+   "steel_kg": 60.7
+  },
+  "finer_steps": {
+   "gas_at_the_end_of_the_pipe_K": {
+    "0.5_s": 62.2,
+    "1_s": 53.9,
+    "2_s": 43.4,
+    "5_s": 20.3,
+    "10_s": 4.6,
+    "17_s": 4.6
+   },
+   "mean_along_the_pipe_K": {
+    "0.5_s": 34.3,
+    "1_s": 29.0,
+    "2_s": 23.7,
+    "5_s": 12.1,
+    "10_s": 4.6,
+    "17_s": 4.6
+   },
+   "end_below_80K_after_s": 0.02,
+   "end_below_60K_after_s": 0.6400000000000002,
+   "end_below_40K_after_s": 2.3800000000000017,
+   "heat_in_the_steel_MJ": 5.39,
+   "steel_kg": 60.7
+  },
+  "3_kg_s": {
+   "gas_at_the_end_of_the_pipe_K": {
+    "0.5_s": 71.7,
+    "1_s": 65.3,
+    "2_s": 55.3,
+    "5_s": 35.0,
+    "10_s": 7.7,
+    "17_s": 4.6
+   },
+   "mean_along_the_pipe_K": {
+    "0.5_s": 40.2,
+    "1_s": 36.0,
+    "2_s": 30.0,
+    "5_s": 19.7,
+    "10_s": 5.4,
+    "17_s": 4.6
+   },
+   "end_below_80K_after_s": 0.04,
+   "end_below_60K_after_s": 1.4400000000000006,
+   "end_below_40K_after_s": 4.200000000000003,
+   "heat_in_the_steel_MJ": 5.39,
+   "steel_kg": 60.7
+  },
+  "half_the_flow_liquid": {
+   "gas_at_the_end_of_the_pipe_K": {
+    "0.5_s": 60.8,
+    "1_s": 52.6,
+    "2_s": 42.0,
+    "5_s": 18.7,
+    "10_s": 4.5,
+    "17_s": 4.5
+   },
+   "mean_along_the_pipe_K": {
+    "0.5_s": 33.1,
+    "1_s": 27.9,
+    "2_s": 22.5,
+    "5_s": 10.6,
+    "10_s": 4.6,
+    "17_s": 4.6
+   },
+   "end_below_80K_after_s": 0.04,
+   "end_below_60K_after_s": 0.5599999999999999,
+   "end_below_40K_after_s": 2.240000000000001,
+   "heat_in_the_steel_MJ": 5.39,
+   "steel_kg": 60.7
+  },
+  "heat_transfer_half": {
+   "gas_at_the_end_of_the_pipe_K": {
+    "0.5_s": 35.1,
+    "1_s": 32.7,
+    "2_s": 28.7,
+    "5_s": 21.2,
+    "10_s": 11.9,
+    "17_s": 4.6
+   },
+   "mean_along_the_pipe_K": {
+    "0.5_s": 20.4,
+    "1_s": 18.9,
+    "2_s": 16.4,
+    "5_s": 12.6,
+    "10_s": 8.0,
+    "17_s": 4.6
+   },
+   "end_below_80K_after_s": 0.04,
+   "end_below_60K_after_s": 0.04,
+   "end_below_40K_after_s": 0.04,
+   "heat_in_the_steel_MJ": 5.39,
+   "steel_kg": 60.7
+  },
+  "heat_transfer_x2": {
+   "gas_at_the_end_of_the_pipe_K": {
+    "0.5_s": 102.0,
+    "1_s": 82.4,
+    "2_s": 51.5,
+    "5_s": 4.6,
+    "10_s": 4.6,
+    "17_s": 4.6
+   },
+   "mean_along_the_pipe_K": {
+    "0.5_s": 55.2,
+    "1_s": 44.4,
+    "2_s": 27.8,
+    "5_s": 4.6,
+    "10_s": 4.6,
+    "17_s": 4.6
+   },
+   "end_below_80K_after_s": 1.0800000000000003,
+   "end_below_60K_after_s": 1.7200000000000009,
+   "end_below_40K_after_s": 2.4800000000000013,
+   "heat_in_the_steel_MJ": 5.39,
+   "steel_kg": 60.7
+  },
+  "16_m": {
+   "gas_at_the_end_of_the_pipe_K": {
+    "0.5_s": 113.6,
+    "1_s": 101.0,
+    "2_s": 81.7,
+    "5_s": 38.9,
+    "10_s": 4.6,
+    "17_s": 4.6
+   },
+   "mean_along_the_pipe_K": {
+    "0.5_s": 62.5,
+    "1_s": 54.5,
+    "2_s": 44.1,
+    "5_s": 21.1,
+    "10_s": 4.6,
+    "17_s": 4.6
+   },
+   "end_below_80K_after_s": 2.120000000000001,
+   "end_below_60K_after_s": 3.360000000000002,
+   "end_below_40K_after_s": 4.9200000000000035,
+   "heat_in_the_steel_MJ": 10.72,
+   "steel_kg": 120.6
+  },
+  "30_m": {
+   "gas_at_the_end_of_the_pipe_K": {
+    "0.5_s": 181.3,
+    "1_s": 166.2,
+    "2_s": 139.8,
+    "5_s": 75.4,
+    "10_s": 4.6,
+    "17_s": 4.6
+   },
+   "mean_along_the_pipe_K": {
+    "0.5_s": 104.3,
+    "1_s": 93.5,
+    "2_s": 76.7,
+    "5_s": 38.2,
+    "10_s": 4.6,
+    "17_s": 4.6
+   },
+   "end_below_80K_after_s": 4.760000000000003,
+   "end_below_60K_after_s": 5.840000000000004,
+   "end_below_40K_after_s": 6.840000000000005,
+   "heat_in_the_steel_MJ": 20.05,
+   "steel_kg": 225.5
+  }
+ },
+ "hand": {
+  "40_K": {
+   "heating_needed_MW": 0.96,
+   "all_the_heat_in_the_steel_lasts_s": 5.6
+  },
+  "60_K": {
+   "heating_needed_MW": 1.48,
+   "all_the_heat_in_the_steel_lasts_s": 3.6
+  },
+  "80_K": {
+   "heating_needed_MW": 2.0,
+   "all_the_heat_in_the_steel_lasts_s": 2.7
+  }
+ },
+ "not_in_here": [
+  "heat from the room and from air freezing on the pipe",
+  "the pipe between the room and the open air is assumed, not surveyed",
+  "friction and bend losses are handbook size",
+  "liquid and gas leave at one speed and one temperature"
+ ]
+}

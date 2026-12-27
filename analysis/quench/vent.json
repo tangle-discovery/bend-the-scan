@@ -1,0 +1,151 @@
+{
+ "vent_cases": {
+  "design_DN100": {
+   "P_peak_bar_abs": 1.9637178179934818,
+   "mdot_peak_kg_s": 1.9941654496217978,
+   "Q_peak_kW": 69.498475720926,
+   "boiled_L": 1416.3104031897665,
+   "t_end_s": 300.0000000000171,
+   "heat_to_helium_MJ": 3.3085379161700703,
+   "pipe": "straight, 100 mm all the way, 8 m: a comparison, not drawn"
+  },
+  "fail_DN100": {
+   "P_peak_bar_abs": 1.3093145207585801,
+   "mdot_peak_kg_s": 1.0680742548454907,
+   "Q_peak_kW": 13.065759650604555,
+   "boiled_L": 752.370729554045,
+   "t_end_s": 300.0000000000171,
+   "heat_to_helium_MJ": 1.8467179870889876,
+   "pipe": "straight, 100 mm all the way, 8 m: a comparison, not drawn"
+  },
+  "loss_of_vacuum_6kW_m2_DN100": {
+   "P_peak_bar_abs": 4.006178003831369,
+   "mdot_peak_kg_s": 4.1587162523769265,
+   "Q_peak_kW": 106.52864228169474,
+   "boiled_L": 2055.472395729536,
+   "t_end_s": 60.00000000000378,
+   "heat_to_helium_MJ": 4.704756087297743,
+   "pipe": "straight, 100 mm all the way, 8 m: a comparison, not drawn"
+  },
+  "design_DN125": {
+   "P_peak_bar_abs": 1.513108033840915,
+   "mdot_peak_kg_s": 2.4789197937265772,
+   "Q_peak_kW": 69.50603234664321,
+   "boiled_L": 1348.5272066398215,
+   "t_end_s": 300.0000000000171,
+   "heat_to_helium_MJ": 3.308537925528977,
+   "pipe": "as drawn: neck 125 mm, then 150 mm, 8 m, two bends"
+  },
+  "fail_DN125": {
+   "P_peak_bar_abs": 1.3093145207585801,
+   "mdot_peak_kg_s": 1.8973236903529351,
+   "Q_peak_kW": 13.065759650604555,
+   "boiled_L": 751.2009036516497,
+   "t_end_s": 300.0000000000171,
+   "heat_to_helium_MJ": 1.8467179875520185,
+   "pipe": "as drawn: neck 125 mm, then 150 mm, 8 m, two bends"
+  },
+  "loss_of_vacuum_6kW_m2_DN125": {
+   "P_peak_bar_abs": 2.3523162947335594,
+   "mdot_peak_kg_s": 4.2102609948708105,
+   "Q_peak_kW": 106.52864228169474,
+   "boiled_L": 2055.472395729536,
+   "t_end_s": 60.00000000000378,
+   "heat_to_helium_MJ": 4.438201685375964,
+   "pipe": "as drawn: neck 125 mm, then 150 mm, 8 m, two bends"
+  },
+  "design_DN200": {
+   "P_peak_bar_abs": 1.3091610635805317,
+   "mdot_peak_kg_s": 4.523403755002918,
+   "Q_peak_kW": 69.53376292495263,
+   "boiled_L": 1324.674186223347,
+   "t_end_s": 300.0000000000171,
+   "heat_to_helium_MJ": 3.308537941618191,
+   "pipe": "straight, 200 mm all the way, 8 m: a comparison, not drawn"
+  },
+  "fail_DN200": {
+   "P_peak_bar_abs": 1.3093145207585801,
+   "mdot_peak_kg_s": 4.456703717322571,
+   "Q_peak_kW": 13.065759650604555,
+   "boiled_L": 750.7277002517019,
+   "t_end_s": 300.0000000000171,
+   "heat_to_helium_MJ": 1.8467179884560527,
+   "pipe": "straight, 200 mm all the way, 8 m: a comparison, not drawn"
+  },
+  "loss_of_vacuum_6kW_m2_DN200": {
+   "P_peak_bar_abs": 1.3198033436467076,
+   "mdot_peak_kg_s": 4.605168269312091,
+   "Q_peak_kW": 106.52864228169474,
+   "boiled_L": 1681.7099362859665,
+   "t_end_s": 60.00000000000378,
+   "heat_to_helium_MJ": 4.203254238216713,
+   "pipe": "straight, 200 mm all the way, 8 m: a comparison, not drawn"
+  },
+  "design_DN125_film_x2": {
+   "P_peak_bar_abs": 2.093152762288638,
+   "mdot_peak_kg_s": 3.7281701356469603,
+   "boiled_L": 1449.8798043269758
+  },
+  "design_DN125_film_half": {
+   "P_peak_bar_abs": 1.329782824097323,
+   "mdot_peak_kg_s": 1.969470430724392,
+   "boiled_L": 1332.4141858127323
+  },
+  "design_DN125_dt_half": {
+   "P_peak_bar_abs": 1.5129519517823247,
+   "mdot_peak_kg_s": 2.4785249702867884,
+   "boiled_L": 1348.5073203671463
+  },
+  "design_DN125_line_80K": {
+   "P_peak_bar_abs": 1.7666821658167549,
+   "mdot_peak_kg_s": 2.1688853882482255,
+   "boiled_L": 1380.3050324669562
+  },
+  "design_DN125_line_16m": {
+   "P_peak_bar_abs": 1.538571789194445,
+   "mdot_peak_kg_s": 2.444316442100476,
+   "boiled_L": 1351.1667100753575
+  },
+  "design_both_necks": {
+   "P_peak_bar_abs": 1.513108033840915,
+   "mdot_peak_kg_s": 2.4789197937265772,
+   "boiled_L": 1348.5272066398215
+  },
+  "design_film_x2_both_necks": {
+   "P_peak_bar_abs": 1.616016731721257,
+   "mdot_peak_kg_s": 5.524315626326724,
+   "boiled_L": 1358.4635173341176
+  },
+  "loss_of_vacuum_6kW_m2_both_necks": {
+   "P_peak_bar_abs": 1.5990844728504383,
+   "mdot_peak_kg_s": 5.443888933274173,
+   "boiled_L": 1710.5223637889367
+  },
+  "loss_of_vacuum_6kW_m2_first_blocked": {
+   "P_peak_bar_abs": 2.5591274548005734,
+   "mdot_peak_kg_s": 4.672582714266283,
+   "boiled_L": 2055.472395729536
+  }
+ },
+ "choice": {
+  "vent_id_m": 0.125,
+  "necks": 2,
+  "opens_bar_abs": [
+   1.31,
+   1.6
+  ],
+  "P_quench_bar_abs": 1.513108033840915,
+  "P_loss_of_vacuum_bar_abs": 1.5990844728504383,
+  "P_loss_of_vacuum_one_neck_blocked_bar_abs": 2.5591274548005734,
+  "vessel_design_bar_abs": 3.0,
+  "limits": "one fault: 3.0/1.3 = 2.31 bar. Two faults at once (vacuum lost and a neck blocked): 3.0 bar",
+  "pipe": "as drawn: loss number 2.92 on the area of the first neck, 2.74 on the second. The same function as in analysis/safety/relief.py",
+  "pipe_rule": {
+   "longest_m": 10,
+   "most_bends": 4,
+   "why": "As computed the double fault reaches 2.60 bar there, and 2.92 with a rougher turn, 30 kg more steel and twice the heat transfer in the pipe together. The heat of a lost vacuum, 6 kW/m2, is assumed and not among these. At 30 m it reaches 3.55, over the design pressure: a longer pipe needs a new sum. Source: analysis/quench/pipe_gas.json, field rule"
+  },
+  "ok": true,
+  "not_in_here": "gas only leaves. If liquid is thrown into the pipe the peaks are higher: analysis/safety/relief.json. The word ok speaks of gas only"
+ }
+}

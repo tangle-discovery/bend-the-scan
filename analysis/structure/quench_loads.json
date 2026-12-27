@@ -1,0 +1,668 @@
+{
+ "cls": "computed; two codes; currents from quench.py",
+ "units": "MPa, kN, s",
+ "wire_yield_MPa_assumed": 100,
+ "steel_yield_4K_MPa": 431,
+ "cases": {
+  "full_field": {
+   "quench": "fail",
+   "t_s": 0.004,
+   "T_M3_K": 4.2,
+   "reversed": [],
+   "tie_bar_MPa": {
+    "calculix": 29.326405256864472,
+    "fenicsx": 28.34330930972926
+   },
+   "web_to_S1_bobbin": {
+    "force_kN": 321.2142407038218,
+    "stress_inner_edge_MPa": 5.040812361077011,
+    "stress_outer_edge_MPa": -3.001573056577131
+   },
+   "F_kN": {
+    "M1+": -29.535087002638825,
+    "M2+": -203.90035927706592,
+    "M3+": -980.6254726324612,
+    "S1+": 321.1870657993369,
+    "S0": -3.4260147252317504e-14
+   },
+   "Fz_sum_kN": {
+    "calculix": -893.1091562147357,
+    "fenicsx": -898.0085969166579,
+    "inductance_matrix": -892.873853112829
+   },
+   "centre_tube_midgap_MPa": {
+    "calculix": -32.899592631578955,
+    "fenicsx": -32.856087220707664
+   },
+   "steel_vonMises_MPa": {
+    "thrust_flange_vonMises_MPa": 41.997137816459784,
+    "S1_outer_flange_vonMises_MPa": 68.07154713690011,
+    "S1_tube_vonMises_MPa": 74.06990394382645,
+    "web_vonMises_MPa": 23.64158014321391,
+    "centre_tube_vonMises_MPa": 64.04141186772912,
+    "M2_flange_vonMises_MPa": 42.05718964147226,
+    "M1_flange_vonMises_MPa": 50.62453488365541
+   },
+   "steel_worst_coarser_mesh_MPa": 73.2343603419898,
+   "steel_factor": 5.818827581130174,
+   "wire": {
+    "M1": {
+     "peak_hoop_on_metal_MPa": 55.718692951783865,
+     "factor": 1.7947298240921576,
+     "fenicsx_peak_MPa": 55.23721481766079,
+     "coarser_mesh_MPa": 51.021493787163905,
+     "contact_mean_MPa": -1.7716327628205129,
+     "radial_max_MPa": 11.04190925,
+     "shear_MPa": 8.269977
+    },
+    "M2": {
+     "peak_hoop_on_metal_MPa": 53.329489049573425,
+     "factor": 1.875135160343335,
+     "fenicsx_peak_MPa": 53.70804287586221,
+     "coarser_mesh_MPa": 49.735796335315406,
+     "contact_mean_MPa": -1.2277157039534883,
+     "radial_max_MPa": 13.99905,
+     "shear_MPa": 8.279045
+    },
+    "M3": {
+     "peak_hoop_on_metal_MPa": 44.18223585670889,
+     "factor": 2.26335308888211,
+     "fenicsx_peak_MPa": 45.32769924905547,
+     "coarser_mesh_MPa": 41.851519840679934,
+     "contact_mean_MPa": -0.8568186348011362,
+     "radial_max_MPa": 31.7046675,
+     "shear_MPa": 14.1515325
+    },
+    "S1": {
+     "peak_hoop_on_metal_MPa": 48.93579248965874,
+     "factor": 2.043494033965677,
+     "fenicsx_peak_MPa": 49.34136790098699,
+     "coarser_mesh_MPa": 45.04886872899431,
+     "contact_mean_MPa": -0.5021671045833334,
+     "radial_max_MPa": 25.419105,
+     "shear_MPa": 10.6128375
+    }
+   }
+  },
+  "tube_peak": {
+   "quench": "fail",
+   "t_s": 4.724,
+   "T_M3_K": 4.2,
+   "reversed": [],
+   "tie_bar_MPa": {
+    "calculix": 32.404626544908425,
+    "fenicsx": 31.37980347425695
+   },
+   "web_to_S1_bobbin": {
+    "force_kN": 351.4981591029336,
+    "stress_inner_edge_MPa": 5.592594785674229,
+    "stress_outer_edge_MPa": -3.3593712748410107
+   },
+   "F_kN": {
+    "M1+": -85.44044415570002,
+    "M2+": -586.6059964346834,
+    "M3+": -597.103846306017,
+    "S1+": 351.4785879659617,
+    "S0": -2.687974066700072e-14
+   },
+   "Fz_sum_kN": {
+    "calculix": -917.9440838228965,
+    "fenicsx": -918.9896178101179,
+    "inductance_matrix": -917.6716989304388
+   },
+   "centre_tube_midgap_MPa": {
+    "calculix": -33.901854100877195,
+    "fenicsx": -33.80258686575158
+   },
+   "steel_vonMises_MPa": {
+    "thrust_flange_vonMises_MPa": 49.65270829181934,
+    "S1_outer_flange_vonMises_MPa": 83.17323519844659,
+    "S1_tube_vonMises_MPa": 82.01140816459906,
+    "web_vonMises_MPa": 28.714709238409025,
+    "centre_tube_vonMises_MPa": 65.17048150609162,
+    "M2_flange_vonMises_MPa": 41.17473948301552,
+    "M1_flange_vonMises_MPa": 50.566455639230696
+   },
+   "steel_worst_coarser_mesh_MPa": 81.52003431469142,
+   "steel_factor": 5.181955456844483,
+   "wire": {
+    "M1": {
+     "peak_hoop_on_metal_MPa": 55.89221229155895,
+     "factor": 1.7891580222009278,
+     "fenicsx_peak_MPa": 55.40620414211613,
+     "coarser_mesh_MPa": 51.179414135212,
+     "contact_mean_MPa": -1.7696397115384614,
+     "radial_max_MPa": 10.97443,
+     "shear_MPa": 8.573687
+    },
+    "M2": {
+     "peak_hoop_on_metal_MPa": 52.49363196580921,
+     "factor": 1.9049929725787162,
+     "fenicsx_peak_MPa": 52.88080902502585,
+     "coarser_mesh_MPa": 48.896308930648914,
+     "contact_mean_MPa": -1.2813221451744188,
+     "radial_max_MPa": 14.1084375,
+     "shear_MPa": 8.5225055
+    },
+    "M3": {
+     "peak_hoop_on_metal_MPa": 37.83409895941055,
+     "factor": 2.6431183178772866,
+     "fenicsx_peak_MPa": 38.843237684244166,
+     "coarser_mesh_MPa": 35.80607448940021,
+     "contact_mean_MPa": -1.4329415403409094,
+     "radial_max_MPa": 32.853695,
+     "shear_MPa": 13.933345
+    },
+    "S1": {
+     "peak_hoop_on_metal_MPa": 46.15694155086608,
+     "factor": 2.1665213647181876,
+     "fenicsx_peak_MPa": 46.5710064066872,
+     "coarser_mesh_MPa": 41.522516106515,
+     "contact_mean_MPa": -0.7550626145833333,
+     "radial_max_MPa": 26.4728425,
+     "shear_MPa": 10.7214225
+    }
+   }
+  },
+  "M2_peak": {
+   "quench": "fail",
+   "t_s": 8.244,
+   "T_M3_K": 4.2,
+   "reversed": [],
+   "tie_bar_MPa": {
+    "calculix": 30.04310308700367,
+    "fenicsx": 29.02123490292621
+   },
+   "web_to_S1_bobbin": {
+    "force_kN": 318.56677199575597,
+    "stress_inner_edge_MPa": 5.167574761403844,
+    "stress_outer_edge_MPa": -3.1413480056539624
+   },
+   "F_kN": {
+    "M1+": -120.77702280123845,
+    "M2+": -826.6144462201198,
+    "M3+": -195.85682498717352,
+    "S1+": 318.56791098947036,
+    "S0": -1.550966054992452e-14
+   },
+   "Fz_sum_kN": {
+    "calculix": -824.9490174202664,
+    "fenicsx": -824.2617612376947,
+    "inductance_matrix": -824.6803830190614
+   },
+   "centre_tube_midgap_MPa": {
+    "calculix": -32.03831899122807,
+    "fenicsx": -31.92844638132931
+   },
+   "steel_vonMises_MPa": {
+    "thrust_flange_vonMises_MPa": 53.82043677824703,
+    "S1_outer_flange_vonMises_MPa": 94.40904562933451,
+    "S1_tube_vonMises_MPa": 89.23332177785677,
+    "web_vonMises_MPa": 32.40685956036238,
+    "centre_tube_vonMises_MPa": 65.82509432812809,
+    "M2_flange_vonMises_MPa": 42.27807063771062,
+    "M1_flange_vonMises_MPa": 51.938768240155554
+   },
+   "steel_worst_coarser_mesh_MPa": 92.29957954804149,
+   "steel_factor": 4.5652405140517685,
+   "wire": {
+    "M1": {
+     "peak_hoop_on_metal_MPa": 54.92304993536711,
+     "factor": 1.820729185973448,
+     "fenicsx_peak_MPa": 54.42343538988363,
+     "coarser_mesh_MPa": 50.12221024754395,
+     "contact_mean_MPa": -1.8667474423076922,
+     "radial_max_MPa": 10.9188115,
+     "shear_MPa": 8.916984
+    },
+    "M2": {
+     "peak_hoop_on_metal_MPa": 50.816618140835054,
+     "factor": 1.9678601933496696,
+     "fenicsx_peak_MPa": 51.20914198850815,
+     "coarser_mesh_MPa": 47.18320021652016,
+     "contact_mean_MPa": -1.3876123918023255,
+     "radial_max_MPa": 14.2561575,
+     "shear_MPa": 8.672101
+    },
+    "M3": {
+     "peak_hoop_on_metal_MPa": 35.76694368536711,
+     "factor": 2.795877693092121,
+     "fenicsx_peak_MPa": 36.72534756743644,
+     "coarser_mesh_MPa": 33.82987722498707,
+     "contact_mean_MPa": -1.6198126785795455,
+     "radial_max_MPa": 32.9805575,
+     "shear_MPa": 13.6914225
+    },
+    "S1": {
+     "peak_hoop_on_metal_MPa": 44.230124427998966,
+     "factor": 2.260902524992606,
+     "fenicsx_peak_MPa": 44.6487856266716,
+     "coarser_mesh_MPa": 38.97574738883144,
+     "contact_mean_MPa": -0.9562050458333335,
+     "radial_max_MPa": 27.326775,
+     "shear_MPa": 10.78699
+    }
+   }
+  },
+  "M2_peak_M3_warm": {
+   "quench": "fail",
+   "t_s": 8.244,
+   "T_M3_K": 84.725,
+   "reversed": [],
+   "tie_bar_MPa": {
+    "calculix": 29.589860465941396,
+    "fenicsx": 28.529993902525323
+   },
+   "web_to_S1_bobbin": {
+    "force_kN": 318.5724729852909,
+    "stress_inner_edge_MPa": 5.3383893828172235,
+    "stress_outer_edge_MPa": -3.3082769630673377
+   },
+   "F_kN": {
+    "M1+": -120.77702280123845,
+    "M2+": -826.6144462201198,
+    "M3+": -195.85682498717352,
+    "S1+": 318.56791098947036,
+    "S0": -1.550966054992452e-14
+   },
+   "Fz_sum_kN": {
+    "calculix": -824.9490174202664,
+    "fenicsx": -824.2617612376947,
+    "inductance_matrix": -824.6803830190614
+   },
+   "centre_tube_midgap_MPa": {
+    "calculix": -31.925117017543858,
+    "fenicsx": -31.814934972156962
+   },
+   "steel_vonMises_MPa": {
+    "thrust_flange_vonMises_MPa": 44.45292243189336,
+    "S1_outer_flange_vonMises_MPa": 95.10686419556593,
+    "S1_tube_vonMises_MPa": 89.87784326234292,
+    "web_vonMises_MPa": 30.729135188388117,
+    "centre_tube_vonMises_MPa": 65.56858138042512,
+    "M2_flange_vonMises_MPa": 42.619899816489784,
+    "M1_flange_vonMises_MPa": 51.89497512277998
+   },
+   "steel_worst_coarser_mesh_MPa": 92.99419999876568,
+   "steel_factor": 4.531744408203231,
+   "wire": {
+    "M1": {
+     "peak_hoop_on_metal_MPa": 54.907775922634436,
+     "factor": 1.8212356687129512,
+     "fenicsx_peak_MPa": 54.40814110924332,
+     "coarser_mesh_MPa": 50.10948329239917,
+     "contact_mean_MPa": -1.8672415384615384,
+     "radial_max_MPa": 10.91978,
+     "shear_MPa": 8.9279335
+    },
+    "M2": {
+     "peak_hoop_on_metal_MPa": 50.8847554033092,
+     "factor": 1.9652251289685216,
+     "fenicsx_peak_MPa": 51.27160333056716,
+     "coarser_mesh_MPa": 47.22329206954498,
+     "contact_mean_MPa": -1.4071659295930232,
+     "radial_max_MPa": 14.2127825,
+     "shear_MPa": 8.6176115
+    },
+    "M3": {
+     "peak_hoop_on_metal_MPa": 3.172220790298604,
+     "factor": 31.523656961653955,
+     "fenicsx_peak_MPa": 3.456079266498032,
+     "coarser_mesh_MPa": 2.2756131888249738,
+     "contact_mean_MPa": -1.482876774431818,
+     "radial_max_MPa": 11.570569,
+     "shear_MPa": 4.513354
+    },
+    "S1": {
+     "peak_hoop_on_metal_MPa": 44.85214255590744,
+     "factor": 2.2295478945147758,
+     "fenicsx_peak_MPa": 45.272974740743294,
+     "coarser_mesh_MPa": 39.56990065117632,
+     "contact_mean_MPa": -0.9504887304861113,
+     "radial_max_MPa": 27.4143725,
+     "shear_MPa": 10.8071575
+    }
+   }
+  },
+  "S1_reversed": {
+   "quench": "M2_fail",
+   "t_s": 12.004,
+   "T_M3_K": 4.2,
+   "reversed": [
+    "M1",
+    "M2",
+    "S1"
+   ],
+   "tie_bar_MPa": {
+    "calculix": -2.5529530315985807,
+    "fenicsx": -3.274575025997855
+   },
+   "web_to_S1_bobbin": {
+    "force_kN": -70.3783148141639,
+    "stress_inner_edge_MPa": -1.0654740192463175,
+    "stress_outer_edge_MPa": 0.6195536817296333
+   },
+   "F_kN": {
+    "M1+": 7.632092715536972,
+    "M2+": 56.07474134641462,
+    "M3+": -40.00784940765767,
+    "S1+": -70.26098995222567,
+    "S0": -3.62477125006678e-15
+   },
+   "Fz_sum_kN": {
+    "calculix": -46.572546387552464,
+    "fenicsx": -52.23091749017797,
+    "inductance_matrix": -46.562005297931755
+   },
+   "centre_tube_midgap_MPa": {
+    "calculix": -13.48214100971491,
+    "fenicsx": -13.546529967320927
+   },
+   "steel_vonMises_MPa": {
+    "thrust_flange_vonMises_MPa": 48.31848260811156,
+    "S1_outer_flange_vonMises_MPa": 77.7743352242075,
+    "S1_tube_vonMises_MPa": 85.71236989511084,
+    "web_vonMises_MPa": 34.66441715562201,
+    "centre_tube_vonMises_MPa": 66.43483921856551,
+    "M2_flange_vonMises_MPa": 45.96361271382138,
+    "M1_flange_vonMises_MPa": 53.18216492747252,
+    "S1_inner_flange_vonMises_MPa": 51.495481277336694,
+    "M1_outer_cheek_vonMises_MPa": 54.86002243171138,
+    "M2_outer_cheek_vonMises_MPa": 44.339454239676826
+   },
+   "steel_worst_coarser_mesh_MPa": 84.85608060857764,
+   "steel_factor": 5.028445725248636,
+   "wire": {
+    "M1": {
+     "peak_hoop_on_metal_MPa": 49.7893289862332,
+     "factor": 2.0084624966054494,
+     "fenicsx_peak_MPa": 49.176298113103705,
+     "coarser_mesh_MPa": 44.366315625,
+     "contact_mean_MPa": -2.4545017756410257,
+     "radial_max_MPa": 11.510288,
+     "shear_MPa": 8.7652395
+    },
+    "M2": {
+     "peak_hoop_on_metal_MPa": 48.79851247414685,
+     "factor": 2.049242793066272,
+     "fenicsx_peak_MPa": 49.81956623841634,
+     "coarser_mesh_MPa": 44.87216626163392,
+     "contact_mean_MPa": -1.8085055996511628,
+     "radial_max_MPa": 14.347565,
+     "shear_MPa": 12.0038375
+    },
+    "M3": {
+     "peak_hoop_on_metal_MPa": 42.06258397589193,
+     "factor": 2.37740981527228,
+     "fenicsx_peak_MPa": 43.1816478092253,
+     "coarser_mesh_MPa": 39.6244915670243,
+     "contact_mean_MPa": -0.9771006540284091,
+     "radial_max_MPa": 31.39289,
+     "shear_MPa": 13.9660075
+    },
+    "S1": {
+     "peak_hoop_on_metal_MPa": 48.50623414393744,
+     "factor": 2.0615906751956854,
+     "fenicsx_peak_MPa": 47.793089671910295,
+     "coarser_mesh_MPa": 45.23876478800413,
+     "contact_mean_MPa": -0.8531402169375002,
+     "radial_max_MPa": 26.017965,
+     "shear_MPa": 10.78722875
+    }
+   }
+  },
+  "M2_reversed": {
+   "quench": "M2_fail",
+   "t_s": 6.564,
+   "T_M3_K": 4.2,
+   "reversed": [
+    "M1",
+    "M2"
+   ],
+   "tie_bar_MPa": {
+    "calculix": 4.208131781238397,
+    "fenicsx": 3.4433194975957835
+   },
+   "web_to_S1_bobbin": {
+    "force_kN": 14.443420622502163,
+    "stress_inner_edge_MPa": 0.2568689158937363,
+    "stress_outer_edge_MPa": -0.16449324622709582
+   },
+   "F_kN": {
+    "M1+": 14.573053278366965,
+    "M2+": 108.88858971546668,
+    "M3+": -320.1418605812431,
+    "S1+": 14.513999490954104,
+    "S0": -1.1613570910138688e-14
+   },
+   "Fz_sum_kN": {
+    "calculix": -182.20685622082868,
+    "fenicsx": -189.11591489823545,
+    "inductance_matrix": -182.16621809645537
+   },
+   "centre_tube_midgap_MPa": {
+    "calculix": -16.78483209859649,
+    "fenicsx": -16.845498789996853
+   },
+   "steel_vonMises_MPa": {
+    "thrust_flange_vonMises_MPa": 45.89086954116696,
+    "S1_outer_flange_vonMises_MPa": 71.13493299488542,
+    "S1_tube_vonMises_MPa": 75.43460855376073,
+    "web_vonMises_MPa": 28.72243364411039,
+    "centre_tube_vonMises_MPa": 59.72425654377156,
+    "M2_flange_vonMises_MPa": 44.4165931600867,
+    "M1_flange_vonMises_MPa": 51.69371417628972,
+    "M1_outer_cheek_vonMises_MPa": 53.01266081632511,
+    "M2_outer_cheek_vonMises_MPa": 44.16066738772194
+   },
+   "steel_worst_coarser_mesh_MPa": 74.69081918531968,
+   "steel_factor": 5.713557851802664,
+   "wire": {
+    "M1": {
+     "peak_hoop_on_metal_MPa": 50.65917276208634,
+     "factor": 1.9739761734688384,
+     "fenicsx_peak_MPa": 50.064596215783055,
+     "coarser_mesh_MPa": 45.36381781605481,
+     "contact_mean_MPa": -2.3685214294871795,
+     "radial_max_MPa": 11.44003325,
+     "shear_MPa": 8.55363575
+    },
+    "M2": {
+     "peak_hoop_on_metal_MPa": 49.443620776240955,
+     "factor": 2.0225056019370813,
+     "fenicsx_peak_MPa": 50.42044442629397,
+     "coarser_mesh_MPa": 45.668989757303514,
+     "contact_mean_MPa": -1.7439010657558136,
+     "radial_max_MPa": 14.3254125,
+     "shear_MPa": 11.930475
+    },
+    "M3": {
+     "peak_hoop_on_metal_MPa": 43.38873436853671,
+     "factor": 2.3047457238696247,
+     "fenicsx_peak_MPa": 44.532483667768,
+     "coarser_mesh_MPa": 40.92294652759824,
+     "contact_mean_MPa": -0.8753174045454544,
+     "radial_max_MPa": 31.365965,
+     "shear_MPa": 14.094205
+    },
+    "S1": {
+     "peak_hoop_on_metal_MPa": 47.45331609035678,
+     "factor": 2.1073342863876587,
+     "fenicsx_peak_MPa": 47.85945618750171,
+     "coarser_mesh_MPa": 42.96918648687952,
+     "contact_mean_MPa": -0.6675399706263888,
+     "radial_max_MPa": 25.99494,
+     "shear_MPa": 10.602125
+    }
+   }
+  },
+  "bound_S1_pair_only": {
+   "quench": "bound, not reached",
+   "t_s": null,
+   "T_M3_K": 4.2,
+   "reversed": [
+    "S1"
+   ],
+   "tie_bar_MPa": {
+    "calculix": -8.639070386472277,
+    "fenicsx": -9.376365559673287
+   },
+   "web_to_S1_bobbin": {
+    "force_kN": -145.90398472305307,
+    "stress_inner_edge_MPa": -2.390650602662183,
+    "stress_outer_edge_MPa": 1.4620974094288424
+   },
+   "F_kN": {
+    "M1+": -0.0,
+    "M2+": -0.0,
+    "M3+": 0.0,
+    "S1+": -145.7473458403128,
+    "S0": -0.0
+   },
+   "Fz_sum_kN": {
+    "calculix": -145.75045930554032,
+    "fenicsx": -148.5284511976252,
+    "inductance_matrix": -145.7473458403128
+   },
+   "centre_tube_midgap_MPa": {
+    "calculix": -14.18786203269737,
+    "fenicsx": -14.21274984989649
+   },
+   "steel_vonMises_MPa": {
+    "thrust_flange_vonMises_MPa": 54.99074043007302,
+    "S1_outer_flange_vonMises_MPa": 75.24240672213642,
+    "S1_tube_vonMises_MPa": 85.24689168161972,
+    "web_vonMises_MPa": 37.908127334174495,
+    "centre_tube_vonMises_MPa": 72.70579859279748,
+    "M2_flange_vonMises_MPa": 54.13953086252311,
+    "M1_flange_vonMises_MPa": 62.475280741174906,
+    "S1_inner_flange_vonMises_MPa": 52.34922660847967
+   },
+   "steel_worst_coarser_mesh_MPa": 84.31807537335065,
+   "steel_factor": 5.055902819421261,
+   "wire": {
+    "M1": {
+     "peak_hoop_on_metal_MPa": 48.156012336801965,
+     "factor": 2.0765839019352863,
+     "fenicsx_peak_MPa": 47.595056035144744,
+     "coarser_mesh_MPa": 42.89266087771458,
+     "contact_mean_MPa": -2.4541984551282052,
+     "radial_max_MPa": 11.27234875,
+     "shear_MPa": 9.11543375
+    },
+    "M2": {
+     "peak_hoop_on_metal_MPa": 45.9879135874483,
+     "factor": 2.1744843851166467,
+     "fenicsx_peak_MPa": 46.37087603375772,
+     "coarser_mesh_MPa": 42.185264935043946,
+     "contact_mean_MPa": -1.7045007138372092,
+     "radial_max_MPa": 14.5463225,
+     "shear_MPa": 8.13560575
+    },
+    "M3": {
+     "peak_hoop_on_metal_MPa": 35.7088113317606,
+     "factor": 2.8004292573877048,
+     "fenicsx_peak_MPa": 36.656310904906256,
+     "coarser_mesh_MPa": 33.79848758725439,
+     "contact_mean_MPa": -1.6138156904034093,
+     "radial_max_MPa": 32.89998,
+     "shear_MPa": 13.606885
+    },
+    "S1": {
+     "peak_hoop_on_metal_MPa": 47.931785163521205,
+     "factor": 2.086298260305682,
+     "fenicsx_peak_MPa": 47.183508734772666,
+     "coarser_mesh_MPa": 44.53957387054033,
+     "contact_mean_MPa": -0.8149568060416666,
+     "radial_max_MPa": 25.86675,
+     "shear_MPa": 11.040373
+    }
+   }
+  },
+  "bound_M3_and_S1_full": {
+   "quench": "bound, not reached",
+   "t_s": null,
+   "T_M3_K": 4.2,
+   "reversed": [
+    "M3",
+    "S1"
+   ],
+   "tie_bar_MPa": {
+    "calculix": -12.982996956005495,
+    "fenicsx": -13.097260958253951
+   },
+   "web_to_S1_bobbin": {
+    "force_kN": -191.3119957795778,
+    "stress_inner_edge_MPa": -3.191009215257853,
+    "stress_outer_edge_MPa": 1.9722027097411603
+   },
+   "F_kN": {
+    "M1+": 0.0,
+    "M2+": 0.0,
+    "M3+": 166.97199761721842,
+    "S1+": -191.1702375757667,
+    "S0": -0.0
+   },
+   "Fz_sum_kN": {
+    "calculix": -24.206873456373753,
+    "fenicsx": -22.11692022796843,
+    "inductance_matrix": -24.19823995854827
+   },
+   "centre_tube_midgap_MPa": {
+    "calculix": -11.73875326864035,
+    "fenicsx": -11.780351548229891
+   },
+   "steel_vonMises_MPa": {
+    "thrust_flange_vonMises_MPa": 49.330318336959394,
+    "S1_outer_flange_vonMises_MPa": 60.05542022407881,
+    "S1_tube_vonMises_MPa": 76.24579420260122,
+    "web_vonMises_MPa": 34.1924880021583,
+    "centre_tube_vonMises_MPa": 77.12871593159883,
+    "M2_flange_vonMises_MPa": 55.44356149607252,
+    "M1_flange_vonMises_MPa": 63.590347208474206,
+    "S1_inner_flange_vonMises_MPa": 50.60008625186615,
+    "M3_keeper_vonMises_MPa": 56.54995045579255
+   },
+   "steel_worst_coarser_mesh_MPa": 75.16859475502565,
+   "steel_factor": 5.588061395735279,
+   "wire": {
+    "M1": {
+     "peak_hoop_on_metal_MPa": 48.121184032445704,
+     "factor": 2.078086855314595,
+     "fenicsx_peak_MPa": 47.42826224653285,
+     "coarser_mesh_MPa": 42.74211505299897,
+     "contact_mean_MPa": -2.4709063012820516,
+     "radial_max_MPa": 11.2925955,
+     "shear_MPa": 9.36644025
+    },
+    "M2": {
+     "peak_hoop_on_metal_MPa": 46.01893658221303,
+     "factor": 2.173018488190173,
+     "fenicsx_peak_MPa": 46.39999503874721,
+     "coarser_mesh_MPa": 42.098562205920366,
+     "contact_mean_MPa": -1.7311109075581397,
+     "radial_max_MPa": 14.4916225,
+     "shear_MPa": 8.05750775
+    },
+    "M3": {
+     "peak_hoop_on_metal_MPa": 39.574939214387285,
+     "factor": 2.5268516385653843,
+     "fenicsx_peak_MPa": 41.841655808215826,
+     "coarser_mesh_MPa": 32.74342522783092,
+     "contact_mean_MPa": -1.3365088703693182,
+     "radial_max_MPa": 34.4411625,
+     "shear_MPa": 16.6315225
+    },
+    "S1": {
+     "peak_hoop_on_metal_MPa": 50.49819427837384,
+     "factor": 1.9802688280049177,
+     "fenicsx_peak_MPa": 50.8859158706977,
+     "coarser_mesh_MPa": 47.15611307846432,
+     "contact_mean_MPa": -0.6041481223611112,
+     "radial_max_MPa": 25.0172575,
+     "shear_MPa": 10.54790675
+    }
+   }
+  }
+ }
+}

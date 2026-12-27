@@ -1,0 +1,35 @@
+{
+ "cls": "computed (marker_ghost.py)",
+ "lines": {
+  "heights_with_copy_in_brain": 10,
+  "of": 13,
+  "copy_moved_mm": [
+   -128,
+   0
+  ],
+  "copy_strength_white_matter_is_1": [
+   0.09,
+   0.3
+  ],
+  "brighter_or_darker": [
+   -0.3,
+   -0.09
+  ]
+ },
+ "shifted": {
+  "heights_with_copy_in_brain": 11,
+  "of": 13,
+  "copy_moved_mm": [
+   -128,
+   -88
+  ],
+  "copy_strength_white_matter_is_1": [
+   0.03,
+   0.28
+  ],
+  "brighter_or_darker": [
+   -0.25,
+   -0.03
+  ]
+ }
+}

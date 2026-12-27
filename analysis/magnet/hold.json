@@ -1,0 +1,69 @@
+{
+ "what": "pull along the bore (tonnes, + is away from the centre for + coils) and change of force per millimetre of movement (kg per mm; + pushes it further, - pulls it back)",
+ "cls": "computed, analysis/em.py; rigid coils, fixed current",
+ "coils": {
+  "M1+": {
+   "pull_t": -3.02,
+   "along_kg_per_mm": 776.7,
+   "sideways_kg_per_mm": -388.3,
+   "laplace_check": 0.9999,
+   "magnet_json_t": -3.01
+  },
+  "M1-": {
+   "pull_t": 3.02,
+   "along_kg_per_mm": 776.7,
+   "sideways_kg_per_mm": -388.3,
+   "laplace_check": 0.9999,
+   "magnet_json_t": 3.01
+  },
+  "M2+": {
+   "pull_t": -20.8,
+   "along_kg_per_mm": 767.8,
+   "sideways_kg_per_mm": -383.9,
+   "laplace_check": 1.0,
+   "magnet_json_t": -20.79
+  },
+  "M2-": {
+   "pull_t": 20.8,
+   "along_kg_per_mm": 767.8,
+   "sideways_kg_per_mm": -383.9,
+   "laplace_check": 1.0,
+   "magnet_json_t": 20.79
+  },
+  "M3+": {
+   "pull_t": -100.01,
+   "along_kg_per_mm": 796.8,
+   "sideways_kg_per_mm": -398.4,
+   "laplace_check": 1.0,
+   "magnet_json_t": -99.98
+  },
+  "M3-": {
+   "pull_t": 100.01,
+   "along_kg_per_mm": 796.8,
+   "sideways_kg_per_mm": -398.4,
+   "laplace_check": 1.0,
+   "magnet_json_t": 99.98
+  },
+  "S1+": {
+   "pull_t": 32.75,
+   "along_kg_per_mm": 284.9,
+   "sideways_kg_per_mm": -142.4,
+   "laplace_check": 1.0,
+   "magnet_json_t": 32.75
+  },
+  "S1-": {
+   "pull_t": -32.75,
+   "along_kg_per_mm": 284.9,
+   "sideways_kg_per_mm": -142.4,
+   "laplace_check": 1.0,
+   "magnet_json_t": -32.75
+  },
+  "S0": {
+   "pull_t": -0.0,
+   "along_kg_per_mm": 37.6,
+   "sideways_kg_per_mm": -18.8,
+   "laplace_check": 1.0,
+   "magnet_json_t": -0.0
+  }
+ }
+}

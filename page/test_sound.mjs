@@ -1,0 +1,2 @@
+// the browser's synthesiser against the Python check vector in analysis/gradient/sound.json
+import fs from 'fs'; import {synth} from './src/sound.js'; const D=JSON.parse(fs.readFileSync(new URL('../analysis/gradient/sound.json',import.meta.url))),c=D.check; const y=synth(D,c.sequence,c.fs,{n:c.fs,once:true,gy:c.gy_factor,all:true}); let e=0,t=0; c.p_Pa.forEach((p,k)=>{e+=(y[c.every*(k+1)-1]-p)**2;t+=p*p;}); const v=Math.sqrt(e/t); console.log('sound: relative rms difference',v.toExponential(2)); process.exit(v<1e-2?0:1);

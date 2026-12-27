@@ -1,0 +1,13 @@
+{
+ "B0_one_loop_per_coil_T": 1.4991737367597942,
+ "B0_thin_solenoids_T": 1.5003846964775218,
+ "energy_self_MJ": 3.756295162646384,
+ "energy_mutual_MJ": -0.43957290814163724,
+ "energy_MJ": 3.3167222545047466,
+ "M3_straight_bar_T": 3.2967400186629185,
+ "M3_curvature_T": 0.6996155101600512,
+ "M3_other_coils_on_axis_T": 0.09813253012842418,
+ "M3_peak_T": 4.094488058951394,
+ "M3_1mm_axial_gradient_ppm_at_22p5cm": 409.68551805479166,
+ "field_of_1mm_shift_as_slope_mT_per_m": 2.7312367870319445
+}

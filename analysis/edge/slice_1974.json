@@ -1,0 +1,13 @@
+{
+ "cls": "computed (slice_1974.py)",
+ "flip_30": {
+  "signal_left_at_end_of_pulse": 0.0017,
+  "brightest_later_if_gradient_stays_on": 0.0017,
+  "signal_with_reversed_gradient": 1.0
+ },
+ "flip_90": {
+  "signal_left_at_end_of_pulse": 0.0171,
+  "brightest_later_if_gradient_stays_on": 0.0171,
+  "signal_with_reversed_gradient": 1.0
+ }
+}

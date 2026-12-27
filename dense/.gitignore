@@ -1,0 +1,6 @@
+export/
+export/cut/
+__pycache__/
+*.tmp.npz
+clash.json
+fits.json

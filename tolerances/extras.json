@@ -1,0 +1,129 @@
+{
+ "assumed_hoop_modulus_GPa": 100,
+ "growth_mm": {
+  "M1+": 0.152,
+  "M1-": 0.152,
+  "M2+": 0.124,
+  "M2-": 0.124,
+  "M3+": 0.107,
+  "M3-": 0.107,
+  "S1+": 0.507,
+  "S1-": 0.507,
+  "S0": 0.344
+ },
+ "note_free_growth": "growth_mm is each coil alone, no former: an upper bound",
+ "energised_displacement_from_structure_fem": {
+  "free_EM_h3": {
+   "coils": {
+    "M1": {
+     "radial_mm": 0.145,
+     "axial_mm": -0.0099
+    },
+    "M2": {
+     "radial_mm": 0.1238,
+     "axial_mm": -0.0347
+    },
+    "M3": {
+     "radial_mm": 0.1218,
+     "axial_mm": -0.0669
+    },
+    "S1": {
+     "radial_mm": 0.4927,
+     "axial_mm": 0.1252
+    }
+   },
+   "ppm_pp": 31.96168506755103,
+   "centre_ppm": 133.0166596775106
+  },
+  "bonded_EM_h3": {
+   "coils": {
+    "M1": {
+     "radial_mm": 0.0453,
+     "axial_mm": -0.0096
+    },
+    "M2": {
+     "radial_mm": 0.0445,
+     "axial_mm": -0.0334
+    },
+    "M3": {
+     "radial_mm": 0.0594,
+     "axial_mm": -0.0692
+    },
+    "S1": {
+     "radial_mm": 0.1226,
+     "axial_mm": 0.0263
+    }
+   },
+   "ppm_pp": 6.510830508375847,
+   "centre_ppm": 129.7689101724245
+  },
+  "banded_energised_h3": {
+   "coils": {
+    "M1": {
+     "radial_mm": 0.042,
+     "axial_mm": -0.0094
+    },
+    "M2": {
+     "radial_mm": 0.0417,
+     "axial_mm": -0.0328
+    },
+    "M3": {
+     "radial_mm": 0.0557,
+     "axial_mm": -0.0665
+    },
+    "S1": {
+     "radial_mm": 0.1116,
+     "axial_mm": 0.033
+    }
+   },
+   "ppm_pp": 7.68965631874525,
+   "centre_ppm": 129.78308856905514
+  },
+  "banded_as_bolted": {
+   "coils": {
+    "M1": {
+     "radial_mm": 0.042,
+     "axial_mm": -0.0094
+    },
+    "M2": {
+     "radial_mm": 0.0417,
+     "axial_mm": -0.0328
+    },
+    "M3": {
+     "radial_mm": 0.0557,
+     "axial_mm": -0.0665
+    },
+    "S1": {
+     "radial_mm": 0.1116,
+     "axial_mm": 0.1675
+    }
+   },
+   "ppm_pp": 16.9083532377945,
+   "centre_ppm": 198.6119885562481,
+   "ppm_pp_with_design": 22.234976479106706,
+   "source": "analysis/structure/coil_shift.json"
+  }
+ },
+ "energised_growth_ppm_pp": 51.948432093056404,
+ "energised_growth_centre_ppm": -50.16667126361637,
+ "M3_pair_squeezed_0p1mm_each_ppm_pp": 35.54786486764198,
+ "L_H": 46.19058559411817,
+ "drift_ppm_per_hour_per_nanoohm": 0.0779379597313098,
+ "resistance_for_0p1_ppm_per_hour_ohm": 1.2830718220588381e-09,
+ "assumed": {
+  "joints": 24,
+  "ohm_each": 1e-11
+ },
+ "drift_ppm_per_hour_assumed_joints": 0.018705110335514353,
+ "field_lost_per_year_ppm": 163.9689972011188,
+ "published_7T_measured_drift_ppm_per_hour": 0.0494,
+ "published_7T_implied_resistance_ohm": [
+  2.900328888888889e-09,
+  3.3935055555555555e-09
+ ],
+ "linear_model_check": {
+  "exact_ppm_pp": 530.0952988572805,
+  "linear_ppm_pp": 530.218306532284,
+  "largest_difference_ppm": 0.5421496186624495
+ }
+}

@@ -1,0 +1,919 @@
+{
+ "what": "The shield coil force both ways: what carries it, by hand, in two whole-magnet codes and in a contact model of the screwed joints. Collects quench_loads.json, web3d.json, joint3d.json, force_signs.json -> shield_reversal.json",
+ "cls": "computed; contact friction 0.2 and nut factor 0.20 assumed; 316L yield 431 MPa at 4 K published, 170 MPa warm from memory",
+ "why_it_turns": {
+  "full_field_kN": {
+   "main coils push out": 534.2,
+   "twin pulls in": -145.7,
+   "centre coil pulls in": -67.3,
+   "net": 321.2
+  },
+  "source": "analysis/magnet/pairs.json",
+  "worst_quench": {
+   "normal_kN": 321.1883004905014,
+   "reversed_kN": -70.26098995222567,
+   "reversed_case": "M2_fail",
+   "at_s": 12.004,
+   "with_normal_kN": 351.7091418678205,
+   "with_normal_case": "fail_fine"
+  },
+  "M3_then_kN": -40.0,
+  "note": "M3 keeps its full current at that instant, but not its 981 kN: the coils that pulled it in are nearly empty, so 40 kN are left. The other coils that turn: M2 by 109 kN at 6.6 s and M1 by 15 kN. M3 never turns in any case run; it comes within 37 kN of it",
+  "others": {
+   "M1+": {
+    "normal_kN": -29.535200539934834,
+    "reversed_kN": 14.576148546270614,
+    "reversed_case": "M2_fail",
+    "at_s": 6.604,
+    "with_normal_kN": -120.83434370894722,
+    "with_normal_case": "fail_fine"
+   },
+   "M2+": {
+    "normal_kN": -203.9011431005721,
+    "reversed_kN": 108.88858971546668,
+    "reversed_case": "M2_fail",
+    "at_s": 6.564,
+    "with_normal_kN": -826.9999851106182,
+    "with_normal_case": "fail_fine"
+   },
+   "M3+": {
+    "normal_kN": -980.6292423035839,
+    "reversed_kN": 0.0,
+    "reversed_case": "M1_design",
+    "at_s": 14.644,
+    "with_normal_kN": -980.7958662977488,
+    "with_normal_case": "S1_fail"
+   },
+   "S1+": {
+    "normal_kN": 321.1883004905014,
+    "reversed_kN": -70.26098995222567,
+    "reversed_case": "M2_fail",
+    "at_s": 12.004,
+    "with_normal_kN": 351.7091418678205,
+    "with_normal_case": "fail_fine"
+   }
+  },
+  "bounds": {
+   "M1+": {
+    "reversed_kN": 10.93236195453549,
+    "sections_at_full_current": [
+     "M3+ M3-",
+     "M1+ M1- M2+ M2- S0"
+    ]
+   },
+   "M2+": {
+    "reversed_kN": 0,
+    "sections_at_full_current": null
+   },
+   "M3+": {
+    "reversed_kN": 166.97199761721842,
+    "sections_at_full_current": [
+     "M3+ M3-",
+     "S1+ S1-"
+    ]
+   },
+   "S1+": {
+    "reversed_kN": -191.17023757576666,
+    "sections_at_full_current": [
+     "M3+ M3-",
+     "S1+ S1-"
+    ]
+   }
+  }
+ },
+ "load_path": {
+  "outward": [
+   "coil_S1p",
+   "25 mm outer flange of s1_bobbin_p",
+   "bobbin tube in tension",
+   "inner flange, lifted off the web",
+   "36 bolts_s1 in tension",
+   "web_p in bending between the screw circle (875 mm) and the bars (828 mm)",
+   "12 bolts_tie in tension",
+   "12 tie_bars in tension",
+   "the same parts of the other end"
+  ],
+  "inward": [
+   "coil_S1p, held first by the grip of its band on the bobbin",
+   "inner flange of s1_bobbin_p",
+   "pressed flat on web_p; the M12 only keep it in place",
+   "web_p, bending the other way",
+   "end faces of the tie_bars, in contact; the M20 only keep them in place",
+   "12 tie_bars in compression",
+   "the same parts of the other end"
+  ]
+ },
+ "free_travel_of_winding_when_it_turns_um": {
+  "value": 59.20000000000002,
+  "why": "the winding shrinks more along the bore than its steel bobbin, so when it sits on one cheek there is this much air at the other"
+ },
+ "hand": {
+  "full_field": {
+   "S1_kN": 321.1870657993369,
+   "winding_on_cheek_MPa": 1.4903138198902701,
+   "per_tie_bar_kN": 26.765588816611405,
+   "tie_bar_MPa": 26.29552941314111,
+   "web_bending_upper_bound_MPa": 40.33505555198345,
+   "M12_each_no_prying_kN": 8.921862938870468,
+   "M12_each_if_seat_hinges_on_its_outer_edge_kN": 15.613260143023304
+  },
+  "tube_peak": {
+   "S1_kN": 351.4785879659617,
+   "winding_on_cheek_MPa": 1.6308670330094972,
+   "per_tie_bar_kN": 29.28988233049681,
+   "tie_bar_MPa": 28.775491083200812,
+   "web_bending_upper_bound_MPa": 44.13910110501417,
+   "M12_each_no_prying_kN": 9.763294110165603,
+   "M12_each_if_seat_hinges_on_its_outer_edge_kN": 17.085764692789787
+  },
+  "S1_reversed": {
+   "S1_kN": -70.26098995222567,
+   "winding_on_cheek_MPa": 0.32601226971696295,
+   "per_tie_bar_kN": 5.855082496018807,
+   "tie_bar_MPa": -5.752255070692752,
+   "web_bending_upper_bound_MPa": 8.82345908234959,
+   "tie_bar_buckling_factor": 27.524346921355146,
+   "radial_grip_kN": 120.04379444975005,
+   "friction_assumed": 0.2,
+   "winding_slides": false
+  },
+  "bound_S1_pair_only": {
+   "S1_kN": -145.7473458403128,
+   "winding_on_cheek_MPa": 0.6762703322986466,
+   "per_tie_bar_kN": 12.1456121533594,
+   "tie_bar_MPa": -11.932309944963878,
+   "web_bending_upper_bound_MPa": 18.303125863405484,
+   "tie_bar_buckling_factor": 13.268768987407569,
+   "radial_grip_kN": 114.6710767675105,
+   "friction_assumed": 0.2,
+   "winding_slides": true
+  },
+  "bound_M3_and_S1_full": {
+   "S1_kN": -191.1702375757667,
+   "winding_on_cheek_MPa": 0.8870333750888529,
+   "per_tie_bar_kN": 15.93085313131389,
+   "tie_bar_MPa": -15.651074219256824,
+   "web_bending_upper_bound_MPa": 24.007386889364412,
+   "tie_bar_buckling_factor": 10.116050944993193,
+   "radial_grip_kN": 85.00857371166771,
+   "friction_assumed": 0.2,
+   "winding_slides": true
+  }
+ },
+ "whole_magnet_two_codes": {
+  "full_field": {
+   "at_s": 0.004,
+   "worst_steel_MPa": 74.06990394382645,
+   "where": "S1_tube",
+   "factor_on_431": 5.818827581130174,
+   "inner_flange_MPa": null,
+   "web_MPa": 23.64158014321391,
+   "tie_bar_MPa": {
+    "calculix": 29.326405256864472,
+    "fenicsx": 28.34330930972926
+   },
+   "wire_factor": 1.7947298240921576,
+   "force_sum_kN": {
+    "calculix": -893.1091562147357,
+    "fenicsx": -898.0085969166579,
+    "inductance_matrix": -892.873853112829
+   }
+  },
+  "tube_peak": {
+   "at_s": 4.724,
+   "worst_steel_MPa": 83.17323519844659,
+   "where": "S1_outer_flange",
+   "factor_on_431": 5.181955456844483,
+   "inner_flange_MPa": null,
+   "web_MPa": 28.714709238409025,
+   "tie_bar_MPa": {
+    "calculix": 32.404626544908425,
+    "fenicsx": 31.37980347425695
+   },
+   "wire_factor": 1.7891580222009278,
+   "force_sum_kN": {
+    "calculix": -917.9440838228965,
+    "fenicsx": -918.9896178101179,
+    "inductance_matrix": -917.6716989304388
+   }
+  },
+  "S1_reversed": {
+   "at_s": 12.004,
+   "worst_steel_MPa": 85.71236989511084,
+   "where": "S1_tube",
+   "factor_on_431": 5.028445725248636,
+   "inner_flange_MPa": 51.495481277336694,
+   "web_MPa": 34.66441715562201,
+   "tie_bar_MPa": {
+    "calculix": -2.5529530315985807,
+    "fenicsx": -3.274575025997855
+   },
+   "wire_factor": 2.0084624966054494,
+   "force_sum_kN": {
+    "calculix": -46.572546387552464,
+    "fenicsx": -52.23091749017797,
+    "inductance_matrix": -46.562005297931755
+   }
+  },
+  "bound_S1_pair_only": {
+   "at_s": null,
+   "worst_steel_MPa": 85.24689168161972,
+   "where": "S1_tube",
+   "factor_on_431": 5.055902819421261,
+   "inner_flange_MPa": 52.34922660847967,
+   "web_MPa": 37.908127334174495,
+   "tie_bar_MPa": {
+    "calculix": -8.639070386472277,
+    "fenicsx": -9.376365559673287
+   },
+   "wire_factor": 2.0765839019352863,
+   "force_sum_kN": {
+    "calculix": -145.75045930554032,
+    "fenicsx": -148.5284511976252,
+    "inductance_matrix": -145.7473458403128
+   }
+  },
+  "bound_M3_and_S1_full": {
+   "at_s": null,
+   "worst_steel_MPa": 77.12871593159883,
+   "where": "centre_tube",
+   "factor_on_431": 5.588061395735279,
+   "inner_flange_MPa": 50.60008625186615,
+   "web_MPa": 34.1924880021583,
+   "tie_bar_MPa": {
+    "calculix": -12.982996956005495,
+    "fenicsx": -13.097260958253951
+   },
+   "wire_factor": 1.9802688280049177,
+   "force_sum_kN": {
+    "calculix": -24.206873456373753,
+    "fenicsx": -22.11692022796843,
+    "inductance_matrix": -24.19823995854827
+   }
+  }
+ },
+ "web_and_bars_3D_joints_bonded": {
+  "full_field": {
+   "S1_kN": 321.1870657993369,
+   "M3_kN": -980.6254726324612,
+   "web_vonMises_MPa": 61.153550641948165,
+   "window_edge_vonMises_MPa": 17.044018691384945,
+   "bobbin_inner_flange_vonMises_MPa": 15.402656728054385,
+   "bobbin_tube_vonMises_MPa": 44.68731912007636,
+   "bobbin_outer_flange_vonMises_MPa": 19.625046131919333,
+   "tie_bar_vonMises_MPa": 45.85239035957874,
+   "tie_bar_mean_MPa": 26.254126874299548,
+   "tie_bar_edge_bending_MPa": 8.307242684530742,
+   "bobbin_seat_most_tensile_edge_MPa": 49.07438848423365
+  },
+  "tube_peak": {
+   "S1_kN": 351.4785879659617,
+   "M3_kN": -597.103846306017,
+   "web_vonMises_MPa": 66.64208894173949,
+   "window_edge_vonMises_MPa": 14.017329040354147,
+   "bobbin_inner_flange_vonMises_MPa": 16.534383570233793,
+   "bobbin_tube_vonMises_MPa": 47.48697928829445,
+   "bobbin_outer_flange_vonMises_MPa": 21.404117017225378,
+   "tie_bar_vonMises_MPa": 50.43864382515998,
+   "tie_bar_mean_MPa": 29.197081728343427,
+   "tie_bar_edge_bending_MPa": 8.573464843714078,
+   "bobbin_seat_most_tensile_edge_MPa": 52.68882600992845
+  },
+  "S1_reversed": {
+   "S1_kN": -70.26098995222567,
+   "M3_kN": -40.00784940765767,
+   "web_vonMises_MPa": 15.979919547299103,
+   "window_edge_vonMises_MPa": 4.812929405873236,
+   "bobbin_inner_flange_vonMises_MPa": 5.450732307330823,
+   "bobbin_tube_vonMises_MPa": 14.191970938661767,
+   "bobbin_outer_flange_vonMises_MPa": 1.4930777357042644,
+   "tie_bar_vonMises_MPa": 11.67981206397973,
+   "tie_bar_mean_MPa": -6.227804396020529,
+   "tie_bar_edge_bending_MPa": 2.5565861858400405,
+   "bobbin_seat_most_tensile_edge_MPa": 0.07460056851696062
+  },
+  "bound_S1_pair_only": {
+   "S1_kN": -145.7473458403128,
+   "M3_kN": 0.0,
+   "web_vonMises_MPa": 32.37161087468336,
+   "window_edge_vonMises_MPa": 10.074499678901052,
+   "bobbin_inner_flange_vonMises_MPa": 11.419414558002167,
+   "bobbin_tube_vonMises_MPa": 29.693389533464597,
+   "bobbin_outer_flange_vonMises_MPa": 3.1191978749811593,
+   "tie_bar_vonMises_MPa": 24.01646633777732,
+   "tie_bar_mean_MPa": -12.837372372446199,
+   "tie_bar_edge_bending_MPa": 5.393488635453068,
+   "bobbin_seat_most_tensile_edge_MPa": 0.17562906947938428
+  },
+  "bound_M3_and_S1_full": {
+   "S1_kN": -191.1702375757667,
+   "M3_kN": 166.97199761721842,
+   "web_vonMises_MPa": 42.46038585432542,
+   "window_edge_vonMises_MPa": 13.214268060720977,
+   "bobbin_inner_flange_vonMises_MPa": 14.97833241108412,
+   "bobbin_tube_vonMises_MPa": 38.94748339199004,
+   "bobbin_outer_flange_vonMises_MPa": 4.09131154579861,
+   "tie_bar_vonMises_MPa": 31.501318593846996,
+   "tie_bar_mean_MPa": -16.838203894141373,
+   "tie_bar_edge_bending_MPa": 7.074396434851381,
+   "bobbin_seat_most_tensile_edge_MPa": 0.2303647503424937
+  }
+ },
+ "joints_free_to_part": {
+  "full_field": {
+   "nominal clamp": {
+    "S1_kN": 321.1870657993369,
+    "M3_kN": -980.6254726324612,
+    "screw_kN": {
+     "M12 between bars": 29.72,
+     "M12 beside bar": 39.25,
+     "M20 tie bar": 76.46
+    },
+    "screw_share_of_proof": {
+     "M12 between bars": 0.59,
+     "M12 beside bar": 0.78,
+     "M20 tie bar": 0.52
+    },
+    "S1_seat_moves_outward_um": 303.2,
+    "same_if_joints_could_not_part_um": 155.9,
+    "S1_bobbin_on_web": {
+     "share_of_area_pressed": 0.13779058222953394,
+     "pressing_force_whole_ring_kN": 863.133615608063,
+     "largest_gap_um": 127.57733195813974,
+     "peak_pressure_MPa": 183.5152140496622,
+     "pressed_by_3deg_slice": [
+      0.07,
+      0.45,
+      0.04,
+      0.01,
+      0.13
+     ],
+     "largest_gap_inner_edge_um": 127.57733195813974,
+     "largest_gap_outer_edge_um": 8.147880419805706
+    },
+    "tie_bar_end_on_web": {
+     "share_of_area_pressed": 0.7271463542906531,
+     "pressing_force_whole_ring_kN": 592.5793055369033,
+     "largest_gap_um": 1.380198124339724,
+     "peak_pressure_MPa": 326.957419368779
+    },
+    "web_vonMises_MPa_clear_of_screws_and_corners": 289.1395978161735,
+    "bob_vonMises_MPa_clear_of_screws_and_corners": 113.13501940801957,
+    "tie_vonMises_MPa_clear_of_screws_and_corners": 55.81668433225622
+   },
+   "70 % clamp": {
+    "S1_kN": 321.1870657993369,
+    "M3_kN": -980.6254726324612,
+    "screw_kN": {
+     "M12 between bars": 21.61,
+     "M12 beside bar": 34.58,
+     "M20 tie bar": 55.39
+    },
+    "screw_share_of_proof": {
+     "M12 between bars": 0.43,
+     "M12 beside bar": 0.68,
+     "M20 tie bar": 0.38
+    },
+    "S1_seat_moves_outward_um": 320.5,
+    "same_if_joints_could_not_part_um": 155.9,
+    "S1_bobbin_on_web": {
+     "share_of_area_pressed": 0.11429312394282962,
+     "pressing_force_whole_ring_kN": 612.4227512420428,
+     "largest_gap_um": 142.64946715846582,
+     "peak_pressure_MPa": 128.11836644396902,
+     "pressed_by_3deg_slice": [
+      0.06,
+      0.38,
+      0.04,
+      0.01,
+      0.09
+     ],
+     "largest_gap_inner_edge_um": 142.64946715846582,
+     "largest_gap_outer_edge_um": 9.629345537222544
+    },
+    "tie_bar_end_on_web": {
+     "share_of_area_pressed": 0.4900166868681757,
+     "pressing_force_whole_ring_kN": 339.08174482506047,
+     "largest_gap_um": 4.8895875318715465,
+     "peak_pressure_MPa": 253.1929098788282
+    },
+    "web_vonMises_MPa_clear_of_screws_and_corners": 263.9810451232031,
+    "bob_vonMises_MPa_clear_of_screws_and_corners": 105.91451945888788,
+    "tie_vonMises_MPa_clear_of_screws_and_corners": 50.72815216932142
+   },
+   "half clamp": {
+    "S1_kN": 321.1870657993369,
+    "M3_kN": -980.6254726324612,
+    "screw_kN": {
+     "M12 between bars": 17.11,
+     "M12 beside bar": 33.01,
+     "M20 tie bar": 42.05
+    },
+    "screw_share_of_proof": {
+     "M12 between bars": 0.34,
+     "M12 beside bar": 0.65,
+     "M20 tie bar": 0.29
+    },
+    "S1_seat_moves_outward_um": 337.3,
+    "same_if_joints_could_not_part_um": 155.9,
+    "S1_bobbin_on_web": {
+     "share_of_area_pressed": 0.09619389874698986,
+     "pressing_force_whole_ring_kN": 485.66355575477775,
+     "largest_gap_um": 156.43562904534576,
+     "peak_pressure_MPa": 90.7655590593491,
+     "pressed_by_3deg_slice": [
+      0.05,
+      0.3,
+      0.04,
+      0.01,
+      0.08
+     ],
+     "largest_gap_inner_edge_um": 156.43562904534576,
+     "largest_gap_outer_edge_um": 11.062954336451387
+    },
+    "tie_bar_end_on_web": {
+     "share_of_area_pressed": 0.20511032293837783,
+     "pressing_force_whole_ring_kN": 177.94727463168869,
+     "largest_gap_um": 8.014958643278165,
+     "peak_pressure_MPa": 195.2758647907558
+    },
+    "web_vonMises_MPa_clear_of_screws_and_corners": 254.1792716836275,
+    "bob_vonMises_MPa_clear_of_screws_and_corners": 95.41232373871881,
+    "tie_vonMises_MPa_clear_of_screws_and_corners": 50.893075140883745
+   }
+  },
+  "tube_peak": {
+   "nominal clamp": {
+    "S1_kN": 351.4785879659617,
+    "M3_kN": -597.103846306017,
+    "screw_kN": {
+     "M12 between bars": 29.78,
+     "M12 beside bar": 41.14,
+     "M20 tie bar": 77.09
+    },
+    "screw_share_of_proof": {
+     "M12 between bars": 0.59,
+     "M12 beside bar": 0.81,
+     "M20 tie bar": 0.52
+    },
+    "S1_seat_moves_outward_um": 332.9,
+    "same_if_joints_could_not_part_um": 170.5,
+    "S1_bobbin_on_web": {
+     "share_of_area_pressed": 0.13779058222953394,
+     "pressing_force_whole_ring_kN": 856.9969478716714,
+     "largest_gap_um": 141.7050516356412,
+     "peak_pressure_MPa": 183.255939155428,
+     "pressed_by_3deg_slice": [
+      0.07,
+      0.45,
+      0.04,
+      0.01,
+      0.13
+     ],
+     "largest_gap_inner_edge_um": 141.7050516356412,
+     "largest_gap_outer_edge_um": 9.255507935684323
+    },
+    "tie_bar_end_on_web": {
+     "share_of_area_pressed": 0.679346436115598,
+     "pressing_force_whole_ring_kN": 562.6456303768138,
+     "largest_gap_um": 2.619754177697459,
+     "peak_pressure_MPa": 336.8268505240013
+    }
+   },
+   "70 % clamp": {
+    "S1_kN": 351.4785879659617,
+    "M3_kN": -597.103846306017,
+    "screw_kN": {
+     "M12 between bars": 21.81,
+     "M12 beside bar": 36.97,
+     "M20 tie bar": 56.31
+    },
+    "screw_share_of_proof": {
+     "M12 between bars": 0.43,
+     "M12 beside bar": 0.73,
+     "M20 tie bar": 0.38
+    },
+    "S1_seat_moves_outward_um": 351.8,
+    "same_if_joints_could_not_part_um": 170.5,
+    "S1_bobbin_on_web": {
+     "share_of_area_pressed": 0.10949740520723467,
+     "pressing_force_whole_ring_kN": 615.6621263680463,
+     "largest_gap_um": 157.90193484138769,
+     "peak_pressure_MPa": 128.05910625270133,
+     "pressed_by_3deg_slice": [
+      0.06,
+      0.35,
+      0.04,
+      0.01,
+      0.09
+     ],
+     "largest_gap_inner_edge_um": 157.90193484138769,
+     "largest_gap_outer_edge_um": 10.861129228844073
+    },
+    "tie_bar_end_on_web": {
+     "share_of_area_pressed": 0.2687222681582176,
+     "pressing_force_whole_ring_kN": 312.43144476082455,
+     "largest_gap_um": 6.4215823586461305,
+     "peak_pressure_MPa": 263.22469341708467
+    },
+    "web_vonMises_MPa_clear_of_screws_and_corners": 281.02227607163763,
+    "bob_vonMises_MPa_clear_of_screws_and_corners": 106.57365787224947,
+    "tie_vonMises_MPa_clear_of_screws_and_corners": 54.82297501512463
+   },
+   "half clamp": {
+    "S1_kN": 351.4785879659617,
+    "M3_kN": -597.103846306017,
+    "screw_kN": {
+     "M12 between bars": 17.42,
+     "M12 beside bar": 35.66,
+     "M20 tie bar": 43.32
+    },
+    "screw_share_of_proof": {
+     "M12 between bars": 0.34,
+     "M12 beside bar": 0.7,
+     "M20 tie bar": 0.29
+    },
+    "S1_seat_moves_outward_um": 369.6,
+    "same_if_joints_could_not_part_um": 170.5,
+    "S1_bobbin_on_web": {
+     "share_of_area_pressed": 0.0920485164871887,
+     "pressing_force_whole_ring_kN": 494.5740300486368,
+     "largest_gap_um": 172.13979960498088,
+     "peak_pressure_MPa": 89.72394183504178,
+     "pressed_by_3deg_slice": [
+      0.06,
+      0.28,
+      0.04,
+      0.01,
+      0.07
+     ],
+     "largest_gap_inner_edge_um": 172.13979960498088,
+     "largest_gap_outer_edge_um": 12.359666320428637
+    },
+    "tie_bar_end_on_web": {
+     "share_of_area_pressed": 0.1688374172507316,
+     "pressing_force_whole_ring_kN": 155.49978745103252,
+     "largest_gap_um": 10.100433479079692,
+     "peak_pressure_MPa": 190.06321009130005
+    }
+   }
+  },
+  "S1_reversed": {
+   "nominal clamp": {
+    "S1_kN": -70.26098995222567,
+    "M3_kN": -40.00784940765767,
+    "screw_kN": {
+     "M12 between bars": 29.21,
+     "M12 beside bar": 29.21,
+     "M20 tie bar": 71.68
+    },
+    "screw_share_of_proof": {
+     "M12 between bars": 0.58,
+     "M12 beside bar": 0.58,
+     "M20 tie bar": 0.49
+    },
+    "S1_seat_moves_outward_um": -29.4,
+    "same_if_joints_could_not_part_um": -28.4,
+    "S1_bobbin_on_web": {
+     "share_of_area_pressed": 0.17139434224980743,
+     "pressing_force_whole_ring_kN": 1121.7155860738687,
+     "largest_gap_um": 1.9932869761392389,
+     "peak_pressure_MPa": 163.2252740069508,
+     "pressed_by_3deg_slice": [
+      0.0,
+      0.45,
+      0.08,
+      0.04,
+      0.31
+     ],
+     "largest_gap_inner_edge_um": 0.43874386780905,
+     "largest_gap_outer_edge_um": 1.9932869761392389
+    },
+    "tie_bar_end_on_web": {
+     "share_of_area_pressed": 1.0,
+     "pressing_force_whole_ring_kN": 933.9841035741961,
+     "largest_gap_um": 0.0,
+     "peak_pressure_MPa": 263.43690622067504
+    }
+   },
+   "70 % clamp": {
+    "S1_kN": -70.26098995222567,
+    "M3_kN": -40.00784940765767,
+    "screw_kN": {
+     "M12 between bars": 20.45,
+     "M12 beside bar": 20.46,
+     "M20 tie bar": 49.93
+    },
+    "screw_share_of_proof": {
+     "M12 between bars": 0.4,
+     "M12 beside bar": 0.4,
+     "M20 tie bar": 0.34
+    },
+    "S1_seat_moves_outward_um": -29.2,
+    "same_if_joints_could_not_part_um": -28.4,
+    "S1_bobbin_on_web": {
+     "share_of_area_pressed": 0.1765180156677326,
+     "pressing_force_whole_ring_kN": 806.6659970167309,
+     "largest_gap_um": 1.3845053387382371,
+     "peak_pressure_MPa": 114.9364966119421,
+     "pressed_by_3deg_slice": [
+      0.0,
+      0.49,
+      0.08,
+      0.04,
+      0.29
+     ],
+     "largest_gap_inner_edge_um": 0.39838433059974,
+     "largest_gap_outer_edge_um": 1.3845053387382371
+    },
+    "tie_bar_end_on_web": {
+     "share_of_area_pressed": 1.0,
+     "pressing_force_whole_ring_kN": 673.241525339322,
+     "largest_gap_um": 0.0,
+     "peak_pressure_MPa": 186.62164230743835
+    },
+    "web_vonMises_MPa_clear_of_screws_and_corners": 96.05871385395258,
+    "bob_vonMises_MPa_clear_of_screws_and_corners": 45.16023448205732,
+    "tie_vonMises_MPa_clear_of_screws_and_corners": 28.428038173039287
+   },
+   "half clamp": {
+    "S1_kN": -70.26098995222567,
+    "M3_kN": -40.00784940765767,
+    "screw_kN": {
+     "M12 between bars": 14.62,
+     "M12 beside bar": 14.62,
+     "M20 tie bar": 35.43
+    },
+    "screw_share_of_proof": {
+     "M12 between bars": 0.29,
+     "M12 beside bar": 0.29,
+     "M20 tie bar": 0.24
+    },
+    "S1_seat_moves_outward_um": -29.0,
+    "same_if_joints_could_not_part_um": -28.4,
+    "S1_bobbin_on_web": {
+     "share_of_area_pressed": 0.17524131104383206,
+     "pressing_force_whole_ring_kN": 596.6307313388708,
+     "largest_gap_um": 1.196801436400886,
+     "peak_pressure_MPa": 82.93734492920119,
+     "pressed_by_3deg_slice": [
+      0.02,
+      0.48,
+      0.08,
+      0.04,
+      0.28
+     ],
+     "largest_gap_inner_edge_um": 0.37333649005021075,
+     "largest_gap_outer_edge_um": 1.0082735193070451
+    },
+    "tie_bar_end_on_web": {
+     "share_of_area_pressed": 1.0,
+     "pressing_force_whole_ring_kN": 499.4143311164361,
+     "largest_gap_um": 0.0,
+     "peak_pressure_MPa": 135.40842856052342
+    }
+   }
+  },
+  "bound_S1_pair_only": {
+   "nominal clamp": {
+    "S1_kN": -145.7473458403128,
+    "M3_kN": 0.0,
+    "screw_kN": {
+     "M12 between bars": 29.24,
+     "M12 beside bar": 29.25,
+     "M20 tie bar": 70.82
+    },
+    "screw_share_of_proof": {
+     "M12 between bars": 0.58,
+     "M12 beside bar": 0.58,
+     "M20 tie bar": 0.48
+    },
+    "S1_seat_moves_outward_um": -60.3,
+    "same_if_joints_could_not_part_um": -58.9,
+    "S1_bobbin_on_web": {
+     "share_of_area_pressed": 0.17524131104383206,
+     "pressing_force_whole_ring_kN": 1198.6074549916852,
+     "largest_gap_um": 2.6566845858883537,
+     "peak_pressure_MPa": 166.33722386914147,
+     "pressed_by_3deg_slice": [
+      0.02,
+      0.48,
+      0.08,
+      0.04,
+      0.28
+     ],
+     "largest_gap_inner_edge_um": 0.8257730578091796,
+     "largest_gap_outer_edge_um": 2.301204836269899
+    },
+    "tie_bar_end_on_web": {
+     "share_of_area_pressed": 1.0,
+     "pressing_force_whole_ring_kN": 1002.555017711962,
+     "largest_gap_um": 0.0,
+     "peak_pressure_MPa": 271.77291035128343
+    }
+   },
+   "70 % clamp": {
+    "S1_kN": -145.7473458403128,
+    "M3_kN": 0.0,
+    "screw_kN": {
+     "M12 between bars": 20.49,
+     "M12 beside bar": 20.5,
+     "M20 tie bar": 49.07
+    },
+    "screw_share_of_proof": {
+     "M12 between bars": 0.4,
+     "M12 beside bar": 0.41,
+     "M20 tie bar": 0.33
+    },
+    "S1_seat_moves_outward_um": -60.1,
+    "same_if_joints_could_not_part_um": -58.9,
+    "S1_bobbin_on_web": {
+     "share_of_area_pressed": 0.17895493451333805,
+     "pressing_force_whole_ring_kN": 883.557817424656,
+     "largest_gap_um": 2.4196609461357044,
+     "peak_pressure_MPa": 118.02550081077109,
+     "pressed_by_3deg_slice": [
+      0.05,
+      0.46,
+      0.08,
+      0.04,
+      0.29
+     ],
+     "largest_gap_inner_edge_um": 0.7889843233121151,
+     "largest_gap_outer_edge_um": 1.7553463196469958
+    },
+    "tie_bar_end_on_web": {
+     "share_of_area_pressed": 1.0,
+     "pressing_force_whole_ring_kN": 741.8172254054872,
+     "largest_gap_um": 0.0,
+     "peak_pressure_MPa": 194.95297296683015
+    },
+    "web_vonMises_MPa_clear_of_screws_and_corners": 100.65499309940047,
+    "bob_vonMises_MPa_clear_of_screws_and_corners": 47.35422964378177,
+    "tie_vonMises_MPa_clear_of_screws_and_corners": 29.122231212500555
+   },
+   "half clamp": {
+    "S1_kN": -145.7473458403128,
+    "M3_kN": 0.0,
+    "screw_kN": {
+     "M12 between bars": 14.66,
+     "M12 beside bar": 14.67,
+     "M20 tie bar": 34.56
+    },
+    "screw_share_of_proof": {
+     "M12 between bars": 0.29,
+     "M12 beside bar": 0.29,
+     "M20 tie bar": 0.24
+    },
+    "S1_seat_moves_outward_um": -59.9,
+    "same_if_joints_could_not_part_um": -58.9,
+    "S1_bobbin_on_web": {
+     "share_of_area_pressed": 0.17212548370391673,
+     "pressing_force_whole_ring_kN": 673.5371370772884,
+     "largest_gap_um": 2.295045284813311,
+     "peak_pressure_MPa": 85.47185470462696,
+     "pressed_by_3deg_slice": [
+      0.06,
+      0.43,
+      0.08,
+      0.04,
+      0.27
+     ],
+     "largest_gap_inner_edge_um": 0.7660780228353298,
+     "largest_gap_outer_edge_um": 1.4287870830287082
+    },
+    "tie_bar_end_on_web": {
+     "share_of_area_pressed": 1.0,
+     "pressing_force_whole_ring_kN": 567.994046653672,
+     "largest_gap_um": 0.0,
+     "peak_pressure_MPa": 143.7378839158025
+    }
+   }
+  },
+  "bound_M3_and_S1_full": {
+   "nominal clamp": {
+    "S1_kN": -191.1702375757667,
+    "M3_kN": 166.97199761721842,
+    "screw_kN": {
+     "M12 between bars": 29.26,
+     "M12 beside bar": 29.28,
+     "M20 tie bar": 70.29
+    },
+    "screw_share_of_proof": {
+     "M12 between bars": 0.58,
+     "M12 beside bar": 0.58,
+     "M20 tie bar": 0.48
+    },
+    "S1_seat_moves_outward_um": -78.8,
+    "same_if_joints_could_not_part_um": -77.3,
+    "S1_bobbin_on_web": {
+     "share_of_area_pressed": 0.17975268972183597,
+     "pressing_force_whole_ring_kN": 1244.8690073674736,
+     "largest_gap_um": 3.2370681649048016,
+     "peak_pressure_MPa": 168.05696365826205,
+     "pressed_by_3deg_slice": [
+      0.05,
+      0.48,
+      0.08,
+      0.04,
+      0.28
+     ],
+     "largest_gap_inner_edge_um": 1.0446596008568292,
+     "largest_gap_outer_edge_um": 2.445358078848434
+    },
+    "tie_bar_end_on_web": {
+     "share_of_area_pressed": 1.0,
+     "pressing_force_whole_ring_kN": 1044.1385650288992,
+     "largest_gap_um": 0.0,
+     "peak_pressure_MPa": 276.66804766475184
+    }
+   },
+   "70 % clamp": {
+    "S1_kN": -191.1702375757667,
+    "M3_kN": 166.97199761721842,
+    "screw_kN": {
+     "M12 between bars": 20.51,
+     "M12 beside bar": 20.53,
+     "M20 tie bar": 48.54
+    },
+    "screw_share_of_proof": {
+     "M12 between bars": 0.41,
+     "M12 beside bar": 0.41,
+     "M20 tie bar": 0.33
+    },
+    "S1_seat_moves_outward_um": -78.6,
+    "same_if_joints_could_not_part_um": -77.3,
+    "S1_bobbin_on_web": {
+     "share_of_area_pressed": 0.175932935857196,
+     "pressing_force_whole_ring_kN": 929.8303421499061,
+     "largest_gap_um": 3.0353194672131414,
+     "peak_pressure_MPa": 119.36016283339085,
+     "pressed_by_3deg_slice": [
+      0.06,
+      0.45,
+      0.08,
+      0.04,
+      0.27
+     ],
+     "largest_gap_inner_edge_um": 1.0095795229695737,
+     "largest_gap_outer_edge_um": 1.943804920109506
+    },
+    "tie_bar_end_on_web": {
+     "share_of_area_pressed": 1.0,
+     "pressing_force_whole_ring_kN": 783.4030230120318,
+     "largest_gap_um": 0.0,
+     "peak_pressure_MPa": 199.84663150367962
+    },
+    "web_vonMises_MPa_clear_of_screws_and_corners": 104.176398608364,
+    "bob_vonMises_MPa_clear_of_screws_and_corners": 63.01360701193068,
+    "tie_vonMises_MPa_clear_of_screws_and_corners": 34.79845843567164
+   },
+   "half clamp": {
+    "S1_kN": -191.1702375757667,
+    "M3_kN": 166.97199761721842,
+    "screw_kN": {
+     "M12 between bars": 14.68,
+     "M12 beside bar": 14.7,
+     "M20 tie bar": 34.04
+    },
+    "screw_share_of_proof": {
+     "M12 between bars": 0.29,
+     "M12 beside bar": 0.29,
+     "M20 tie bar": 0.23
+    },
+    "S1_seat_moves_outward_um": -78.5,
+    "same_if_joints_could_not_part_um": -77.3,
+    "S1_bobbin_on_web": {
+     "share_of_area_pressed": 0.17589460045705343,
+     "pressing_force_whole_ring_kN": 719.8430176337591,
+     "largest_gap_um": 2.9289703661827886,
+     "peak_pressure_MPa": 86.53225713545844,
+     "pressed_by_3deg_slice": [
+      0.07,
+      0.44,
+      0.07,
+      0.04,
+      0.27
+     ],
+     "largest_gap_inner_edge_um": 0.9908279200925387,
+     "largest_gap_outer_edge_um": 1.6431227362407395
+    },
+    "tie_bar_end_on_web": {
+     "share_of_area_pressed": 1.0,
+     "pressing_force_whole_ring_kN": 609.5833077578429,
+     "largest_gap_um": 0.0,
+     "peak_pressure_MPa": 148.6318000385239
+    }
+   }
+  }
+ },
+ "M3_keeper_if_M3_ever_turned": {
+  "kN": 166.97199761721842,
+  "screws": "16 x M10 countersunk, in shear",
+  "shear_MPa": 179.92672157027846,
+  "shear_yield_A4_80_warm_MPa": 346.2,
+  "factor": 1.924116645813368,
+  "keeper_ring_MPa": 56.54995045579255,
+  "note": "bound only; no case run gets there"
+ }
+}

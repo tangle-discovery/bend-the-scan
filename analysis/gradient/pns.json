@@ -1,0 +1,147 @@
+{
+ "class": "computed (pns.py)",
+ "body": "uniform cylinder, radius 0.200 m, 3 m long, on axis (assumed); the IEC surface is 0.20 m for whole-body coils",
+ "limit": "20(1+0.36/ts) T/s, 80 % normal mode, 100 % first level: refs/published.json safety_dbdt",
+ "E_limit": "2.2(1+0.36/ts) V/m, IEC rheobase, from memory, not in refs: assumed",
+ "X": {
+  "B_per_gradient_T_per_T_m": 0.4363,
+  "E_per_slew_V_m_per_T_m_s": 0.04564,
+  "hardware_slew": 179.2,
+  "dBdt_at_hardware_slew": 78.17,
+  "E_at_hardware_slew_V_m": 8.177,
+  "0_to_40": {
+   "ramp_ms_at_hardware": 0.2233,
+   "limit_normal_T_s": 41.8,
+   "limit_first_level_T_s": 52.25,
+   "over_first_level": 1.496,
+   "E_over_threshold": 1.423,
+   "usable_slew_normal": 54.73,
+   "usable_slew_first_level": 78.02,
+   "usable_slew_E_normal": 59.06
+  },
+  "minus40_to_40": {
+   "ramp_ms_at_hardware": 0.4465,
+   "limit_normal_T_s": 28.9,
+   "limit_first_level_T_s": 36.12,
+   "over_first_level": 2.164,
+   "E_over_threshold": 2.058,
+   "usable_slew_normal": 43.91,
+   "usable_slew_first_level": 57.75,
+   "usable_slew_E_normal": 46.66
+  }
+ },
+ "Y": {
+  "B_per_gradient_T_per_T_m": 0.4305,
+  "E_per_slew_V_m_per_T_m_s": 0.04546,
+  "hardware_slew": 161.5,
+  "dBdt_at_hardware_slew": 69.51,
+  "E_at_hardware_slew_V_m": 7.342,
+  "0_to_40": {
+   "ramp_ms_at_hardware": 0.2477,
+   "limit_normal_T_s": 39.25,
+   "limit_first_level_T_s": 49.07,
+   "over_first_level": 1.417,
+   "E_over_threshold": 1.36,
+   "usable_slew_normal": 55.85,
+   "usable_slew_first_level": 79.85,
+   "usable_slew_E_normal": 59.41
+  },
+  "minus40_to_40": {
+   "ramp_ms_at_hardware": 0.4954,
+   "limit_normal_T_s": 27.63,
+   "limit_first_level_T_s": 34.53,
+   "over_first_level": 2.013,
+   "E_over_threshold": 1.933,
+   "usable_slew_normal": 44.63,
+   "usable_slew_first_level": 58.74,
+   "usable_slew_E_normal": 46.88
+  }
+ },
+ "Z": {
+  "B_per_gradient_T_per_T_m": 0.3583,
+  "E_per_slew_V_m_per_T_m_s": 0.03186,
+  "hardware_slew": 266.7,
+  "dBdt_at_hardware_slew": 95.57,
+  "E_at_hardware_slew_V_m": 8.498,
+  "0_to_40": {
+   "ramp_ms_at_hardware": 0.15,
+   "limit_normal_T_s": 54.41,
+   "limit_first_level_T_s": 68.01,
+   "over_first_level": 1.405,
+   "E_over_threshold": 1.136,
+   "usable_slew_normal": 74.65,
+   "usable_slew_first_level": 112.1,
+   "usable_slew_E_normal": 109.8
+  },
+  "minus40_to_40": {
+   "ramp_ms_at_hardware": 0.2999,
+   "limit_normal_T_s": 35.2,
+   "limit_first_level_T_s": 44.0,
+   "over_first_level": 2.172,
+   "E_over_threshold": 1.756,
+   "usable_slew_normal": 55.88,
+   "usable_slew_first_level": 74.53,
+   "usable_slew_E_normal": 73.51
+  }
+ },
+ "XYZ": {
+  "B_per_gradient_T_per_T_m": 0.8146,
+  "E_per_slew_V_m_per_T_m_s": 0.07144,
+  "hardware_slew": 161.5,
+  "dBdt_at_hardware_slew": 131.5,
+  "E_at_hardware_slew_V_m": 11.54,
+  "0_to_40": {
+   "ramp_ms_at_hardware": 0.2477,
+   "limit_normal_T_s": 39.25,
+   "limit_first_level_T_s": 49.07,
+   "over_first_level": 2.681,
+   "E_over_threshold": 2.137,
+   "usable_slew_normal": 23.86,
+   "usable_slew_first_level": 31.51,
+   "usable_slew_E_normal": 31.65
+  },
+  "minus40_to_40": {
+   "ramp_ms_at_hardware": 0.4954,
+   "limit_normal_T_s": 27.63,
+   "limit_first_level_T_s": 34.53,
+   "over_first_level": 3.809,
+   "E_over_threshold": 3.037,
+   "usable_slew_normal": 21.54,
+   "usable_slew_first_level": 27.6,
+   "usable_slew_E_normal": 27.71
+  }
+ },
+ "sequences_as_played": {
+  "T1w": {
+   "peak_dBdt_T_s": 24.87,
+   "normal_limit_for_0p2ms_ramp": 44.8,
+   "normal_limit_for_0p4ms_double_ramp": 30.4,
+   "inside": true
+  },
+  "T2w": {
+   "peak_dBdt_T_s": 24.87,
+   "normal_limit_for_0p2ms_ramp": 44.8,
+   "normal_limit_for_0p4ms_double_ramp": 30.4,
+   "inside": true
+  },
+  "GRE": {
+   "peak_dBdt_T_s": 24.87,
+   "normal_limit_for_0p2ms_ramp": 44.8,
+   "normal_limit_for_0p4ms_double_ramp": 30.4,
+   "inside": true
+  },
+  "T1w_fast": {
+   "peak_dBdt_T_s": 25.55,
+   "normal_limit_for_0p2ms_ramp": 44.8,
+   "normal_limit_for_0p4ms_double_ramp": 30.4,
+   "inside": true
+  },
+  "page": {
+   "peak_dBdt_T_s": 17.92,
+   "normal_limit_for_0p2ms_ramp": 44.8,
+   "normal_limit_for_0p4ms_double_ramp": 30.4,
+   "inside": true
+  }
+ },
+ "reading": "null usable slew means the hardware slew is already inside the limit for that ramp"
+}

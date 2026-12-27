@@ -1,0 +1,130 @@
+{
+ "what": "How hard our magnet pulls a steel oxygen bottle and a pair of scissors, against distance. -> pull.json. Seconds.",
+ "cls": "computed from our field; steel, sizes and weights assumed",
+ "things": {
+  "oxygen_bottle": {
+   "kg": 6.0,
+   "length": 0.65,
+   "width": 0.11
+  },
+  "scissors": {
+   "kg": 0.06,
+   "length": 0.15,
+   "width": 0.018
+  }
+ },
+ "along_bore": {
+  "0.00 m from the face": {
+   "field_mT": 949.0,
+   "slope_T_m": 2.42,
+   "oxygen_bottle_times_own_weight": 52.6,
+   "scissors_times_own_weight": 52.6,
+   "bottle_N": 3090.0
+  },
+  "0.25 m from the face": {
+   "field_mT": 426.0,
+   "slope_T_m": 1.55,
+   "oxygen_bottle_times_own_weight": 33.6,
+   "scissors_times_own_weight": 33.6,
+   "bottle_N": 1980.0
+  },
+  "0.50 m from the face": {
+   "field_mT": 167.0,
+   "slope_T_m": 0.625,
+   "oxygen_bottle_times_own_weight": 13.6,
+   "scissors_times_own_weight": 13.6,
+   "bottle_N": 799.0
+  },
+  "0.75 m from the face": {
+   "field_mT": 67.8,
+   "slope_T_m": 0.235,
+   "oxygen_bottle_times_own_weight": 5.1,
+   "scissors_times_own_weight": 5.1,
+   "bottle_N": 300.0
+  },
+  "1.00 m from the face": {
+   "field_mT": 29.8,
+   "slope_T_m": 0.0928,
+   "oxygen_bottle_times_own_weight": 2.01,
+   "scissors_times_own_weight": 2.01,
+   "bottle_N": 118.0
+  },
+  "1.25 m from the face": {
+   "field_mT": 14.3,
+   "slope_T_m": 0.0396,
+   "oxygen_bottle_times_own_weight": 0.86,
+   "scissors_times_own_weight": 0.86,
+   "bottle_N": 50.6
+  },
+  "1.50 m from the face": {
+   "field_mT": 7.43,
+   "slope_T_m": 0.0183,
+   "oxygen_bottle_times_own_weight": 0.257,
+   "scissors_times_own_weight": 0.263,
+   "bottle_N": 15.1
+  },
+  "2.00 m from the face": {
+   "field_mT": 2.46,
+   "slope_T_m": 0.00486,
+   "oxygen_bottle_times_own_weight": 0.0226,
+   "scissors_times_own_weight": 0.0231,
+   "bottle_N": 1.33
+  },
+  "2.50 m from the face": {
+   "field_mT": 1.01,
+   "slope_T_m": 0.00162,
+   "oxygen_bottle_times_own_weight": 0.00309,
+   "scissors_times_own_weight": 0.00316,
+   "bottle_N": 0.182
+  },
+  "3.00 m from the face": {
+   "field_mT": 0.483,
+   "slope_T_m": 0.000647,
+   "oxygen_bottle_times_own_weight": 0.000591,
+   "scissors_times_own_weight": 0.000603,
+   "bottle_N": 0.0348
+  }
+ },
+ "beside": {
+  "0.05 m from the side": {
+   "field_mT": 133.0,
+   "bottle_times_own_weight": 4.13
+  },
+  "0.25 m from the side": {
+   "field_mT": 70.9,
+   "bottle_times_own_weight": 6.12
+  },
+  "0.50 m from the side": {
+   "field_mT": 24.6,
+   "bottle_times_own_weight": 2.31
+  },
+  "1.00 m from the side": {
+   "field_mT": 3.07,
+   "bottle_times_own_weight": 0.0696
+  },
+  "1.50 m from the side": {
+   "field_mT": 0.487,
+   "bottle_times_own_weight": 0.00155
+  }
+ },
+ "oxygen_bottle": {
+  "slides_on_floor_at_m": 1.47,
+  "pulls_its_own_weight_at_m": 1.2,
+  "ten_times_at_m": 0.57,
+  "speed_at_face_from_2_m_m_s": 20.2,
+  "speed_at_centre_m_s": 25.2
+ },
+ "scissors": {
+  "slides_on_floor_at_m": 1.47,
+  "pulls_its_own_weight_at_m": 1.2,
+  "ten_times_at_m": 0.57,
+  "speed_at_face_from_2_m_m_s": 20.2,
+  "speed_at_centre_m_s": 25.2
+ },
+ "hand_check": {
+  "method": "full steel gains speed v = sqrt(2 x magnetisation x field gained / density), whatever its weight",
+  "m_s_from_zero_to_1p5_T": 25.3,
+  "field_at_centre_T": 1.5
+ },
+ "note": "Slides: friction 0.3, assumed. No friction or air drag in the speeds. The pull is a fact of the coils, not of the mains."
+}

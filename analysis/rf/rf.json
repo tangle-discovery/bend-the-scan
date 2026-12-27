@@ -1,0 +1,337 @@
+{
+ "cls": "computed (birdcage.py) unless named assumed",
+ "f0_MHz": 63.87,
+ "coil": {
+  "type": "16-rung high-pass, quadrature",
+  "radius_m": 0.31,
+  "shield_radius_m": 0.33,
+  "L": 0.5,
+  "wr": 0.025,
+  "we": 0.04
+ },
+ "L_mode1_nH": 104.8,
+ "C_ring_pF": 118.5,
+ "C_ring_no_shield_pF": 46.76,
+ "C_convergence": [
+  {
+   "harmonics": 40,
+   "kmax": 300.0,
+   "C_pF": 120.6
+  },
+  {
+   "harmonics": 80,
+   "kmax": 600.0,
+   "C_pF": 118.8
+  },
+  {
+   "harmonics": 160,
+   "kmax": 1200.0,
+   "C_pF": 118.5
+  },
+  {
+   "harmonics": 320,
+   "kmax": 2400.0,
+   "C_pF": 118.4
+  }
+ ],
+ "mode_MHz": {
+  "1": 63.87,
+  "2": 48.1,
+  "3": 37.66,
+  "4": 31.32,
+  "5": 27.44,
+  "6": 25.11,
+  "7": 23.86,
+  "8": 23.47
+ },
+ "B1p_centre_uT_per_A_mesh": 0.3556,
+ "B1p_centre_uT_per_A_rung": 0.9115,
+ "homogeneity_empty": {
+  "sphere_20cm": {
+   "sd_pct": 1.89,
+   "min": 0.922,
+   "max": 1.03
+  },
+  "sphere_30cm": {
+   "sd_pct": 4.39,
+   "min": 0.803,
+   "max": 1.053
+  },
+  "sphere_40cm": {
+   "sd_pct": 8.28,
+   "min": 0.619,
+   "max": 1.099
+  },
+  "sphere_45cm": {
+   "sd_pct": 11.17,
+   "min": 0.508,
+   "max": 1.162
+  },
+  "axial_45cm": {
+   "sd_pct": 1.63,
+   "min": 1.0,
+   "max": 1.061
+  }
+ },
+ "loss_W_per_uT2": {
+  "rungs": 0.6016,
+  "rings": 1.203,
+  "shield": 0.2932,
+  "capacitors": 1.331,
+  "sample": 21.66
+ },
+ "eff_empty_uT_per_sqrtW": 0.5401,
+ "eff_loaded_uT_per_sqrtW": 0.1996,
+ "Q_ratio": 7.319,
+ "Q_unloaded": 776.3,
+ "loaded_B1_dip_centre_to_edge": 1.241,
+ "pulse180": {
+  "shape": "1 ms rectangle",
+  "B1_uT": 11.74,
+  "peak_power_W": 3460.0,
+  "mesh_current_A": 33.02,
+  "cap_peak_V": 694.6,
+  "energy_J": 3.46,
+  "energy_in_body_J": 2.987,
+  "SAR_avg_during_pulse_W_kg": 65.8,
+  "SAR_local_max_during_pulse_W_kg": 122.1,
+  "pulses_per_s_at_2W_kg": 30.4,
+  "mass_exposed_kg": 45.4
+ },
+ "assumed": {
+  "sigma_S_m": 0.6,
+  "eps_r": 70.0,
+  "body_radius_m": 0.17,
+  "body_length_m": 0.5,
+  "cap_Q": 2000.0,
+  "strip_crowding": 1.5
+ },
+ "second_method": {
+  "hand": {
+   "L_nH": 102.22681627377486,
+   "C_pF": 121.49629331038393,
+   "C_node_stray_pF": 11.806975668685793,
+   "C_with_stray_pF": 114.33188823808582
+  },
+  "image_method": {
+   "nf4": {
+    "L_nH": 107.86915081353128,
+    "C_pF": 115.14116093910394
+   },
+   "nf8": {
+    "L_nH": 106.76266893035707,
+    "C_pF": 116.33447700981655
+   },
+   "nf12": {
+    "L_nH": 106.75856155582532,
+    "C_pF": 116.33895280324303
+   },
+   "no_shield_C_pF": 45.348385882096466
+  },
+  "patches": {
+   "6x54_per_sector": {
+    "L_nH": 111.97973623671457,
+    "C_pF": 110.91452499879259
+   },
+   "8x72_per_sector": {
+    "L_nH": 112.04008201438582,
+    "C_pF": 110.85478545607046
+   },
+   "11x98_per_sector": {
+    "L_nH": 112.06399449020215,
+    "C_pF": 110.83113100409057
+   }
+  },
+  "B1p_uT_per_A": {
+   "points": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.1,
+     0.0,
+     0.0
+    ],
+    [
+     0.2,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.15,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.1
+    ],
+    [
+     0.0,
+     0.0,
+     0.2
+    ],
+    [
+     0.15,
+     0.0,
+     0.15
+    ]
+   ],
+   "fourier": [
+    0.3556,
+    0.3662,
+    0.3741,
+    0.3744,
+    0.3279,
+    0.2203,
+    0.3568
+   ],
+   "patches": [
+    0.3573,
+    0.3674,
+    0.3742,
+    0.3751,
+    0.3304,
+    0.2248,
+    0.3597
+   ],
+   "max_gap_pct": 2.0596618776187903
+  },
+  "gap_C_patches_vs_fourier_pct": -6.446197688289779,
+  "gap_C_hand_vs_fourier_pct": 2.556385583989984
+ },
+ "sequence_pulses": {
+  "T1w": {
+   "pulses": [
+    {
+     "flip": 90,
+     "T_ms": 2.56,
+     "tbw": 4.0,
+     "B1_peak_uT": 9.058,
+     "peak_power_W": 2058.0,
+     "cap_peak_V": 535.8,
+     "body_energy_J": 0.9059
+    },
+    {
+     "flip": 180,
+     "T_ms": 2.56,
+     "tbw": 5.6,
+     "B1_peak_uT": 25.75,
+     "peak_power_W": 16640.0,
+     "cap_peak_V": 1523.0,
+     "body_energy_J": 5.614
+    }
+   ],
+   "body_energy_per_shot_J": 6.52,
+   "slices_per_s_at_2W_kg": 13.93,
+   "slices_in_TR_at_2W_kg": 6.963
+  },
+  "T2w": {
+   "pulses": [
+    {
+     "flip": 90,
+     "T_ms": 2.56,
+     "tbw": 4.0,
+     "B1_peak_uT": 9.058,
+     "peak_power_W": 2058.0,
+     "cap_peak_V": 535.8,
+     "body_energy_J": 0.9059
+    },
+    {
+     "flip": 180,
+     "T_ms": 2.56,
+     "tbw": 5.6,
+     "B1_peak_uT": 25.75,
+     "peak_power_W": 16640.0,
+     "cap_peak_V": 1523.0,
+     "body_energy_J": 5.614
+    }
+   ],
+   "body_energy_per_shot_J": 6.52,
+   "slices_per_s_at_2W_kg": 13.93,
+   "slices_in_TR_at_2W_kg": 55.7
+  },
+  "GRE": {
+   "pulses": [
+    {
+     "flip": 25.0,
+     "T_ms": 2.56,
+     "tbw": 4.0,
+     "B1_peak_uT": 2.516,
+     "peak_power_W": 158.8,
+     "cap_peak_V": 148.8,
+     "body_energy_J": 0.0699
+    }
+   ],
+   "body_energy_per_shot_J": 0.0699,
+   "slices_per_s_at_2W_kg": 1299.0,
+   "slices_in_TR_at_2W_kg": 519.6
+  },
+  "T1w_fast": {
+   "pulses": [
+    {
+     "flip": 90,
+     "T_ms": 2.56,
+     "tbw": 4.0,
+     "B1_peak_uT": 9.058,
+     "peak_power_W": 2058.0,
+     "cap_peak_V": 535.8,
+     "body_energy_J": 0.9059
+    },
+    {
+     "flip": 180,
+     "T_ms": 2.56,
+     "tbw": 5.6,
+     "B1_peak_uT": 25.75,
+     "peak_power_W": 16640.0,
+     "cap_peak_V": 1523.0,
+     "body_energy_J": 5.614
+    }
+   ],
+   "body_energy_per_shot_J": 6.52,
+   "slices_per_s_at_2W_kg": 13.93,
+   "slices_in_TR_at_2W_kg": 6.963
+  },
+  "page": {
+   "pulses": [
+    {
+     "flip": 90,
+     "T_ms": 2.56,
+     "tbw": 4.0,
+     "B1_peak_uT": 9.058,
+     "peak_power_W": 2058.0,
+     "cap_peak_V": 535.8,
+     "body_energy_J": 0.9059
+    },
+    {
+     "flip": 180,
+     "T_ms": 2.56,
+     "tbw": 5.6,
+     "B1_peak_uT": 25.75,
+     "peak_power_W": 16640.0,
+     "cap_peak_V": 1523.0,
+     "body_energy_J": 5.614
+    }
+   ],
+   "body_energy_per_shot_J": 6.52,
+   "slices_per_s_at_2W_kg": 13.93,
+   "slices_in_TR_at_2W_kg": 6.963
+  }
+ },
+ "amplifier": {
+  "peak_needed_W": 16640.0,
+  "line_loss_dB_assumed": 0.5,
+  "chosen_peak_W": 25000,
+  "chosen_note": "peak, solid state: covers the largest pulse as played plus 0.5 dB of cable and T/R switch with the margin below; doubling the length of the 180 would need a quarter of the power",
+  "margin": 1.339
+ },
+ "useful_length_m": {
+  "on_axis_B1_above_90pct": 0.22,
+  "on_axis_B1_above_80pct": 0.3,
+  "on_axis_B1_above_70pct": 0.36
+ },
+ "key_note": "45cm in a key name means the imaging sphere, 0.45 m"
+}

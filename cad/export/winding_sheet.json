@@ -1,0 +1,265 @@
+{
+ "coils": {
+  "M1": {
+   "coils": 2,
+   "turns_per_layer": 70,
+   "layers": 12,
+   "wire_km_each": 2.797,
+   "pieces": [
+    {
+     "layers": [
+      1,
+      12
+     ],
+     "km": 2.797
+    }
+   ],
+   "ends_out_each": 2,
+   "joints_inside_winding": 0,
+   "jogs": {
+    "length_mm": 100.0,
+    "climb_mm": 100.0,
+    "at": "one place per layer",
+    "drift_allowed_deg": 0.52,
+    "step_back_per_layer_deg": 24,
+    "steps_before_two_layers_share_a_place": 15,
+    "why": "the wire that climbs still fills the end slot of the next layer for the length of the wedge, so that layer must step out of the slot before it comes round to the wedge",
+    "buildup_at_step_mm": 0.0,
+    "buildup_why": "flat wire lies on flat wire: a sideways step changes neither thickness. The climb rises exactly one layer, over a wedge in the slot it leaves",
+    "strain_step": 0.00126,
+    "strain_climb": 0.00063,
+    "turns_lost_to_wedges": 0.73,
+    "share_of_turns": 0.000873,
+    "slots_checked": {
+     "least_gap_same_place_mm": 0.099,
+     "least_gap_15_degrees_per_turn_mm": -2.0,
+     "next_layer_clears_wedge_by_mm": 18.6
+    }
+   }
+  },
+  "M2": {
+   "coils": 2,
+   "turns_per_layer": 75,
+   "layers": 16,
+   "wire_km_each": 4.011,
+   "pieces": [
+    {
+     "layers": [
+      1,
+      12
+     ],
+     "km": 2.991
+    },
+    {
+     "layers": [
+      13,
+      16
+     ],
+     "km": 1.02
+    }
+   ],
+   "ends_out_each": 4,
+   "joints_inside_winding": 0,
+   "jogs": {
+    "length_mm": 100.0,
+    "climb_mm": 100.0,
+    "at": "one place per layer",
+    "drift_allowed_deg": 0.52,
+    "step_back_per_layer_deg": 24,
+    "steps_before_two_layers_share_a_place": 15,
+    "why": "the wire that climbs still fills the end slot of the next layer for the length of the wedge, so that layer must step out of the slot before it comes round to the wedge",
+    "buildup_at_step_mm": 0.0,
+    "buildup_why": "flat wire lies on flat wire: a sideways step changes neither thickness. The climb rises exactly one layer, over a wedge in the slot it leaves",
+    "strain_step": 0.00126,
+    "strain_climb": 0.00063,
+    "turns_lost_to_wedges": 1.0,
+    "share_of_turns": 0.000833,
+    "slots_checked": {
+     "least_gap_same_place_mm": 0.099,
+     "least_gap_15_degrees_per_turn_mm": -2.0,
+     "next_layer_clears_wedge_by_mm": 18.1
+    }
+   }
+  },
+  "M3": {
+   "coils": 2,
+   "turns_per_layer": 77,
+   "layers": 36,
+   "wire_km_each": 9.144,
+   "pieces": [
+    {
+     "layers": [
+      1,
+      12
+     ],
+     "km": 2.943
+    },
+    {
+     "layers": [
+      13,
+      22
+     ],
+     "km": 2.533
+    },
+    {
+     "layers": [
+      23,
+      32
+     ],
+     "km": 2.605
+    },
+    {
+     "layers": [
+      33,
+      36
+     ],
+     "km": 1.062
+    }
+   ],
+   "ends_out_each": 8,
+   "joints_inside_winding": 0,
+   "jogs": {
+    "length_mm": 100.0,
+    "climb_mm": 100.0,
+    "at": "one place per layer",
+    "drift_allowed_deg": 0.55,
+    "step_back_per_layer_deg": 25,
+    "steps_before_two_layers_share_a_place": 72,
+    "why": "the wire that climbs still fills the end slot of the next layer for the length of the wedge, so that layer must step out of the slot before it comes round to the wedge",
+    "buildup_at_step_mm": 0.0,
+    "buildup_why": "flat wire lies on flat wire: a sideways step changes neither thickness. The climb rises exactly one layer, over a wedge in the slot it leaves",
+    "strain_step": 0.00126,
+    "strain_climb": 0.00063,
+    "turns_lost_to_wedges": 2.43,
+    "share_of_turns": 0.000877,
+    "slots_checked": {
+     "least_gap_same_place_mm": 0.099,
+     "least_gap_15_degrees_per_turn_mm": -2.0,
+     "next_layer_clears_wedge_by_mm": 17.6
+    }
+   }
+  },
+  "S1": {
+   "coils": 2,
+   "turns_per_layer": 62,
+   "layers": 26,
+   "wire_km_each": 8.908,
+   "pieces": [
+    {
+     "layers": [
+      1,
+      8
+     ],
+     "km": 2.699
+    },
+    {
+     "layers": [
+      9,
+      16
+     ],
+     "km": 2.736
+    },
+    {
+     "layers": [
+      17,
+      24
+     ],
+     "km": 2.774
+    },
+    {
+     "layers": [
+      25,
+      26
+     ],
+     "km": 0.699
+    }
+   ],
+   "ends_out_each": 8,
+   "joints_inside_winding": 0,
+   "jogs": {
+    "length_mm": 100.0,
+    "climb_mm": 100.0,
+    "at": "one place per layer",
+    "drift_allowed_deg": 0.32,
+    "step_back_per_layer_deg": 15,
+    "steps_before_two_layers_share_a_place": 24,
+    "why": "the wire that climbs still fills the end slot of the next layer for the length of the wedge, so that layer must step out of the slot before it comes round to the wedge",
+    "buildup_at_step_mm": 0.0,
+    "buildup_why": "flat wire lies on flat wire: a sideways step changes neither thickness. The climb rises exactly one layer, over a wedge in the slot it leaves",
+    "strain_step": 0.00126,
+    "strain_climb": 0.00063,
+    "turns_lost_to_wedges": 1.04,
+    "share_of_turns": 0.000646,
+    "slots_checked": {
+     "least_gap_same_place_mm": 0.099,
+     "least_gap_15_degrees_per_turn_mm": -2.0,
+     "next_layer_clears_wedge_by_mm": 25.3
+    }
+   }
+  },
+  "S0": {
+   "coils": 1,
+   "turns_per_layer": 27,
+   "layers": 8,
+   "wire_km_each": 1.175,
+   "pieces": [
+    {
+     "layers": [
+      1,
+      8
+     ],
+     "km": 1.175
+    }
+   ],
+   "ends_out_each": 2,
+   "joints_inside_winding": 0,
+   "jogs": {
+    "length_mm": 100.0,
+    "climb_mm": 100.0,
+    "at": "one place per layer",
+    "drift_allowed_deg": 0.32,
+    "step_back_per_layer_deg": 15,
+    "steps_before_two_layers_share_a_place": 24,
+    "why": "the wire that climbs still fills the end slot of the next layer for the length of the wedge, so that layer must step out of the slot before it comes round to the wedge",
+    "buildup_at_step_mm": 0.0,
+    "buildup_why": "flat wire lies on flat wire: a sideways step changes neither thickness. The climb rises exactly one layer, over a wedge in the slot it leaves",
+    "strain_step": 0.00126,
+    "strain_climb": 0.00063,
+    "turns_lost_to_wedges": 0.29,
+    "share_of_turns": 0.00135,
+    "slots_checked": {
+     "least_gap_same_place_mm": 0.099,
+     "least_gap_15_degrees_per_turn_mm": -2.0,
+     "next_layer_clears_wedge_by_mm": 25.3
+    }
+   }
+  }
+ },
+ "piece_limit_km": 3.0,
+ "piece_limit_class": "assumed; published minimum 1 km: https://pmc.ncbi.nlm.nih.gov/articles/PMC5472374/",
+ "pieces": 23,
+ "joints": 24,
+ "joint_rule": "all coils and the switch in one series loop: joints = pieces + 1 switch",
+ "resistance_ohm": 2.4e-10,
+ "resistance_class": "assumed 1e-11 ohm per joint (upper limit asked for in refs drift_supply)",
+ "layer_wind": "each turn is a flat circle, then steps sideways by one pitch over 100 mm. All turns of a layer step at the same place: with 2.0 mm wire on a 2.1 mm pitch a turn may step at most 0.6 degrees away from its neighbour before the two want the same slot. At the cheek the wire climbs one layer over 100 mm on a cut glass-epoxy wedge, just ahead of the step. The step of the next layer lies 15 to 25 degrees back (see jogs), so that its first turn is out of the slot before the wedge comes round again",
+ "lead_exit": "every layer count is even, so both ends of every piece leave at the inner cheek, through a 12 x 6 mm lined slot in the cheek at the top of the magnet, then run in the bus trough",
+ "if_pieces_were": {
+  "1.0": {
+   "pieces": 76,
+   "joints": 77
+  },
+  "2.0": {
+   "pieces": 37,
+   "joints": 38
+  },
+  "5.0": {
+   "pieces": 13,
+   "joints": 14
+  },
+  "10.0": {
+   "pieces": 9,
+   "joints": 10
+  }
+ }
+}

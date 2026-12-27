@@ -1,0 +1,107 @@
+[
+ {
+  "id": "mag-gentle-quench",
+  "moment": "before-quench",
+  "line": "Twelve coils in a ring. At low field only one quenched, and its bypass had to take the energy of all twelve."
+ },
+ {
+  "id": "mag-ice-cork",
+  "moment": "silence",
+  "line": "Frozen air closed this vent on one scanner. Two days earlier, its gauge had read oddly low."
+ },
+ {
+  "id": "mag-no-smooth-sliding",
+  "moment": "wires",
+  "line": "Graphite slides smoothly even this cold, because it wears to powder. We found no test of it inside a coil."
+ },
+ {
+  "id": "mag-warm-start",
+  "moment": "built",
+  "line": "In 1964 two physicists could teach a small coil bad habits with a magnet, and cure them by starting it warmer."
+ },
+ {
+  "id": "mag-hold-or-let-go",
+  "moment": "former",
+  "line": "Glue the wires to each other, not the coil to the steel. Clamped at both ends, test coils cracked."
+ },
+ {
+  "id": "ghosts-treated-as-metastases",
+  "moment": "landed",
+  "line": "A maker reported: two patients got radiotherapy for brain tumours that were only copies of the scan's positioning balls."
+ },
+ {
+  "id": "magnet-charged-backwards",
+  "moment": "yours",
+  "line": "Charge the magnet the other way, leave the gradients alone, and you come out turned over in all three directions."
+ },
+ {
+  "id": "edison-dog-nerve-limit",
+  "moment": "listen",
+  "line": "In 1892 two people put their heads in an alternating magnet at Edison's laboratory and felt nothing. Others later saw flickering light."
+ },
+ {
+  "id": "slice-that-gave-no-signal",
+  "moment": "slow",
+  "line": "David Hoult says the first published way to pick a slice did not work. This backward kick was the cure."
+ },
+ {
+  "id": "room-cold-before-death",
+  "moment": "coldhead",
+  "line": "One of these, on test, suddenly ran colder than ever. They could not say why. Two and a half months later it failed."
+ },
+ {
+  "id": "room-nickel-foil",
+  "moment": "shims",
+  "line": "In 1949 three physicists evened out a magnet with nickel sheets. A 7 tesla magnet of 2025 got a weak metal too."
+ },
+ {
+  "id": "mag-first-day-drift",
+  "moment": "joint",
+  "line": "One magnet faded fastest in its first hours. The joints were not to blame. Running it 5 % too high cured it."
+ },
+ {
+  "id": "mag-warm-start",
+  "moment": "climb",
+  "line": "In 1964 two physicists could teach a small coil bad habits with a magnet, and cure them by starting it warmer."
+ },
+ {
+  "id": "mag-no-smooth-sliding",
+  "moment": "turns",
+  "line": "Graphite slides smoothly even this cold, because it wears to powder. We found no test of it inside a coil."
+ },
+ {
+  "id": "room-nitrogen-test-gas",
+  "moment": "helium",
+  "line": "This alarm can pass a test with nitrogen and still be fooled by helium, the gas it is here for."
+ },
+ {
+  "id": "room-two-clocks",
+  "moment": "edge",
+  "line": "Work a scanner hard and its field creeps for hours. Warm iron is one suspect of several. We found no figures for any."
+ },
+ {
+  "id": "what-the-data-still-know",
+  "moment": "fast",
+  "line": "A computer can finish a hurried scan. Which spots it could have made up is worked out only for simplified scans."
+ },
+ {
+  "id": "room-lift-thirteen-seconds",
+  "moment": "lift",
+  "line": "A planner's manual warns of lifts that stop for more than 13 seconds. We found no reason given anywhere we could look."
+ },
+ {
+  "id": "good-pictures-before-nine",
+  "moment": "ghosts",
+  "line": "With copper magnets at Picker, early morning scans were good. From about nine, as power use rose, ghosts appeared."
+ },
+ {
+  "id": "mag-soft-filler",
+  "moment": "resin",
+  "line": "A magnet filled with wax trained less than its twin. Colder still, it turned erratic. We found no published cause."
+ },
+ {
+  "id": "room-lift-self-protection",
+  "moment": "unshielded",
+  "line": "A bare superconducting magnet pushes back at a passing lift. Shield coils take that away. An extra loop wins it back."
+ }
+]

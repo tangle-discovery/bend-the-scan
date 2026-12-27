@@ -1,0 +1,36 @@
+{
+ "by_group_kg": {
+  "magnet": 3409,
+  "cryostat": 3100,
+  "services": 204,
+  "gradient": 754,
+  "rf": 78,
+  "patient": 317
+ },
+ "helium_kg": 257,
+ "magnet_with_helium_kg": 6915,
+ "scanner_total_kg": 8119,
+ "gradient_assembly_kg": 754,
+ "published": [
+  {
+   "what": "Siemens MAGNETOM Aera 1.5 T, whole system in operation",
+   "kg": 4800,
+   "link": "https://www.siemens-healthineers.com/en-us/magnetic-resonance-imaging/1-5t-mri-scanner/magnetom-aera",
+   "link_status": "opened"
+  },
+  {
+   "what": "Siemens gradient coil used at Iseult, 1.59 m long, 64/81 cm",
+   "kg": 900,
+   "link": "https://link.springer.com/article/10.1007/s10334-023-01063-5",
+   "link_status": "opened"
+  },
+  {
+   "what": "Dunlee 1.5 T standard bore magnet, full of helium",
+   "kg": 3000,
+   "link": "https://www.philips.com/c-dam/dunlee/downloads/dunlee_true_zero_boil_off_magnets_standard_bore.pdf",
+   "link_status": "search extract, not opened"
+  }
+ ],
+ "ratio_to_aera": 1.69,
+ "class_": "computed: CAD volume x density; bought units as listed"
+}

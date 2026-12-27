@@ -1,0 +1,188 @@
+{
+ "slip": {
+  "M1": {
+   "B_T": 1.78,
+   "Tcs_K": 7.04,
+   "slip_um_wire_alone": 33.4,
+   "slip_um_with_epoxy": 42.3
+  },
+  "M2": {
+   "B_T": 2.11,
+   "Tcs_K": 6.88,
+   "slip_um_wire_alone": 25.7,
+   "slip_um_with_epoxy": 32.6
+  },
+  "M3": {
+   "B_T": 3.83,
+   "Tcs_K": 6.0,
+   "slip_um_wire_alone": 7.88,
+   "slip_um_with_epoxy": 10.1
+  },
+  "S1": {
+   "B_T": 3.05,
+   "Tcs_K": 6.39,
+   "slip_um_wire_alone": 13.0,
+   "slip_um_with_epoxy": 16.6
+  },
+  "M3_detail": {
+   "force_N_per_m": 1460.0,
+   "zone_mm": 21.8,
+   "energy_mJ_wire_alone": 0.251
+  }
+ },
+ "bond": {
+  "friction_assumed": 0.3,
+  "M3_push_MPa": 0.86,
+  "M3_travel_um": 56.0,
+  "M3_sudden_travel_that_warms_first_layer_um": 27.1,
+  "sudden_travel_that_warms_first_layer_um": {
+   "friction_0.3": 27.1,
+   "friction_0.08": 102.0,
+   "friction_0.04": 204.0
+  },
+  "friction_note": "0.08 MoS2 spray, titanium on steel, 4.2 K (BAM and CERN poster 2017); 0.04 diamond on graphite, 4.2 K, slowest speed (Iwasa 1996, fig 4)",
+  "crack_energy_kJ_m3": 6.02,
+  "crack_energy_wax_kJ_m3": 0.0602,
+  "crack_energy_wax_ten_times_softer_kJ_m3": 0.285,
+  "breaking_pull_wax_MPa": 3.0,
+  "wax_note": "wax takes a tenth of the toughness of epoxy (arXiv 2201.11039 p5); same flaw assumed, so it breaks at a tenth of the pull. Same stiffness as epoxy first, then a filler ten times softer: the paper calls wax low in shear stiffness and gives no number, so ten is our guess",
+  "margin_M3_kJ_m3": 4.67,
+  "margin_S1_kJ_m3": 6.16
+ },
+ "warm": {
+  "rows": [
+   {
+    "T_start_K": 4.2,
+    "slip_um_M3": 7.88,
+    "flux_jump_field_T_at_0p5T": 0.212,
+    "biggest_quiet_filament_um_at_0p5T": 41.9,
+    "Ic_M3_A": 906.0
+   },
+   {
+    "T_start_K": 4.6,
+    "slip_um_M3": 6.65,
+    "flux_jump_field_T_at_0p5T": 0.227,
+    "biggest_quiet_filament_um_at_0p5T": 50.2,
+    "Ic_M3_A": 787.0
+   },
+   {
+    "T_start_K": 5.0,
+    "slip_um_M3": 5.16,
+    "flux_jump_field_T_at_0p5T": 0.241,
+    "biggest_quiet_filament_um_at_0p5T": 60.4,
+    "Ic_M3_A": 668.0
+   },
+   {
+    "T_start_K": 5.25,
+    "slip_um_M3": 4.08,
+    "flux_jump_field_T_at_0p5T": 0.248,
+    "biggest_quiet_filament_um_at_0p5T": 67.9,
+    "Ic_M3_A": 595.0
+   },
+   {
+    "T_start_K": 5.6,
+    "slip_um_M3": 2.34,
+    "flux_jump_field_T_at_0p5T": 0.257,
+    "biggest_quiet_filament_um_at_0p5T": 80.5,
+    "Ic_M3_A": 493.0
+   }
+  ],
+  "slip_ratio_5p25_over_4p2": 0.518,
+  "flux_ratio_5p25_over_4p2": 1.17,
+  "wire_1964_um": 254,
+  "our_filament_um": 90.0,
+  "our_filament_note": "55 filaments as in catalogue wire-in-channel (refs/published.json nbti_wic_wst); our wire is not bought. Copper damping is left out"
+ },
+ "drift": {
+  "L_H": 46.2,
+  "joints": 24,
+  "R_total_ohm_at_0p1ppm_h": 1.28e-09,
+  "R_each_ohm_at_0p1ppm_h": 5.35e-11,
+  "R_total_ohm_at_first_day_3ppm_h": 3.85e-08,
+  "first_day_over_steady": 42.9,
+  "days_for_0p01ppm_if_all_joints_1e_12": 0.223,
+  "small_loop_H": 1e-06,
+  "small_loop_pct_lost_per_hour_at_1e_12": 0.359,
+  "overshoot_105pct_A": 401.0,
+  "M3_Tcs_at_105pct_K": 5.84,
+  "M3_Tcs_K": 6.0
+ },
+ "plug": {
+  "s_to_1p31_bar_disc": 5.8,
+  "s_to_2_bar": 14.6,
+  "s_to_3_bar_vessel_check": 18.6,
+  "s_to_5_bar": 26.8,
+  "s_to_9p9_bar_buckling_by_hand": 59.0,
+  "bar_at_10_s": 1.57,
+  "bar_at_end": 12.7,
+  "end_s": 120.0,
+  "no_fallback": true,
+  "quench": "all heaters fire, 3.37 MJ"
+ },
+ "quench": {
+  "start": "M3+ peak field",
+  "grid": "coarse, dt 20 ms",
+  "rows": [
+   {
+    "current_fraction": 1.0,
+    "stored_MJ": 3.37,
+    "coils_that_quench": [
+     "M3+"
+    ],
+    "hot_K": 126.0,
+    "shunts_MJ": 1.47,
+    "worst_shunt_MJ": 0.905,
+    "shunt_share": 0.437,
+    "s_to_half": 5.08,
+    "s_to_10V_trip": 0.22,
+    "left_MJ": 0.000152,
+    "energy_error": 0.00093
+   },
+   {
+    "current_fraction": 0.75,
+    "stored_MJ": 1.9,
+    "coils_that_quench": [
+     "M3+"
+    ],
+    "hot_K": 103.0,
+    "shunts_MJ": 0.751,
+    "worst_shunt_MJ": 0.468,
+    "shunt_share": 0.395,
+    "s_to_half": 8.06,
+    "s_to_10V_trip": 0.62,
+    "left_MJ": 9.37e-05,
+    "energy_error": 0.000794
+   },
+   {
+    "current_fraction": 0.5,
+    "stored_MJ": 0.844,
+    "coils_that_quench": [
+     "M3+"
+    ],
+    "hot_K": 79.5,
+    "shunts_MJ": 0.268,
+    "worst_shunt_MJ": 0.173,
+    "shunt_share": 0.318,
+    "s_to_half": 15.1,
+    "s_to_10V_trip": 1.42,
+    "left_MJ": 5.39e-05,
+    "energy_error": 0.000883
+   },
+   {
+    "current_fraction": 0.35,
+    "stored_MJ": 0.413,
+    "coils_that_quench": [
+     "M3+"
+    ],
+    "hot_K": 65.1,
+    "shunts_MJ": 0.0991,
+    "worst_shunt_MJ": 0.0664,
+    "shunt_share": 0.24,
+    "s_to_half": 25.5,
+    "s_to_10V_trip": 3.42,
+    "left_MJ": 3.16e-05,
+    "energy_error": 0.00107
+   }
+  ]
+ }
+}

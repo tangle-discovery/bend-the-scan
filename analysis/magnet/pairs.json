@@ -1,0 +1,86 @@
+{
+ "what": "lengthwise force on each coil from each other coil, kN, + is away from the centre for these + coils",
+ "cls": "computed",
+ "amp_turns": {
+  "M1+": 321007,
+  "M1-": 321007,
+  "M2+": 458581,
+  "M2-": 458581,
+  "M3+": 1059322,
+  "M3-": 1059322,
+  "S1+": -616027,
+  "S1-": -616027,
+  "S0": -82545
+ },
+ "on": {
+  "M1+": {
+   "total_kN": -29.6,
+   "from_main_coils_kN": -2.7,
+   "from_shield_twin_kN": null,
+   "from_all_shields_kN": -26.9,
+   "pairs_kN": {
+    "M1-": -375.4,
+    "M2+": 443.9,
+    "M2-": -173.8,
+    "M3+": 227.2,
+    "M3-": -124.5,
+    "S1+": -139.6,
+    "S1-": 99.1,
+    "S0": 13.5
+   }
+  },
+  "M2+": {
+   "total_kN": -204.0,
+   "from_main_coils_kN": -83.9,
+   "from_shield_twin_kN": null,
+   "from_all_shields_kN": -120.1,
+   "pairs_kN": {
+    "M1+": -443.9,
+    "M1-": -173.8,
+    "M2-": -115.8,
+    "M3+": 746.7,
+    "M3-": -97.0,
+    "S1+": -248.0,
+    "S1-": 92.9,
+    "S0": 34.9
+   }
+  },
+  "M3+": {
+   "total_kN": -980.7,
+   "from_main_coils_kN": -1289.6,
+   "from_shield_twin_kN": null,
+   "from_all_shields_kN": 308.9,
+   "pairs_kN": {
+    "M1+": -227.2,
+    "M1-": -124.5,
+    "M2+": -746.7,
+    "M2-": -97.0,
+    "M3-": -94.3,
+    "S1+": 153.3,
+    "S1-": 107.9,
+    "S0": 47.6
+   }
+  },
+  "S1+": {
+   "total_kN": 321.2,
+   "from_main_coils_kN": 534.2,
+   "from_shield_twin_kN": -145.7,
+   "from_all_shields_kN": -213.1,
+   "pairs_kN": {
+    "M1+": 139.6,
+    "M1-": 99.1,
+    "M2+": 248.0,
+    "M2-": 92.9,
+    "M3+": -153.3,
+    "M3-": 107.9,
+    "S1-": -145.7,
+    "S0": -67.3
+   }
+  }
+ },
+ "checks": {
+  "second_route_worst_fraction": 0.00038,
+  "newton_third_law_worst_kN": 0.0,
+  "sum_against_magnet_json_worst_kN": 0.232
+ }
+}

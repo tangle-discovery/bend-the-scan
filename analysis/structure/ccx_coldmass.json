@@ -1,0 +1,1574 @@
+{
+ "free_EM_h12": {
+  "M1": {
+   "hoop_max": 29.3293825,
+   "hoop_min": 28.1115125,
+   "hoop_mean": 28.583351923076922,
+   "radial_max": -0.3394750225,
+   "radial_min": -0.4747688749999999,
+   "axial_min": -3.70900575,
+   "axial_max": -0.5358033000000001,
+   "shear_rz_max": 0.06375831250000001,
+   "uz_mean_mm": -0.009840188633027524,
+   "ur_mean_mm": 0.14499415137614677
+  },
+  "M2": {
+   "hoop_max": 25.3769975,
+   "hoop_min": 21.7572175,
+   "hoop_mean": 23.634761517857147,
+   "radial_max": -0.5416457000000001,
+   "radial_min": -1.123021,
+   "axial_min": -8.539989,
+   "axial_max": -0.9099049250000001,
+   "shear_rz_max": 0.273278925,
+   "uz_mean_mm": -0.0347919946184739,
+   "ur_mean_mm": 0.12520772088353413
+  },
+  "M3": {
+   "hoop_max": 25.846755,
+   "hoop_min": 18.461705,
+   "hoop_mean": 20.51009453196935,
+   "radial_max": -1.430027,
+   "radial_min": -5.29965975,
+   "axial_min": -17.89159,
+   "axial_max": -1.6420934500000002,
+   "shear_rz_max": 0.47571552500000003,
+   "uz_mean_mm": -0.06755827312796207,
+   "ur_mean_mm": 0.12182604802527645
+  },
+  "S1": {
+   "hoop_max": 65.388805,
+   "hoop_min": 53.4725675,
+   "hoop_mean": 57.6738669792467,
+   "radial_max": -0.777260925,
+   "radial_min": -2.564974,
+   "axial_min": -10.04646825,
+   "axial_max": -1.2909194,
+   "shear_rz_max": 0.27479302499999997,
+   "uz_mean_mm": 0.1249631587434555,
+   "ur_mean_mm": 0.4937196219895288
+  },
+  "centre_tube_midgap": {
+   "membrane_MPa": -20.350453485899227,
+   "bending_MPa": 0.8977701969486774
+  },
+  "centre_tube_near_flange": {
+   "membrane_MPa": -18.127035119689054,
+   "bending_MPa": 5.5422988364770776
+  },
+  "interface_MPa": {
+   "M1": {
+    "mean": -0.0037886259090909083,
+    "max": 3.728500000000008e-05
+   },
+   "M2": {
+    "mean": -0.0026335873562499997,
+    "max": 0.0101491025
+   },
+   "M3": {
+    "mean": -0.0015032376126923072,
+    "max": 0.026795582500000005
+   },
+   "S1": {
+    "mean": 0.0022857625295454567,
+    "max": 0.06976545575000001
+   }
+  },
+  "thrust_flange_vonMises_MPa": 10.311151572111303,
+  "local_peak_beside_corners_depends_on_mesh_MPa": {
+   "thrust_flange": 10.212689769092878,
+   "S1_outer_flange": 8.075909284125384,
+   "S1_tube": 24.000335028827838,
+   "web": 9.280300424464539,
+   "centre_tube": 24.58712916534841,
+   "M2_flange": 8.030068002524663,
+   "M1_flange": 5.034548542279742
+  },
+  "S1_outer_flange_vonMises_MPa": 8.271959995734521,
+  "S1_tube_vonMises_MPa": 22.87893000974254,
+  "web_vonMises_MPa": 10.43403799211323,
+  "centre_tube_vonMises_MPa": 23.903143875365704,
+  "M2_flange_vonMises_MPa": 8.610369481602389,
+  "M1_flange_vonMises_MPa": 5.0345485422797465,
+  "tie_bar_axial_MPa": 27.64480407823129,
+  "elements": 1047,
+  "Fz_applied_kN": -896.2355894922263,
+  "Fz_reaction_kN": 4.979087000000001
+ },
+ "free_EM_h6": {
+  "M1": {
+   "hoop_max": 28.917005,
+   "hoop_min": 28.29,
+   "hoop_mean": 28.58695706666668,
+   "radial_max": -0.539245325,
+   "radial_min": -0.6851301,
+   "axial_min": -3.4653915,
+   "axial_max": -0.8609196,
+   "shear_rz_max": 0.0528709575,
+   "uz_mean_mm": -0.009858849109929077,
+   "ur_mean_mm": 0.14503723333333335
+  },
+  "M2": {
+   "hoop_max": 24.775415,
+   "hoop_min": 21.324585,
+   "hoop_mean": 23.052614062499995,
+   "radial_max": -0.5977251749999999,
+   "radial_min": -1.17776575,
+   "axial_min": -7.51937225,
+   "axial_max": -1.221142675,
+   "shear_rz_max": 0.234188925,
+   "uz_mean_mm": -0.03466350506329114,
+   "ur_mean_mm": 0.12248946329113924
+  },
+  "M3": {
+   "hoop_max": 25.59066,
+   "hoop_min": 18.3695125,
+   "hoop_mean": 20.494133130424206,
+   "radial_max": -1.55906825,
+   "radial_min": -5.339541,
+   "axial_min": -17.89983,
+   "axial_max": -2.722428,
+   "shear_rz_max": 0.47919734999999997,
+   "uz_mean_mm": -0.0671433680842912,
+   "ur_mean_mm": 0.12177945210727968
+  },
+  "S1": {
+   "hoop_max": 64.4726525,
+   "hoop_min": 53.5034475,
+   "hoop_mean": 57.66662618772643,
+   "radial_max": -1.36310875,
+   "radial_min": -2.8053045,
+   "axial_min": -10.1430725,
+   "axial_max": -2.01288375,
+   "shear_rz_max": 0.2923799,
+   "uz_mean_mm": 0.12534518320987653,
+   "ur_mean_mm": 0.49351919629629626
+  },
+  "centre_tube_midgap": {
+   "membrane_MPa": -20.39319850983552,
+   "bending_MPa": 0.8997992588908665
+  },
+  "centre_tube_near_flange": {
+   "membrane_MPa": -17.729015020161032,
+   "bending_MPa": 6.123230718164631
+  },
+  "interface_MPa": {
+   "M1": {
+    "mean": 0.000635636652631579,
+    "max": 0.001612984425
+   },
+   "M2": {
+    "mean": -0.002777860572416667,
+    "max": 0.00197175565
+   },
+   "M3": {
+    "mean": -0.006864273108358695,
+    "max": 0.00045338781749999996
+   },
+   "S1": {
+    "mean": 0.0012781826558684213,
+    "max": 0.015019610249999999
+   }
+  },
+  "thrust_flange_vonMises_MPa": 10.39252680744779,
+  "local_peak_beside_corners_depends_on_mesh_MPa": {
+   "thrust_flange": 10.831770332143618,
+   "S1_outer_flange": 8.52566779692149,
+   "S1_tube": 24.405193688527437,
+   "web": 11.55514191202545,
+   "centre_tube": 25.55646498000386,
+   "M2_flange": 13.028695965312842,
+   "M1_flange": 4.830480812158936
+  },
+  "S1_outer_flange_vonMises_MPa": 8.930670116366407,
+  "S1_tube_vonMises_MPa": 25.705458214363695,
+  "web_vonMises_MPa": 14.24797775316309,
+  "centre_tube_vonMises_MPa": 25.19707075080938,
+  "M2_flange_vonMises_MPa": 6.978670021645211,
+  "M1_flange_vonMises_MPa": 4.884025863787092,
+  "tie_bar_axial_MPa": 27.012284279761907,
+  "elements": 2648,
+  "Fz_applied_kN": -893.6366385346973,
+  "Fz_reaction_kN": 4.964648
+ },
+ "free_EM_h3": {
+  "M1": {
+   "hoop_max": 29.300085,
+   "hoop_min": 28.0787975,
+   "hoop_mean": 28.582679438775507,
+   "radial_max": -0.33535480000000006,
+   "radial_min": -0.6850588,
+   "axial_min": -3.75911925,
+   "axial_max": -0.479460925,
+   "shear_rz_max": 0.0629072925,
+   "uz_mean_mm": -0.009861174055387714,
+   "ur_mean_mm": 0.14503933756294057
+  },
+  "M2": {
+   "hoop_max": 25.07993,
+   "hoop_min": 21.5082025,
+   "hoop_mean": 23.308722845911955,
+   "radial_max": -0.5276604,
+   "radial_min": -1.2293135,
+   "axial_min": -8.590536,
+   "axial_max": -0.778271025,
+   "shear_rz_max": 0.26762045,
+   "uz_mean_mm": -0.03470536368083867,
+   "ur_mean_mm": 0.12378779423412929
+  },
+  "M3": {
+   "hoop_max": 26.237945,
+   "hoop_min": 18.36626,
+   "hoop_mean": 20.49434167939666,
+   "radial_max": -1.21438175,
+   "radial_min": -5.3620075,
+   "axial_min": -17.97468,
+   "axial_max": -1.557708,
+   "shear_rz_max": 0.481119775,
+   "uz_mean_mm": -0.0668825558223684,
+   "ur_mean_mm": 0.12184730695850202
+  },
+  "S1": {
+   "hoop_max": 65.59724,
+   "hoop_min": 53.4065725,
+   "hoop_mean": 57.66761650184493,
+   "radial_max": -0.744757825,
+   "radial_min": -2.82215,
+   "axial_min": -10.246505,
+   "axial_max": -1.1026997250000001,
+   "shear_rz_max": 0.29986675,
+   "uz_mean_mm": 0.12522626963675212,
+   "ur_mean_mm": 0.49274743189102566
+  },
+  "centre_tube_midgap": {
+   "membrane_MPa": -20.460862296206354,
+   "bending_MPa": 0.8969178616421875
+  },
+  "centre_tube_near_flange": {
+   "membrane_MPa": -17.240140301509737,
+   "bending_MPa": 6.04461553304158
+  },
+  "interface_MPa": {
+   "M1": {
+    "mean": 0.0008467908271794871,
+    "max": 0.0017576409
+   },
+   "M2": {
+    "mean": -0.0017163170324883716,
+    "max": 0.0016490644749999998
+   },
+   "M3": {
+    "mean": -0.006165438346113637,
+    "max": 0.000178419621
+   },
+   "S1": {
+    "mean": 0.0004507904596874999,
+    "max": 0.011477682500000001
+   }
+  },
+  "thrust_flange_vonMises_MPa": 10.426297339389553,
+  "local_peak_beside_corners_depends_on_mesh_MPa": {
+   "thrust_flange": 12.121301712758978,
+   "S1_outer_flange": 9.606057238193891,
+   "S1_tube": 24.38747492384339,
+   "web": 13.356742573798261,
+   "centre_tube": 25.904600486592447,
+   "M2_flange": 13.208636503282001,
+   "M1_flange": 5.3587215590244455
+  },
+  "S1_outer_flange_vonMises_MPa": 9.117367070762322,
+  "S1_tube_vonMises_MPa": 27.287519867915385,
+  "web_vonMises_MPa": 16.55984304531583,
+  "centre_tube_vonMises_MPa": 26.307781789947118,
+  "M2_flange_vonMises_MPa": 9.404392369149695,
+  "M1_flange_vonMises_MPa": 5.523382388846446,
+  "tie_bar_axial_MPa": 26.591059946959707,
+  "elements": 8545,
+  "Fz_applied_kN": -893.1125897516769,
+  "Fz_reaction_kN": 4.961737
+ },
+ "free_EM_cool_h6": {
+  "M1": {
+   "hoop_max": 28.931905,
+   "hoop_min": 28.266915,
+   "hoop_mean": 28.587714400000003,
+   "radial_max": -0.5306593000000001,
+   "radial_min": -0.6780267249999999,
+   "axial_min": -3.46524975,
+   "axial_max": -0.861015,
+   "shear_rz_max": 0.048819114999999996,
+   "uz_mean_mm": -0.32148685663120563,
+   "ur_mean_mm": -1.5403703829787232
+  },
+  "M2": {
+   "hoop_max": 24.4404175,
+   "hoop_min": 20.8101425,
+   "hoop_mean": 23.05316829861111,
+   "radial_max": -0.59041935,
+   "radial_min": -1.167319,
+   "axial_min": -7.50645175,
+   "axial_max": -1.2776345,
+   "shear_rz_max": 0.228098825,
+   "uz_mean_mm": -0.9958490895117542,
+   "ur_mean_mm": -1.569293596745027
+  },
+  "M3": {
+   "hoop_max": 26.64655,
+   "hoop_min": 17.8620925,
+   "hoop_mean": 20.49453247610492,
+   "radial_max": -1.54052175,
+   "radial_min": -5.29572675,
+   "axial_min": -17.8510275,
+   "axial_max": -2.7232485,
+   "shear_rz_max": 0.467824075,
+   "uz_mean_mm": -2.056167390804598,
+   "ur_mean_mm": -1.5556941954022987
+  },
+  "S1": {
+   "hoop_max": 64.824355,
+   "hoop_min": 53.14408,
+   "hoop_mean": 57.67462197517179,
+   "radial_max": -1.355384,
+   "radial_min": -2.79507825,
+   "axial_min": -10.1387375,
+   "axial_max": -2.0130795,
+   "shear_rz_max": 0.29112325,
+   "uz_mean_mm": -1.6512764726631393,
+   "ur_mean_mm": -2.30327746031746
+  },
+  "centre_tube_midgap": {
+   "membrane_MPa": -20.390854799844416,
+   "bending_MPa": 0.9118601975994718
+  },
+  "centre_tube_near_flange": {
+   "membrane_MPa": -17.74037766683504,
+   "bending_MPa": 6.222446880518894
+  },
+  "interface_MPa": {
+   "M1": {
+    "mean": 0.0006503855162500001,
+    "max": 0.0016273416875
+   },
+   "M2": {
+    "mean": -0.0028288499554166664,
+    "max": 0.0019769510499999996
+   },
+   "M3": {
+    "mean": -0.006967294329472825,
+    "max": 0.00045297862874999997
+   },
+   "S1": {
+    "mean": 0.001287212236375,
+    "max": 0.015033303999999999
+   }
+  },
+  "thrust_flange_vonMises_MPa": 10.400376129660348,
+  "local_peak_beside_corners_depends_on_mesh_MPa": {
+   "thrust_flange": 10.979990457710155,
+   "S1_outer_flange": 8.549510925014758,
+   "S1_tube": 24.41293138049156,
+   "web": 11.562079203554163,
+   "centre_tube": 25.692425219783594,
+   "M2_flange": 13.013520661361161,
+   "M1_flange": 4.826279893214099
+  },
+  "S1_outer_flange_vonMises_MPa": 8.960368997133097,
+  "S1_tube_vonMises_MPa": 25.724500919951712,
+  "web_vonMises_MPa": 14.26019540862179,
+  "centre_tube_vonMises_MPa": 25.32896863674431,
+  "M2_flange_vonMises_MPa": 7.00983947008589,
+  "M1_flange_vonMises_MPa": 4.882592300084215,
+  "tie_bar_axial_MPa": 27.008650607142858,
+  "elements": 2648,
+  "Fz_applied_kN": -893.6366385346973,
+  "Fz_reaction_kN": 4.964648
+ },
+ "free_cool_h6": {
+  "M1": {
+   "hoop_max": 0.022239312500000007,
+   "hoop_min": -0.06525369249999999,
+   "hoop_mean": 0.0007574869333333449,
+   "radial_max": 0.008585975999999999,
+   "radial_min": 0.006915631499999999,
+   "axial_min": -0.0028071057500000007,
+   "axial_max": 0.00021500499999999988,
+   "shear_rz_max": 0.004371952,
+   "uz_mean_mm": -0.3116280034397163,
+   "ur_mean_mm": -1.6852140567375888
+  },
+  "M2": {
+   "hoop_max": 0.14832453249999997,
+   "hoop_min": -0.5144425,
+   "hoop_mean": 0.0005540819922839601,
+   "radial_max": 0.011608050000000002,
+   "radial_min": 0.00722316775,
+   "axial_min": -0.05848824,
+   "axial_max": 0.01592845275,
+   "shear_rz_max": 0.006203285,
+   "uz_mean_mm": -0.9611856014466545,
+   "ur_mean_mm": -1.6915863092224233
+  },
+  "M3": {
+   "hoop_max": 1.281084,
+   "hoop_min": -1.33948625,
+   "hoop_mean": 0.00039933492553550907,
+   "radial_max": 0.0443131725,
+   "radial_min": 0.0170008325,
+   "axial_min": -0.06456210000000001,
+   "axial_max": 0.066875005,
+   "shear_rz_max": 0.011928865000000002,
+   "uz_mean_mm": -1.989024032183908,
+   "ur_mean_mm": -1.6772768827586204
+  },
+  "S1": {
+   "hoop_max": 0.42384597499999993,
+   "hoop_min": -0.42726122499999997,
+   "hoop_mean": 0.007995885261609856,
+   "radial_max": 0.0102852625,
+   "radial_min": 0.00750228175,
+   "axial_min": -0.004699045,
+   "axial_max": 0.004822654250000001,
+   "shear_rz_max": 0.0017164939999999998,
+   "uz_mean_mm": -1.7766216772486771,
+   "ur_mean_mm": -2.7964708730158727
+  },
+  "centre_tube_midgap": {
+   "membrane_MPa": 0.0023432812646760155,
+   "bending_MPa": 0.012061117899819656
+  },
+  "centre_tube_near_flange": {
+   "membrane_MPa": -0.011362599134777232,
+   "bending_MPa": 0.09921614078096624
+  },
+  "interface_MPa": {
+   "M1": {
+    "mean": 1.4748831846052632e-05,
+    "max": 7.93665125e-05
+   },
+   "M2": {
+    "mean": -5.098935957857144e-05,
+    "max": 5.1953949625e-06
+   },
+   "M3": {
+    "mean": -0.00010302121878804348,
+    "max": -4.0919028749999996e-07
+   },
+   "S1": {
+    "mean": 9.02980197368421e-06,
+    "max": 1.9465577499999997e-05
+   }
+  },
+  "thrust_flange_vonMises_MPa": 0.0846031016370716,
+  "local_peak_beside_corners_depends_on_mesh_MPa": {
+   "thrust_flange": 0.14951321242563806,
+   "S1_outer_flange": 0.030676095371005085,
+   "S1_tube": 0.03182827898464698,
+   "web": 0.05534352132341841,
+   "centre_tube": 0.1438407537017913,
+   "M2_flange": 0.06790027072245572,
+   "M1_flange": 0.0689755556118854
+  },
+  "S1_outer_flange_vonMises_MPa": 0.03086660336598887,
+  "S1_tube_vonMises_MPa": 0.02998803134214773,
+  "web_vonMises_MPa": 0.061196326512495146,
+  "centre_tube_vonMises_MPa": 0.18111588503092735,
+  "M2_flange_vonMises_MPa": 0.0820998748103804,
+  "M1_flange_vonMises_MPa": 0.08489883113915425,
+  "tie_bar_axial_MPa": -0.0036335588247500003,
+  "elements": 2648,
+  "Fz_applied_kN": 0.0,
+  "Fz_reaction_kN": 3.011323e-10
+ },
+ "bonded_EM_h12": {
+  "M1": {
+   "hoop_max": 8.5386095,
+   "hoop_min": 7.480686,
+   "hoop_mean": 8.163915875,
+   "radial_max": 0.36266984324999996,
+   "radial_min": -0.309385875,
+   "axial_min": -4.93224025,
+   "axial_max": -0.561914325,
+   "shear_rz_max": 0.7199764000000001,
+   "uz_mean_mm": -0.009631395357798167,
+   "ur_mean_mm": 0.045135034862385306
+  },
+  "M2": {
+   "hoop_max": 8.173557,
+   "hoop_min": 7.29867425,
+   "hoop_mean": 7.84705502232143,
+   "radial_max": 0.6679735,
+   "radial_min": -0.9243683,
+   "axial_min": -5.801464,
+   "axial_max": -0.675343175,
+   "shear_rz_max": 0.7297502749999999,
+   "uz_mean_mm": -0.03348686012048193,
+   "ur_mean_mm": 0.044817778473895585
+  },
+  "M3": {
+   "hoop_max": 16.4476375,
+   "hoop_min": 5.17406175,
+   "hoop_mean": 8.671502906305353,
+   "radial_max": 0.608492875,
+   "radial_min": -4.53416125,
+   "axial_min": -15.11369,
+   "axial_max": -0.7973863,
+   "shear_rz_max": 2.37385425,
+   "uz_mean_mm": -0.0702298886277873,
+   "ur_mean_mm": 0.05980764192109777
+  },
+  "S1": {
+   "hoop_max": 21.988435,
+   "hoop_min": 8.7338645,
+   "hoop_mean": 14.071294214445727,
+   "radial_max": 7.409537,
+   "radial_min": -2.04491475,
+   "axial_min": -5.08986025,
+   "axial_max": 2.7598115675,
+   "shear_rz_max": 4.8321165,
+   "uz_mean_mm": 0.025825638104712043,
+   "ur_mean_mm": 0.1211582257591623
+  },
+  "centre_tube_midgap": {
+   "membrane_MPa": -18.76754,
+   "bending_MPa": 4.645415999999945
+  },
+  "centre_tube_near_flange": {
+   "membrane_MPa": -16.716120375,
+   "bending_MPa": 8.027632249999902
+  },
+  "interface_MPa": {
+   "M1": {
+    "mean": 0.6860826856818182,
+    "max": 1.03083295
+   },
+   "M2": {
+    "mean": 0.4320829312500001,
+    "max": 0.66608975
+   },
+   "M3": {
+    "mean": 0.5945112269230769,
+    "max": 0.8976897250000001
+   },
+   "S1": {
+    "mean": 0.501354961659091,
+    "max": 1.15372435
+   }
+  },
+  "thrust_flange_vonMises_MPa": 21.956712007755794,
+  "local_peak_beside_corners_depends_on_mesh_MPa": {
+   "thrust_flange": 21.372073267335292,
+   "S1_outer_flange": 43.80821981447347,
+   "S1_tube": 44.92450117632716,
+   "web": 17.311009893428327,
+   "centre_tube": 33.12907106556448,
+   "M2_flange": 17.56746289197936,
+   "M1_flange": 17.840613914304384
+  },
+  "S1_outer_flange_vonMises_MPa": 43.60058169981181,
+  "S1_tube_vonMises_MPa": 45.174784818669615,
+  "web_vonMises_MPa": 23.254052590754526,
+  "centre_tube_vonMises_MPa": 36.339070894469366,
+  "M2_flange_vonMises_MPa": 17.897826360725816,
+  "M1_flange_vonMises_MPa": 17.840613914304402,
+  "tie_bar_axial_MPa": 24.501769275510206,
+  "elements": 988,
+  "Fz_applied_kN": -896.2437607264486,
+  "Fz_reaction_kN": 4.979132
+ },
+ "bonded_EM_h6": {
+  "M1": {
+   "hoop_max": 8.3711925,
+   "hoop_min": 7.67383625,
+   "hoop_mean": 8.165675466666668,
+   "radial_max": -0.0823663975,
+   "radial_min": -0.417027975,
+   "axial_min": -4.0670655,
+   "axial_max": -1.4621619249999998,
+   "shear_rz_max": 0.321642525,
+   "uz_mean_mm": -0.00961111943617021,
+   "ur_mean_mm": 0.04518763386524823
+  },
+  "M2": {
+   "hoop_max": 7.906513,
+   "hoop_min": 7.33045,
+   "hoop_mean": 7.658534632330246,
+   "radial_max": -0.36153552499999997,
+   "radial_min": -0.9231676000000001,
+   "axial_min": -5.472426,
+   "axial_max": -0.99667425,
+   "shear_rz_max": 0.6868116999999999,
+   "uz_mean_mm": -0.03339254526220615,
+   "ur_mean_mm": 0.04410164424954792
+  },
+  "M3": {
+   "hoop_max": 16.1452825,
+   "hoop_min": 5.15139175,
+   "hoop_mean": 8.676097815420407,
+   "radial_max": 0.064854685,
+   "radial_min": -4.53161425,
+   "axial_min": -15.144035,
+   "axial_max": -0.76818555,
+   "shear_rz_max": 2.79840475,
+   "uz_mean_mm": -0.06958796538651316,
+   "ur_mean_mm": 0.05956927627467106
+  },
+  "S1": {
+   "hoop_max": 20.790725,
+   "hoop_min": 8.84280875,
+   "hoop_mean": 14.065065810573287,
+   "radial_max": 3.61848725,
+   "radial_min": -2.21337775,
+   "axial_min": -5.1917075,
+   "axial_max": 0.507218725,
+   "shear_rz_max": 4.08963,
+   "uz_mean_mm": 0.026186150781305116,
+   "ur_mean_mm": 0.12153807379188712
+  },
+  "centre_tube_midgap": {
+   "membrane_MPa": -18.731316083333343,
+   "bending_MPa": 4.6453185000000055
+  },
+  "centre_tube_near_flange": {
+   "membrane_MPa": -16.691839969696968,
+   "bending_MPa": 7.49868006818182
+  },
+  "interface_MPa": {
+   "M1": {
+    "mean": 0.6844493842105264,
+    "max": 0.9729770750000001
+   },
+   "M2": {
+    "mean": 0.456961844047619,
+    "max": 0.69719935
+   },
+   "M3": {
+    "mean": 0.6444879852173913,
+    "max": 0.86689245
+   },
+   "S1": {
+    "mean": 0.5442240038815789,
+    "max": 1.51736125
+   }
+  },
+  "thrust_flange_vonMises_MPa": 22.395955730514473,
+  "local_peak_beside_corners_depends_on_mesh_MPa": {
+   "thrust_flange": 21.777670325680734,
+   "S1_outer_flange": 44.11198363305263,
+   "S1_tube": 45.52952065071937,
+   "web": 21.31944064096653,
+   "centre_tube": 36.935456362129884,
+   "M2_flange": 22.36038376659089,
+   "M1_flange": 17.092253671142252
+  },
+  "S1_outer_flange_vonMises_MPa": 44.11874784072176,
+  "S1_tube_vonMises_MPa": 45.6242388182483,
+  "web_vonMises_MPa": 27.74641869259558,
+  "centre_tube_vonMises_MPa": 39.7546562652421,
+  "M2_flange_vonMises_MPa": 16.702226175572065,
+  "M1_flange_vonMises_MPa": 17.29253655125827,
+  "tie_bar_axial_MPa": 24.865400648809526,
+  "elements": 2542,
+  "Fz_applied_kN": -893.6363337316934,
+  "Fz_reaction_kN": 4.964647
+ },
+ "bonded_EM_h3": {
+  "M1": {
+   "hoop_max": 8.53698275,
+   "hoop_min": 7.43745775,
+   "hoop_mean": 8.168947849489795,
+   "radial_max": 0.39800207499999996,
+   "radial_min": -0.44963335,
+   "axial_min": -4.91094375,
+   "axial_max": -0.42486290000000004,
+   "shear_rz_max": 0.697822725,
+   "uz_mean_mm": -0.009634177668680764,
+   "ur_mean_mm": 0.045265001107754284
+  },
+  "M2": {
+   "hoop_max": 8.16164775,
+   "hoop_min": 7.15740225,
+   "hoop_mean": 7.741422677279876,
+   "radial_max": 0.6694949250000001,
+   "radial_min": -0.994452575,
+   "axial_min": -5.90010575,
+   "axial_max": -0.5469320249999999,
+   "shear_rz_max": 0.726318025,
+   "uz_mean_mm": -0.033444718584740823,
+   "ur_mean_mm": 0.04450033097262668
+  },
+  "M3": {
+   "hoop_max": 17.262945,
+   "hoop_min": 5.14177925,
+   "hoop_mean": 8.674150422423184,
+   "radial_max": 2.1774035,
+   "radial_min": -4.59217575,
+   "axial_min": -15.15769,
+   "axial_max": -0.10199877499999999,
+   "shear_rz_max": 3.2356295,
+   "uz_mean_mm": -0.0692170933685601,
+   "ur_mean_mm": 0.059442518346103035
+  },
+  "S1": {
+   "hoop_max": 22.1625275,
+   "hoop_min": 8.70912825,
+   "hoop_mean": 14.068290449011338,
+   "radial_max": 8.438407,
+   "radial_min": -2.22973675,
+   "axial_min": -5.24680175,
+   "axial_max": 2.676375,
+   "shear_rz_max": 5.5963285,
+   "uz_mean_mm": 0.026291901181623934,
+   "ur_mean_mm": 0.12256905389957265
+  },
+  "centre_tube_midgap": {
+   "membrane_MPa": -18.76347600877193,
+   "bending_MPa": 4.679594097744375
+  },
+  "centre_tube_near_flange": {
+   "membrane_MPa": -16.687185652083333,
+   "bending_MPa": 7.742561158928592
+  },
+  "interface_MPa": {
+   "M1": {
+    "mean": 0.7100261243589743,
+    "max": 1.11725625
+   },
+   "M2": {
+    "mean": 0.5252747226744187,
+    "max": 0.84146875
+   },
+   "M3": {
+    "mean": 0.7450468725568182,
+    "max": 1.13668725
+   },
+   "S1": {
+    "mean": 0.6233960113055556,
+    "max": 1.7579875
+   }
+  },
+  "thrust_flange_vonMises_MPa": 22.805037936056834,
+  "local_peak_beside_corners_depends_on_mesh_MPa": {
+   "thrust_flange": 22.329359997075453,
+   "S1_outer_flange": 44.299687669303104,
+   "S1_tube": 45.81718240521048,
+   "web": 25.010807255885304,
+   "centre_tube": 39.478029769525925,
+   "M2_flange": 22.737759972490142,
+   "M1_flange": 18.30247481948106
+  },
+  "S1_outer_flange_vonMises_MPa": 44.1990242235106,
+  "S1_tube_vonMises_MPa": 45.85968116392373,
+  "web_vonMises_MPa": 31.47410692708736,
+  "centre_tube_vonMises_MPa": 40.921080983280035,
+  "M2_flange_vonMises_MPa": 18.1655310739484,
+  "M1_flange_vonMises_MPa": 18.97653863853398,
+  "tie_bar_axial_MPa": 25.060315576190476,
+  "elements": 8436,
+  "Fz_applied_kN": -893.112589460036,
+  "Fz_reaction_kN": 4.961737
+ },
+ "bonded_EM_cool_h6": {
+  "M1": {
+   "hoop_max": 26.8607675,
+   "hoop_min": 23.821765,
+   "hoop_mean": 25.298210100000006,
+   "radial_max": 0.99719315,
+   "radial_min": -1.204616,
+   "axial_min": 4.84219175,
+   "axial_max": 11.679905,
+   "shear_rz_max": 3.56372725,
+   "uz_mean_mm": -0.2983792224113475,
+   "ur_mean_mm": -1.5755659929078014
+  },
+  "M2": {
+   "hoop_max": 24.13644,
+   "hoop_min": 15.79683,
+   "hoop_mean": 20.916791327160492,
+   "radial_max": 0.7718371499999999,
+   "radial_min": -1.36899025,
+   "axial_min": -2.14982225,
+   "axial_max": 8.57261775,
+   "shear_rz_max": 2.85337175,
+   "uz_mean_mm": -0.9759366833634718,
+   "ur_mean_mm": -1.5955466202531647
+  },
+  "M3": {
+   "hoop_max": 29.61193,
+   "hoop_min": 7.11714475,
+   "hoop_mean": 17.265706565391884,
+   "radial_max": -0.204381925,
+   "radial_min": -7.9805715,
+   "axial_min": -23.7574775,
+   "axial_max": 12.41617,
+   "shear_rz_max": 6.53525575,
+   "uz_mean_mm": -2.0615489284539477,
+   "ur_mean_mm": -1.584963866776316
+  },
+  "S1": {
+   "hoop_max": 36.3654925,
+   "hoop_min": 20.044995,
+   "hoop_mean": 26.784061835930608,
+   "radial_max": 0.827042425,
+   "radial_min": -2.5519005,
+   "axial_min": -11.373002,
+   "axial_max": 13.159135,
+   "shear_rz_max": 5.05016925,
+   "uz_mean_mm": -1.7514899541446207,
+   "ur_mean_mm": -2.580739689594356
+  },
+  "centre_tube_midgap": {
+   "membrane_MPa": -32.709210666666685,
+   "bending_MPa": 16.65643331250001
+  },
+  "centre_tube_near_flange": {
+   "membrane_MPa": -17.039277416666664,
+   "bending_MPa": 9.78970655113637
+  },
+  "interface_MPa": {
+   "M1": {
+    "mean": -0.5393526912894737,
+    "max": -0.01237133925
+   },
+   "M2": {
+    "mean": -0.42866711035714283,
+    "max": -0.07831141
+   },
+   "M3": {
+    "mean": 0.3425181799999999,
+    "max": 0.942337875
+   },
+   "S1": {
+    "mean": 0.5743860844736842,
+    "max": 0.7870714
+   }
+  },
+  "thrust_flange_vonMises_MPa": 24.454229786811723,
+  "local_peak_beside_corners_depends_on_mesh_MPa": {
+   "thrust_flange": 22.165828128370006,
+   "S1_outer_flange": 38.576014972624804,
+   "S1_tube": 43.04422588875991,
+   "web": 13.374514350706976,
+   "centre_tube": 54.07936946727982,
+   "M2_flange": 17.112088318380348,
+   "M1_flange": 15.20612304470366
+  },
+  "S1_outer_flange_vonMises_MPa": 40.23696706818427,
+  "S1_tube_vonMises_MPa": 46.111605817781204,
+  "web_vonMises_MPa": 19.069503761254,
+  "centre_tube_vonMises_MPa": 64.33133449140034,
+  "M2_flange_vonMises_MPa": 15.041390935055679,
+  "M1_flange_vonMises_MPa": 16.796057242838597,
+  "tie_bar_axial_MPa": 26.605665363095238,
+  "elements": 2542,
+  "Fz_applied_kN": -893.6363337316934,
+  "Fz_reaction_kN": 4.964647
+ },
+ "bonded_cool_h6": {
+  "M1": {
+   "hoop_max": 19.1869325,
+   "hoop_min": 15.4976575,
+   "hoop_mean": 17.1325343,
+   "radial_max": 1.4142210249999998,
+   "radial_min": -0.9694562250000001,
+   "axial_min": 6.30435375,
+   "axial_max": 15.502515,
+   "shear_rz_max": 3.663008,
+   "uz_mean_mm": -0.28876809900709227,
+   "ur_mean_mm": -1.6205674078014185
+  },
+  "M2": {
+   "hoop_max": 16.707765,
+   "hoop_min": 7.986642,
+   "hoop_mean": 13.258256877314814,
+   "radial_max": 1.226937975,
+   "radial_min": -0.466649975,
+   "axial_min": -0.736964475,
+   "axial_max": 13.01324,
+   "shear_rz_max": 2.1667665,
+   "uz_mean_mm": -0.9425441499095842,
+   "ur_mean_mm": -1.6394575497287522
+  },
+  "M3": {
+   "hoop_max": 15.07014,
+   "hoop_min": 1.25481825,
+   "hoop_mean": 8.589608927518697,
+   "radial_max": 1.76447725,
+   "radial_min": -5.072006,
+   "axial_min": -8.6941565,
+   "axial_max": 20.3703925,
+   "shear_rz_max": 3.79761675,
+   "uz_mean_mm": -1.9919609671052632,
+   "ur_mean_mm": -1.644340324013158
+  },
+  "S1": {
+   "hoop_max": 17.2703375,
+   "hoop_min": 7.743818,
+   "hoop_mean": 12.71899614235748,
+   "radial_max": 1.61962575,
+   "radial_min": -3.56174775,
+   "axial_min": -6.5068395,
+   "axial_max": 17.0161775,
+   "shear_rz_max": 3.386031,
+   "uz_mean_mm": -1.7776760917107584,
+   "ur_mean_mm": -2.701962964726631
+  },
+  "centre_tube_midgap": {
+   "membrane_MPa": -13.977895500000004,
+   "bending_MPa": 21.30175299375001
+  },
+  "centre_tube_near_flange": {
+   "membrane_MPa": -0.34743800757575793,
+   "bending_MPa": 17.288388340909094
+  },
+  "interface_MPa": {
+   "M1": {
+    "mean": -1.2238020921052633,
+    "max": -0.60383925
+   },
+   "M2": {
+    "mean": -0.8856289511904764,
+    "max": -0.567864425
+   },
+   "M3": {
+    "mean": -0.30196982141304346,
+    "max": 0.45306777500000006
+   },
+   "S1": {
+    "mean": 0.0301621017368421,
+    "max": 0.6273886
+   }
+  },
+  "thrust_flange_vonMises_MPa": 19.09888245659063,
+  "local_peak_beside_corners_depends_on_mesh_MPa": {
+   "thrust_flange": 17.028507892840807,
+   "S1_outer_flange": 14.902874913682998,
+   "S1_tube": 25.986987919617015,
+   "web": 8.379016643770244,
+   "centre_tube": 41.1896824222136,
+   "M2_flange": 18.02218345595933,
+   "M1_flange": 14.639859627725235
+  },
+  "S1_outer_flange_vonMises_MPa": 15.741885127308969,
+  "S1_tube_vonMises_MPa": 30.443653309152012,
+  "web_vonMises_MPa": 10.766815051203643,
+  "centre_tube_vonMises_MPa": 55.84417544131748,
+  "M2_flange_vonMises_MPa": 15.890654895716338,
+  "M1_flange_vonMises_MPa": 17.13143129972763,
+  "tie_bar_axial_MPa": 1.7402647119761907,
+  "elements": 2542,
+  "Fz_applied_kN": 0.0,
+  "Fz_reaction_kN": 3.790055e-10
+ },
+ "banded_wound_h6": {
+  "M1": {
+   "hoop_max": 16.5428725,
+   "hoop_min": 12.93388,
+   "hoop_mean": 14.168649033333335,
+   "radial_max": -1.1235707,
+   "radial_min": -2.32359,
+   "axial_min": -2.91937025,
+   "axial_max": 0.27022892500000006,
+   "shear_rz_max": 1.32349925,
+   "uz_mean_mm": 0.002251383319042553,
+   "ur_mean_mm": -0.07287606531914893
+  },
+  "M2": {
+   "hoop_max": 16.8762775,
+   "hoop_min": 11.261895,
+   "hoop_mean": 13.747631797839505,
+   "radial_max": -0.57435923,
+   "radial_min": -2.1155145,
+   "axial_min": -7.58196675,
+   "axial_max": 0.04440110000000002,
+   "shear_rz_max": 1.49492925,
+   "uz_mean_mm": 0.009444828657594339,
+   "ur_mean_mm": -0.07416452498427673
+  },
+  "M3": {
+   "hoop_max": 6.08445375,
+   "hoop_min": -8.1941475,
+   "hoop_mean": -2.342022783711402,
+   "radial_max": 1.14232686,
+   "radial_min": -5.7295015,
+   "axial_min": -17.90654,
+   "axial_max": 2.40798225,
+   "shear_rz_max": 4.65944,
+   "uz_mean_mm": 0.025135466226819923,
+   "ur_mean_mm": -0.14536633524904213
+  },
+  "S1": {
+   "hoop_max": 11.3769975,
+   "hoop_min": -19.11996,
+   "hoop_mean": -7.122064457086028,
+   "radial_max": 2.427045889,
+   "radial_min": -7.43925725,
+   "axial_min": -29.854835,
+   "axial_max": -0.879469625,
+   "shear_rz_max": 8.78388825,
+   "uz_mean_mm": 0.11542325255731922,
+   "ur_mean_mm": -0.25758891040564375
+  },
+  "centre_tube_midgap": {
+   "membrane_MPa": -1.2152162870000003,
+   "bending_MPa": 10.998153806250004
+  },
+  "centre_tube_near_flange": {
+   "membrane_MPa": -0.7385279469696971,
+   "bending_MPa": 25.172330181818182
+  },
+  "interface_MPa": {
+   "M1": {
+    "mean": -1.757033855263158,
+    "max": -1.2914785
+   },
+   "M2": {
+    "mean": -1.2132429333333334,
+    "max": -1.03894345
+   },
+   "M3": {
+    "mean": -1.6704227304347825,
+    "max": -0.7212816750000001
+   },
+   "S1": {
+    "mean": -1.6477350171052632,
+    "max": -0.557165825
+   }
+  },
+  "band_hoop_MPa": {
+   "M1": 177.899195,
+   "M2": 176.3767125,
+   "M3": 358.3353793103448,
+   "S1": 555.4281119791666
+  },
+  "thrust_flange_vonMises_MPa": 47.167037538584474,
+  "local_peak_beside_corners_depends_on_mesh_MPa": {
+   "thrust_flange": 65.64696283512795,
+   "S1_outer_flange": 106.74238583671357,
+   "S1_tube": 92.56412843956052,
+   "web": 28.01055157238653,
+   "centre_tube": 36.163261121974934,
+   "M2_flange": 31.53916900022279,
+   "M1_flange": 29.995226083092966
+  },
+  "S1_outer_flange_vonMises_MPa": 91.47136622183667,
+  "S1_tube_vonMises_MPa": 92.1555625749283,
+  "web_vonMises_MPa": 33.88397993158261,
+  "centre_tube_vonMises_MPa": 38.3423198549002,
+  "M2_flange_vonMises_MPa": 27.28611639843272,
+  "M1_flange_vonMises_MPa": 27.37832569638865,
+  "tie_bar_axial_MPa": 4.384281989083334,
+  "elements": 2830,
+  "Fz_applied_kN": 0.0,
+  "Fz_reaction_kN": -4.107662e-12
+ },
+ "banded_cold_h6": {
+  "M1": {
+   "hoop_max": 38.6018025,
+   "hoop_min": 32.453245,
+   "hoop_mean": 34.64191053333334,
+   "radial_max": 4.04645375,
+   "radial_min": -2.391694,
+   "axial_min": 8.15164925,
+   "axial_max": 23.3001375,
+   "shear_rz_max": 2.2254495,
+   "uz_mean_mm": -0.2850201708156028,
+   "ur_mean_mm": -1.6902161312056738
+  },
+  "M2": {
+   "hoop_max": 38.04375,
+   "hoop_min": 25.7623175,
+   "hoop_mean": 31.60398489583333,
+   "radial_max": 7.26925525,
+   "radial_min": -2.4148895,
+   "axial_min": 2.834218,
+   "axial_max": 21.198295,
+   "shear_rz_max": 5.477613,
+   "uz_mean_mm": -0.9319987944968554,
+   "ur_mean_mm": -1.7104044213836478
+  },
+  "M3": {
+   "hoop_max": 29.1135775,
+   "hoop_min": 2.45439825,
+   "hoop_mean": 11.522828492459837,
+   "radial_max": 16.3778375,
+   "radial_min": -13.2144425,
+   "axial_min": -7.79170625,
+   "axial_max": 26.1206875,
+   "shear_rz_max": 12.3140775,
+   "uz_mean_mm": -1.9603569057471266,
+   "ur_mean_mm": -1.7835811318007664
+  },
+  "S1": {
+   "hoop_max": 31.6680025,
+   "hoop_min": -1.369504525,
+   "hoop_mean": 13.142615272833257,
+   "radial_max": 12.5332,
+   "radial_min": -4.280101,
+   "axial_min": -13.34676,
+   "axial_max": 21.94286,
+   "shear_rz_max": 10.301206,
+   "uz_mean_mm": -1.6768037636684303,
+   "ur_mean_mm": -2.941919520282187
+  },
+  "centre_tube_midgap": {
+   "membrane_MPa": -14.356365708333335,
+   "bending_MPa": 23.155501912500018
+  },
+  "centre_tube_near_flange": {
+   "membrane_MPa": -0.9316745303030306,
+   "bending_MPa": 38.059593920454546
+  },
+  "interface_MPa": {
+   "M1": {
+    "mean": -2.339893236842105,
+    "max": -1.83144525
+   },
+   "M2": {
+    "mean": -1.5922453988095238,
+    "max": -0.9604288000000001
+   },
+   "M3": {
+    "mean": -1.596491475978261,
+    "max": 0.9478383999999999
+   },
+   "S1": {
+    "mean": -1.1987414126315787,
+    "max": 1.743184475
+   }
+  },
+  "band_hoop_MPa": {
+   "M1": 150.8894715,
+   "M2": 142.63867407407406,
+   "M3": 316.48134612068964,
+   "S1": 527.0984416666666
+  },
+  "thrust_flange_vonMises_MPa": 56.56639392598914,
+  "local_peak_beside_corners_depends_on_mesh_MPa": {
+   "thrust_flange": 131.5780728071101,
+   "S1_outer_flange": 137.40882837165643,
+   "S1_tube": 102.9641744683295,
+   "web": 32.370406748956384,
+   "centre_tube": 56.46702297172479,
+   "M2_flange": 97.10349094461245,
+   "M1_flange": 70.86686662796438
+  },
+  "S1_outer_flange_vonMises_MPa": 104.53180598278064,
+  "S1_tube_vonMises_MPa": 101.90649439253585,
+  "web_vonMises_MPa": 39.12663223865533,
+  "centre_tube_vonMises_MPa": 67.91490458032742,
+  "M2_flange_vonMises_MPa": 47.443273524643224,
+  "M1_flange_vonMises_MPa": 45.29616888405479,
+  "tie_bar_axial_MPa": 5.1257282080136894,
+  "elements": 2830,
+  "Fz_applied_kN": 0.0,
+  "Fz_reaction_kN": 5.010531e-10
+ },
+ "banded_energised_h6": {
+  "M1": {
+   "hoop_max": 45.92234,
+   "hoop_min": 40.2717725,
+   "hoop_mean": 42.21956113333334,
+   "radial_max": 3.87257925,
+   "radial_min": -2.63825075,
+   "axial_min": 6.65369825,
+   "axial_max": 20.0276475,
+   "shear_rz_max": 2.0080893,
+   "uz_mean_mm": -0.2944168727659574,
+   "ur_mean_mm": -1.6483212021276594
+  },
+  "M2": {
+   "hoop_max": 44.7651375,
+   "hoop_min": 33.3345875,
+   "hoop_mean": 38.809721766975315,
+   "radial_max": 6.76522875,
+   "radial_min": -3.04580275,
+   "axial_min": 1.7031858250000003,
+   "axial_max": 17.1367825,
+   "shear_rz_max": 5.266322,
+   "uz_mean_mm": -0.964761438836478,
+   "ur_mean_mm": -1.669080369496855
+  },
+  "M3": {
+   "hoop_max": 37.6688375,
+   "hoop_min": 10.6442875,
+   "hoop_mean": 20.001779745312387,
+   "radial_max": 13.89627025,
+   "radial_min": -16.933975,
+   "axial_min": -17.7341375,
+   "axial_max": 20.01993,
+   "shear_rz_max": 12.9220575,
+   "uz_mean_mm": -2.0272706781609195,
+   "ur_mean_mm": -1.7278641249042144
+  },
+  "S1": {
+   "hoop_max": 40.54664,
+   "hoop_min": 14.0781775,
+   "hoop_mean": 25.894872636338135,
+   "radial_max": 10.18263475,
+   "radial_min": -5.82894725,
+   "axial_min": -17.0469075,
+   "axial_max": 19.8427975,
+   "shear_rz_max": 9.9139235,
+   "uz_mean_mm": -1.643900238095238,
+   "ur_mean_mm": -2.8312980405643744
+  },
+  "centre_tube_midgap": {
+   "membrane_MPa": -32.97656191666667,
+   "bending_MPa": 18.188205562500013
+  },
+  "centre_tube_near_flange": {
+   "membrane_MPa": -17.656097280303023,
+   "bending_MPa": 30.232529812500008
+  },
+  "interface_MPa": {
+   "M1": {
+    "mean": -1.684114124868421,
+    "max": -1.26835325
+   },
+   "M2": {
+    "mean": -1.1472719833333331,
+    "max": -0.6671132499999999
+   },
+   "M3": {
+    "mean": -0.9281297187608697,
+    "max": 1.7680869
+   },
+   "S1": {
+    "mean": -0.4991313800000001,
+    "max": 2.9247535
+   }
+  },
+  "band_hoop_MPa": {
+   "M1": 166.2505555,
+   "M2": 157.44788657407406,
+   "M3": 332.6792245689655,
+   "S1": 551.38753125
+  },
+  "thrust_flange_vonMises_MPa": 41.64087532421441,
+  "local_peak_beside_corners_depends_on_mesh_MPa": {
+   "thrust_flange": 130.63674378597767,
+   "S1_outer_flange": 117.34555380429826,
+   "S1_tube": 61.464681723397405,
+   "web": 17.88071855360328,
+   "centre_tube": 49.80107486719666,
+   "M2_flange": 94.23644539840252,
+   "M1_flange": 68.7339405172696
+  },
+  "S1_outer_flange_vonMises_MPa": 65.8190489094346,
+  "S1_tube_vonMises_MPa": 73.23430000577432,
+  "web_vonMises_MPa": 22.166395707252647,
+  "centre_tube_vonMises_MPa": 60.61268420633235,
+  "M2_flange_vonMises_MPa": 37.78909120428606,
+  "M1_flange_vonMises_MPa": 36.022312723044166,
+  "tie_bar_axial_MPa": 30.31293236904762,
+  "elements": 2830,
+  "Fz_applied_kN": -893.6362542275181,
+  "Fz_reaction_kN": 4.964646
+ },
+ "banded_wound_h3": {
+  "M1": {
+   "hoop_max": 18.2244575,
+   "hoop_min": 12.4079375,
+   "hoop_mean": 14.166276530612244,
+   "radial_max": 1.86753,
+   "radial_min": -2.75539125,
+   "axial_min": -5.1265005,
+   "axial_max": 3.79455275,
+   "shear_rz_max": 2.0701785,
+   "uz_mean_mm": 0.0022699560781722053,
+   "ur_mean_mm": -0.07300836511581067
+  },
+  "M2": {
+   "hoop_max": 17.75756,
+   "hoop_min": 11.25938,
+   "hoop_mean": 13.747535794025158,
+   "radial_max": 1.17035025,
+   "radial_min": -2.226893,
+   "axial_min": -7.5868705,
+   "axial_max": 2.07842675,
+   "shear_rz_max": 1.68758875,
+   "uz_mean_mm": 0.009519845452562608,
+   "ur_mean_mm": -0.07429258810133953
+  },
+  "M3": {
+   "hoop_max": 7.32364,
+   "hoop_min": -8.208348,
+   "hoop_mean": -2.342252230333607,
+   "radial_max": 5.77783125,
+   "radial_min": -8.306682,
+   "axial_min": -17.9073475,
+   "axial_max": 3.073938,
+   "shear_rz_max": 4.6880825,
+   "uz_mean_mm": 0.02436419553976222,
+   "ur_mean_mm": -0.14522476451783356
+  },
+  "S1": {
+   "hoop_max": 15.4494425,
+   "hoop_min": -20.868355,
+   "hoop_mean": -7.116968458222868,
+   "radial_max": 11.16952975,
+   "radial_min": -7.61012375,
+   "axial_min": -34.9201025,
+   "axial_max": 1.7757294500000003,
+   "shear_rz_max": 9.01028525,
+   "uz_mean_mm": 0.11508919817841881,
+   "ur_mean_mm": -0.26006199027777777
+  },
+  "centre_tube_midgap": {
+   "membrane_MPa": -1.1480427202412282,
+   "bending_MPa": 11.157394587485
+  },
+  "centre_tube_near_flange": {
+   "membrane_MPa": -0.7385345297916662,
+   "bending_MPa": 25.489017606107215
+  },
+  "interface_MPa": {
+   "M1": {
+    "mean": -1.8212279807692306,
+    "max": -1.2912625
+   },
+   "M2": {
+    "mean": -1.3627872906976746,
+    "max": -1.155126
+   },
+   "M3": {
+    "mean": -1.8731541125,
+    "max": -0.831864475
+   },
+   "S1": {
+    "mean": -1.7977677569444446,
+    "max": -0.52645355
+   }
+  },
+  "band_hoop_MPa": {
+   "M1": 177.8821632653061,
+   "M2": 176.36943726415095,
+   "M3": 358.222051969697,
+   "S1": 554.4014687037038
+  },
+  "thrust_flange_vonMises_MPa": 48.946074093125816,
+  "local_peak_beside_corners_depends_on_mesh_MPa": {
+   "thrust_flange": 68.49264433745296,
+   "S1_outer_flange": 113.2823271872796,
+   "S1_tube": 92.57146955994268,
+   "web": 31.713885932211568,
+   "centre_tube": 37.23702652697285,
+   "M2_flange": 29.731383260994466,
+   "M1_flange": 29.61500926415383
+  },
+  "S1_outer_flange_vonMises_MPa": 92.20075055805485,
+  "S1_tube_vonMises_MPa": 92.79684254941178,
+  "web_vonMises_MPa": 35.64611387488527,
+  "centre_tube_vonMises_MPa": 40.03266949465314,
+  "M2_flange_vonMises_MPa": 27.154315464964952,
+  "M1_flange_vonMises_MPa": 30.81016261132561,
+  "tie_bar_axial_MPa": 3.411070692511266,
+  "elements": 8963,
+  "Fz_applied_kN": 0.0,
+  "Fz_reaction_kN": -9.478391e-12
+ },
+ "banded_cold_h3": {
+  "M1": {
+   "hoop_max": 43.3308625,
+   "hoop_min": 30.70372,
+   "hoop_mean": 34.62746156462585,
+   "radial_max": 11.2727135,
+   "radial_min": -3.2319405,
+   "axial_min": 2.08968175,
+   "axial_max": 30.070705,
+   "shear_rz_max": 9.102792,
+   "uz_mean_mm": -0.28499006824773415,
+   "ur_mean_mm": -1.690486216515609
+  },
+  "M2": {
+   "hoop_max": 41.4754375,
+   "hoop_min": 25.7502125,
+   "hoop_mean": 31.59790186910378,
+   "radial_max": 14.517645,
+   "radial_min": -8.3362005,
+   "axial_min": 0.57729005,
+   "axial_max": 26.5958275,
+   "shear_rz_max": 8.09972725,
+   "uz_mean_mm": -0.9319396702387885,
+   "ur_mean_mm": -1.7074047419918466
+  },
+  "M3": {
+   "hoop_max": 30.78156,
+   "hoop_min": 0.9912661,
+   "hoop_mean": 11.511983960313351,
+   "radial_max": 32.8509,
+   "radial_min": -20.4700175,
+   "axial_min": -7.79069675,
+   "axial_max": 27.377965,
+   "shear_rz_max": 13.5965225,
+   "uz_mean_mm": -1.95888019656539,
+   "ur_mean_mm": -1.7743202782034344
+  },
+  "S1": {
+   "hoop_max": 37.30644,
+   "hoop_min": -3.68767525,
+   "hoop_mean": 13.121088805024884,
+   "radial_max": 28.6292625,
+   "radial_min": -4.94443525,
+   "axial_min": -19.68496,
+   "axial_max": 27.32048,
+   "shear_rz_max": 10.7058625,
+   "uz_mean_mm": -1.6812126153846152,
+   "ur_mean_mm": -2.944839511217949
+  },
+  "centre_tube_midgap": {
+   "membrane_MPa": -14.247394394473687,
+   "bending_MPa": 23.490285985894815
+  },
+  "centre_tube_near_flange": {
+   "membrane_MPa": -0.9311831062499994,
+   "bending_MPa": 38.34511835250011
+  },
+  "interface_MPa": {
+   "M1": {
+    "mean": -2.4527364294871794,
+    "max": -1.83090925
+   },
+   "M2": {
+    "mean": -1.7368269887209302,
+    "max": -0.41039339
+   },
+   "M3": {
+    "mean": -1.6328252519318185,
+    "max": 2.411392
+   },
+   "S1": {
+    "mean": -1.2805770005347223,
+    "max": 2.3411885
+   }
+  },
+  "band_hoop_MPa": {
+   "M1": 150.88373035714287,
+   "M2": 142.6496195754717,
+   "M3": 316.324351969697,
+   "S1": 525.4910774074074
+  },
+  "thrust_flange_vonMises_MPa": 57.542573941029715,
+  "local_peak_beside_corners_depends_on_mesh_MPa": {
+   "thrust_flange": 160.6218428774935,
+   "S1_outer_flange": 145.00941499801073,
+   "S1_tube": 103.24987706114028,
+   "web": 36.68760447284524,
+   "centre_tube": 65.54978408303266,
+   "M2_flange": 96.96675798702348,
+   "M1_flange": 69.3598420962375
+  },
+  "S1_outer_flange_vonMises_MPa": 106.50729076638764,
+  "S1_tube_vonMises_MPa": 102.23786577569949,
+  "web_vonMises_MPa": 41.13699507618377,
+  "centre_tube_vonMises_MPa": 72.40275443316025,
+  "M2_flange_vonMises_MPa": 54.22619766109637,
+  "M1_flange_vonMises_MPa": 62.383997214086094,
+  "tie_bar_axial_MPa": 4.038760387590481,
+  "elements": 8963,
+  "Fz_applied_kN": 0.0,
+  "Fz_reaction_kN": -2.4642880000000003e-10
+ },
+ "banded_energised_h3": {
+  "M1": {
+   "hoop_max": 50.150095,
+   "hoop_min": 38.7202275,
+   "hoop_mean": 42.208585527210886,
+   "radial_max": 11.0419095,
+   "radial_min": -3.64829025,
+   "axial_min": 1.4748252,
+   "axial_max": 25.4675075,
+   "shear_rz_max": 8.26997225,
+   "uz_mean_mm": -0.2944094194461228,
+   "ur_mean_mm": -1.6485131671701911
+  },
+  "M2": {
+   "hoop_max": 47.99967,
+   "hoop_min": 33.407685,
+   "hoop_mean": 38.86935629716981,
+   "radial_max": 13.99904,
+   "radial_min": -8.611969,
+   "axial_min": -0.163747375,
+   "axial_max": 21.871885,
+   "shear_rz_max": 8.2790455,
+   "uz_mean_mm": -0.9647559343040186,
+   "ur_mean_mm": -1.6657139446709375
+  },
+  "M3": {
+   "hoop_max": 39.7666125,
+   "hoop_min": 10.6208825,
+   "hoop_mean": 19.98864995761999,
+   "radial_max": 31.7046625,
+   "radial_min": -23.098115,
+   "axial_min": -17.7575025,
+   "axial_max": 21.8800225,
+   "shear_rz_max": 14.1515375,
+   "uz_mean_mm": -2.0253770911492737,
+   "ur_mean_mm": -1.7186100433289297
+  },
+  "S1": {
+   "hoop_max": 44.0450875,
+   "hoop_min": 12.121685,
+   "hoop_mean": 25.87383739997234,
+   "radial_max": 25.419095,
+   "radial_min": -5.84402475,
+   "axial_min": -22.6705375,
+   "axial_max": 25.9896925,
+   "shear_rz_max": 10.6128375,
+   "uz_mean_mm": -1.6481637751068374,
+   "ur_mean_mm": -2.8332408060897434
+  },
+  "centre_tube_midgap": {
+   "membrane_MPa": -32.89966445175438,
+   "bending_MPa": 18.487206484962464
+  },
+  "centre_tube_near_flange": {
+   "membrane_MPa": -17.651448812,
+   "bending_MPa": 30.30840133577151
+  },
+  "interface_MPa": {
+   "M1": {
+    "mean": -1.7716301217948718,
+    "max": -1.26925025
+   },
+   "M2": {
+    "mean": -1.2277137310465118,
+    "max": 0.359704915
+   },
+   "M3": {
+    "mean": -0.8568157136022727,
+    "max": 3.46565575
+   },
+   "S1": {
+    "mean": -0.5021641463888887,
+    "max": 3.69058325
+   }
+  },
+  "band_hoop_MPa": {
+   "M1": 166.25474974489796,
+   "M2": 157.5928483490566,
+   "M3": 332.46622075757574,
+   "S1": 550.043539074074
+  },
+  "thrust_flange_vonMises_MPa": 41.99708712864622,
+  "local_peak_beside_corners_depends_on_mesh_MPa": {
+   "thrust_flange": 165.59249878681322,
+   "S1_outer_flange": 126.48916510663332,
+   "S1_tube": 61.6196868741218,
+   "web": 20.567311548054256,
+   "centre_tube": 56.95759766818941,
+   "M2_flange": 94.243515296105,
+   "M1_flange": 67.22677648727067
+  },
+  "S1_outer_flange_vonMises_MPa": 68.07140312635842,
+  "S1_tube_vonMises_MPa": 74.06983721005044,
+  "web_vonMises_MPa": 23.641527347731095,
+  "centre_tube_vonMises_MPa": 64.04141593660239,
+  "M2_flange_vonMises_MPa": 42.05714893051916,
+  "M1_flange_vonMises_MPa": 50.62449604153922,
+  "tie_bar_axial_MPa": 29.32650178221978,
+  "elements": 8963,
+  "Fz_applied_kN": -893.1125894600358,
+  "Fz_reaction_kN": 4.961737
+ }
+}

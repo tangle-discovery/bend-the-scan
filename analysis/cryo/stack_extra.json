@@ -1,0 +1,142 @@
+{
+ "discrete": [
+  {
+   "id": "STRAP",
+   "name": "Glass-epoxy support strap",
+   "count": 8,
+   "material": "S-glass/epoxy, unidirectional",
+   "area_mm2": 230.0,
+   "length": 0.2706,
+   "r_inner_end": 0.934,
+   "r_outer_end": 0.968,
+   "z_inner": 0.748,
+   "z_outer": 0.6554,
+   "inner_azimuth_deg": [
+    45,
+    135,
+    225,
+    315
+   ],
+   "pin": {
+    "dia": 0.02,
+    "strap_width": 0.03,
+    "cheek_inner": 0.0155,
+    "cheek_thick": 0.012
+   },
+   "swept_azimuth_deg": 15.23,
+   "mass_kg_each": 0.25,
+   "stage": "300K-50K-4K",
+   "why": "Holds 4.9 t at 4 K, carries shipping shock, leaks almost no heat"
+  },
+  {
+   "id": "COLDHEAD",
+   "name": "Sumitomo RDE-418D4 two-stage GM cold head",
+   "count": 1,
+   "material": "bought",
+   "mass_kg_each": 18.5,
+   "stage": "300K-4K",
+   "why": "Recondenses the helium; mass is approximate"
+  }
+ ],
+ "neck": {
+  "id": "NECK1",
+  "vent_tube_id": 0.125,
+  "wall": 0.0004,
+  "length": 0.6,
+  "length_cold_part": 0.35,
+  "azimuth_deg": 90,
+  "z": -0.338,
+  "opens_bar_abs": 1.31,
+  "ripples": {
+   "high_m": 0.007,
+   "pitch_m": 0.008,
+   "starts_above_vessel_m": [
+    0.014,
+    0.43
+   ],
+   "number": [
+    36,
+    8
+   ]
+  },
+  "why": "first way out: relief valve, burst disc and quench pipe; the leads go in here"
+ },
+ "necks": [
+  {
+   "id": "NECK1",
+   "vent_tube_id": 0.125,
+   "wall": 0.0004,
+   "length": 0.6,
+   "length_cold_part": 0.35,
+   "azimuth_deg": 90,
+   "z": -0.338,
+   "opens_bar_abs": 1.31,
+   "ripples": {
+    "high_m": 0.007,
+    "pitch_m": 0.008,
+    "starts_above_vessel_m": [
+     0.014,
+     0.43
+    ],
+    "number": [
+     36,
+     8
+    ]
+   },
+   "why": "first way out: relief valve, burst disc and quench pipe; the leads go in here"
+  },
+  {
+   "id": "NECK2",
+   "vent_tube_id": 0.125,
+   "wall": 0.0004,
+   "length": 0.6,
+   "length_cold_part": 0.35,
+   "azimuth_deg": 110,
+   "z": -0.338,
+   "opens_bar_abs": 1.6,
+   "ripples": {
+    "high_m": 0.007,
+    "pitch_m": 0.008,
+    "starts_above_vessel_m": [
+     0.014,
+     0.43
+    ],
+    "number": [
+     36,
+     8
+    ]
+   },
+   "why": "second way out on a pipe of its own, in case the first is blocked"
+  }
+ ],
+ "port_rings": {
+  "thickness_m": 0.01,
+  "outside_diameter_m": {
+   "neck": 0.24,
+   "sleeve": 0.3
+  },
+  "collar_m": [
+   0.005,
+   0.012
+  ],
+  "flush": "outside",
+  "why": "stiffen the shell round the three holes; thin enough to slide over the cold mass already welded in (analysis/structure/neck.json)"
+ },
+ "turret": {
+  "sleeve_id": 0.15,
+  "sleeve_length": 0.42000000000000004,
+  "ripples": {
+   "high_m": 0.007,
+   "pitch_m": 0.008,
+   "starts_above_vessel_m": [
+    0.014
+   ],
+   "number": [
+    20
+   ]
+  },
+  "azimuth_deg": 70,
+  "z": 0.1,
+  "height_above_shell": 0.42
+ }
+}

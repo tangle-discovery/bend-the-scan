@@ -1,0 +1,692 @@
+{
+ "head05": {
+  "name": "0.5 T head magnet, 560 mm bore (MIT, REBCO)",
+  "kind": "published design, not built",
+  "published": {
+   "B0_T": 0.5,
+   "sphere_d_m": 0.26,
+   "pp_ppm": 9.4,
+   "vrms_ppm": 0.56,
+   "dev_radial_d_m": 0.26,
+   "dev_axial_d_m": 0.2,
+   "dev_pp_ppm": 2.6,
+   "dev_vrms_ppm": 0.28
+  },
+  "B0_T": 0.50034,
+  "ours_ppm": {
+   "pp": 10.99,
+   "largest": 8.585,
+   "rms_volume": 1.063,
+   "axis_pp": 8.585
+  },
+  "direct_field_pp_ppm": 10.99,
+  "range_inside_last_digit_ppm": {
+   "pp": [
+    9.101,
+    20.77
+   ],
+   "largest": [
+    4.614,
+    14.97
+   ],
+   "rms_volume": [
+    0.5511,
+    3.149
+   ],
+   "axis_pp": [
+    4.8,
+    14.97
+   ]
+  },
+  "median_of_draws_pp_ppm": 10.96,
+  "harmonics_ppm": {
+   "Z2": -3.053,
+   "Z4": 1.022,
+   "Z6": 2.006,
+   "Z8": -3.512,
+   "Z10": -3.203,
+   "Z12": -3.25,
+   "Z14": 1.81,
+   "Z16": -0.4846
+  },
+  "share_of_draws_within_10pct_of_published": 0.401,
+  "ellipsoid_ours_ppm": {
+   "pp": 3.939,
+   "largest": 2.143,
+   "rms_volume": 0.7664,
+   "axis_pp": 1.796
+  },
+  "ellipsoid_range_ppm": {
+   "pp": [
+    2.328,
+    11.34
+   ],
+   "largest": [
+    1.193,
+    5.825
+   ],
+   "rms_volume": [
+    0.2519,
+    2.529
+   ],
+   "axis_pp": [
+    0.1656,
+    5.825
+   ]
+  },
+  "closest_draw_to_all_four_published": {
+   "published": [
+    9.4,
+    0.56,
+    2.6,
+    0.28
+   ],
+   "draw": [
+    9.48,
+    0.564,
+    2.636,
+    0.2825
+   ]
+  }
+ },
+ "micro23": {
+  "name": "23.5 T benchtop NMR magnet, 2023 design (MIT)",
+  "kind": "published design, not built",
+  "published": {
+   "B0_T": 23.5,
+   "sphere_d_m": 0.01,
+   "pp_ppm": 0.1
+  },
+  "B0_T": 23.49379,
+  "ours_ppm": {
+   "pp": 0.1002,
+   "largest": 0.07335,
+   "rms_volume": 0.01045,
+   "axis_pp": 0.07341
+  },
+  "direct_field_pp_ppm": 0.1002,
+  "range_inside_last_digit_ppm": {
+   "pp": [
+    0.05267,
+    4.605
+   ],
+   "largest": [
+    0.0291,
+    3.07
+   ],
+   "rms_volume": [
+    0.004149,
+    0.8947
+   ],
+   "axis_pp": [
+    0.01582,
+    3.07
+   ]
+  },
+  "median_of_draws_pp_ppm": 0.7668,
+  "harmonics_ppm": {
+   "Z2": 0.003761,
+   "Z4": -0.0584,
+   "Z6": -0.01713,
+   "Z8": -0.001615,
+   "Z10": 3.868e-05,
+   "Z12": -3.813e-08,
+   "Z14": -1.488e-08,
+   "Z16": 3.823e-10
+  },
+  "share_of_draws_within_10pct_of_published": 0.0225
+ },
+ "micro19": {
+  "name": "23.5 T benchtop NMR magnet, 2019 design (MIT)",
+  "kind": "published design, not built",
+  "published": {
+   "B0_T": 23.5,
+   "sphere_d_m": 0.005,
+   "pp_ppm": 0.6
+  },
+  "B0_T": 23.52124,
+  "ours_ppm": {
+   "pp": 0.5524,
+   "largest": 0.3656,
+   "rms_volume": 0.1083,
+   "axis_pp": 0.3656
+  },
+  "direct_field_pp_ppm": 0.5524,
+  "range_inside_last_digit_ppm": {
+   "pp": [
+    0.003272,
+    1.394
+   ],
+   "largest": [
+    0.001795,
+    0.9256
+   ],
+   "rms_volume": [
+    0.0005125,
+    0.2727
+   ],
+   "axis_pp": [
+    0.0007207,
+    0.9256
+   ]
+  },
+  "median_of_draws_pp_ppm": 0.5555,
+  "harmonics_ppm": {
+   "Z2": -0.3698,
+   "Z4": 0.004686,
+   "Z6": -0.0004061,
+   "Z8": 1.996e-07,
+   "Z10": 3.649e-09,
+   "Z12": -9.713e-12,
+   "Z14": -3.382e-14,
+   "Z16": 2.052e-16
+  },
+  "share_of_draws_within_10pct_of_published": 0.1153
+ },
+ "micro24": {
+  "name": "24 T benchtop NMR magnet, 2024 design (MIT)",
+  "kind": "published design; magnet under construction",
+  "published": {
+   "B0_T": 24,
+   "sphere_d_m": 0.01,
+   "pp_ppm": 0.02,
+   "cyl_d_m": 0.01,
+   "cyl_h_m": 0.01,
+   "cyl_pp_ppm": 0.036
+  },
+  "B0_T": 24.02008,
+  "ours_ppm": {
+   "pp": 0.0152,
+   "largest": 0.008956,
+   "rms_volume": 0.002442,
+   "axis_pp": 0.008983
+  },
+  "direct_field_pp_ppm": 0.0152,
+  "range_inside_last_digit_ppm": {
+   "pp": [
+    0.007155,
+    3.824
+   ],
+   "largest": [
+    0.004139,
+    2.542
+   ],
+   "rms_volume": [
+    0.0008294,
+    0.7488
+   ],
+   "axis_pp": [
+    0.0007538,
+    2.542
+   ]
+  },
+  "median_of_draws_pp_ppm": 0.8509,
+  "harmonics_ppm": {
+   "Z2": -0.001202,
+   "Z4": 0.01365,
+   "Z6": -0.003528,
+   "Z8": 3.4e-05,
+   "Z10": -6.995e-07,
+   "Z12": -3.277e-09,
+   "Z14": 2.669e-10,
+   "Z16": -2.472e-12
+  },
+  "share_of_draws_within_10pct_of_published": 0.003,
+  "cylinder_pp_ppm": 0.02791
+ },
+ "mgb2_05": {
+  "name": "0.5 T / 240 mm MgB2 magnet, eight coils (MIT)",
+  "kind": "BUILT and mapped on the axis with a Hall probe; the table is the design",
+  "published": {
+   "B0_T": 0.5,
+   "sphere_d_m": 0.12,
+   "pp_ppm_below": 200
+  },
+  "B0_T": 0.49838,
+  "ours_ppm": {
+   "pp": 224.8,
+   "largest": 113.7,
+   "rms_volume": 28.72,
+   "axis_pp": 126.6
+  },
+  "direct_field_pp_ppm": 224.8,
+  "range_inside_last_digit_ppm": {
+   "pp": [
+    208.0,
+    2386.0
+   ],
+   "largest": [
+    107.6,
+    1479.0
+   ],
+   "rms_volume": [
+    25.49,
+    495.2
+   ],
+   "axis_pp": [
+    39.98,
+    1479.0
+   ]
+  },
+  "median_of_draws_pp_ppm": 674.7,
+  "harmonics_ppm": {
+   "Z2": 35.28,
+   "Z4": 26.68,
+   "Z6": 3.625,
+   "Z8": -260.6,
+   "Z10": 100.8,
+   "Z12": -22.7,
+   "Z14": 3.714,
+   "Z16": -0.486
+  },
+  "against_the_map": {
+   "map_70A": {
+    "centre_measured_T": 0.35064,
+    "centre_ours_T": 0.342,
+    "fall_at_60mm_ppm": {
+     "measured": -3223,
+     "ours": -114
+    },
+    "fall_at_100mm_ppm": {
+     "measured": -25168,
+     "ours": -5457
+    }
+   },
+   "map_10A": {
+    "centre_measured_T": 0.05097,
+    "centre_ours_T": 0.04886,
+    "fall_at_60mm_ppm": {
+     "measured": -3630,
+     "ours": -114
+    },
+    "fall_at_100mm_ppm": {
+     "measured": -21876,
+     "ours": -5457
+    }
+   },
+   "centre_from_the_authors_own_coil_currents_T": {
+    "ours_with_their_table": 0.4512,
+    "measured": 0.4705
+   },
+   "verdict": "The table is not the mapped magnet: the authors' own currents put through the authors' own table miss the authors' own measured centre field. No test of our code."
+  }
+ },
+ "leewhiting": {
+  "name": "4 mT Lee-Whiting magnet, 475 mm diameter (Mbarara / Penn State)",
+  "kind": "BUILT and mapped; winding cross-section not given",
+  "published": {
+   "B0_T": 0.003875,
+   "sphere_d_m": 0.22,
+   "pp_ppm": 1300,
+   "measured_ppm_up_to": 5000,
+   "their_formula_uT_per_A_times_D": 17.96,
+   "their_formula_units": 23
+  },
+  "centre_field_mT_by_their_formula": 4.096,
+  "thin_rings": {
+   "B0_mT": 4.101,
+   "ours_ppm": {
+    "pp": 1422.0,
+    "largest": 978.9,
+    "rms_volume": 134.7,
+    "axis_pp": 982.3
+   },
+   "range_inside_last_digit_ppm": {
+    "pp": [
+     1209.0,
+     2574.0
+    ],
+    "largest": [
+     724.4,
+     1776.0
+    ],
+    "rms_volume": [
+     126.6,
+     413.0
+    ],
+    "axis_pp": [
+     513.1,
+     1776.0
+    ]
+   }
+  },
+  "square_packs": {
+   "B0_mT": 4.101,
+   "ours_ppm": {
+    "pp": 1582.0,
+    "largest": 1104.0,
+    "rms_volume": 134.4,
+    "axis_pp": 1104.0
+   },
+   "range_inside_last_digit_ppm": {
+    "pp": [
+     1231.0,
+     2744.0
+    ],
+    "largest": [
+     750.7,
+     1930.0
+    ],
+    "rms_volume": [
+     128.7,
+     380.3
+    ],
+    "axis_pp": [
+     583.6,
+     1930.0
+    ]
+   }
+  }
+ },
+ "z12": {
+  "name": "Z1 and Z2 shim coils, 50 mm, REBCO (MIT)",
+  "kind": "BUILT and measured on the axis with a Hall probe at 77 K; harmonics also calculated by the authors",
+  "Z1": {
+   "Z0": {
+    "printed": 0.0,
+    "ours": 0.0,
+    "range_inside_last_digit": [
+     -4.218e-13,
+     4.251e-13
+    ]
+   },
+   "Z1": {
+    "printed": 2674.4,
+    "ours": 2674.4,
+    "range_inside_last_digit": [
+     2664.0,
+     2684.0
+    ]
+   },
+   "Z3": {
+    "printed": 0.0,
+    "ours": -0.04,
+    "range_inside_last_digit": [
+     -2.539,
+     2.636
+    ]
+   },
+   "Z5": {
+    "printed": -33.0,
+    "ours": -33.33,
+    "range_inside_last_digit": [
+     -33.7,
+     -32.96
+    ]
+   },
+   "measured": {
+    "measured": 2554.6,
+    "ours": 2674.4,
+    "ours_minus_measured_pct": 4.691
+   }
+  },
+  "Z2": {
+   "Z0": {
+    "printed": 2.3,
+    "ours": 2.31,
+    "range_inside_last_digit": [
+     -55.82,
+     55.14
+    ]
+   },
+   "Z2": {
+    "printed": -2965.0,
+    "ours": -2965.19,
+    "range_inside_last_digit": [
+     -2982.0,
+     -2948.0
+    ]
+   },
+   "Z4": {
+    "printed": 19.1,
+    "ours": 19.13,
+    "range_inside_last_digit": [
+     14.78,
+     23.55
+    ]
+   },
+   "Z6": {
+    "printed": 28.2,
+    "ours": 28.16,
+    "range_inside_last_digit": [
+     27.1,
+     29.17
+    ]
+   },
+   "measured": {
+    "measured": 2810.0,
+    "ours": 2965.2,
+    "ours_minus_measured_pct": 5.522
+   }
+  }
+ },
+ "shim13": {
+  "name": "Z1 and Z2 shim coils for the 1.3 GHz magnet (MIT)",
+  "kind": "published calculation",
+  "Z2 prototype": {
+   "Z0": {
+    "printed": -8,
+    "ours": -15.08,
+    "range_inside_last_digit": [
+     -37.91,
+     6.574
+    ]
+   },
+   "Z2": {
+    "printed": 794,
+    "ours": 794.67,
+    "range_inside_last_digit": [
+     791.3,
+     798.2
+    ]
+   },
+   "Z4": {
+    "printed": 1,
+    "ours": 0.68,
+    "range_inside_last_digit": [
+     0.3535,
+     1.034
+    ]
+   },
+   "Z6": {
+    "printed": 2,
+    "ours": -1.85,
+    "range_inside_last_digit": [
+     -1.89,
+     -1.82
+    ]
+   }
+  },
+  "Z1 one layer": {
+   "Z1": {
+    "printed": 1663,
+    "ours": 1662.91,
+    "range_inside_last_digit": [
+     1659.0,
+     1667.0
+    ]
+   },
+   "Z3": {
+    "printed": 0.3,
+    "ours": -0.28,
+    "range_inside_last_digit": [
+     -0.6705,
+     0.1108
+    ]
+   }
+  },
+  "Z2 one layer": {
+   "Z0": {
+    "printed": 4.7,
+    "ours": 92.11,
+    "range_inside_last_digit": [
+     54.4,
+     125.2
+    ]
+   },
+   "Z2": {
+    "printed": -893,
+    "ours": -914.07,
+    "range_inside_last_digit": [
+     -917.4,
+     -910.5
+    ]
+   },
+   "Z4": {
+    "printed": -0.5,
+    "ours": 2.46,
+    "range_inside_last_digit": [
+     2.127,
+     2.776
+    ]
+   }
+  }
+ },
+ "z1rt": {
+  "name": "Z1 shim coil, 121 mm, copper (MIT)",
+  "kind": "BUILT and measured with a search coil at room temperature",
+  "printed": 1171,
+  "measured_mean": 1176.5,
+  "measured_range": [
+   1151,
+   1218
+  ],
+  "ours": {
+   "60 mm is the clear gap": 1197.5,
+   "60 mm centre to centre": 1221.4,
+   "60 mm overall": 1167.5
+  }
+ },
+ "h835": {
+  "name": "19.7 T insert H835, 40 double pancakes (MIT)",
+  "kind": "published design (a close variant was later built)",
+  "B0_T": 19.697,
+  "published": {
+   "B0_T": 19.7,
+   "Hz_per_cm_n": {
+    "2": 105,
+    "4": 238,
+    "6": -143,
+    "8": -1,
+    "10": 0
+   },
+   "pp_3cm_ppm": 2.09,
+   "pp_1cm_ppm": 0.057
+  },
+  "Hz_per_cm_n": {
+   "Z2": {
+    "printed": 105,
+    "ours": 41.97,
+    "range_inside_last_digit": [
+     -1180.0,
+     1277.0
+    ]
+   },
+   "Z4": {
+    "printed": 238,
+    "ours": 237.1,
+    "range_inside_last_digit": [
+     209.2,
+     265.4
+    ]
+   },
+   "Z6": {
+    "printed": -143,
+    "ours": -142.8,
+    "range_inside_last_digit": [
+     -143.8,
+     -141.7
+    ]
+   },
+   "Z8": {
+    "printed": -1,
+    "ours": -0.7272,
+    "range_inside_last_digit": [
+     -0.741,
+     -0.7132
+    ]
+   },
+   "Z10": {
+    "printed": 0,
+    "ours": 0.07153,
+    "range_inside_last_digit": [
+     0.07076,
+     0.07226
+    ]
+   }
+  },
+  "Z2_without_cooling_shrinkage": 2067.0,
+  "pp_3cm_ppm": {
+   "published": 2.09,
+   "from_their_printed_harmonics": 2.079,
+   "ours": 2.145,
+   "range_inside_last_digit": [
+    2.073,
+    6.515
+   ]
+  },
+  "pp_1cm_ppm": {
+   "published": 0.057,
+   "from_their_printed_harmonics": 0.0573,
+   "ours": 0.03519,
+   "range_inside_last_digit": [
+    0.01822,
+    0.5805
+   ]
+  }
+ },
+ "garrett": {
+  "name": "Garrett 1969, axial error limits of 1230 thick coils",
+  "kind": "exact calculation, printed tables",
+  "0.2 % limit": {
+   "coils": 615,
+   "agree_inside_last_digit": 615,
+   "misses_alpha_beta_z_ours": [],
+   "difference_ppm": {
+    "median": 7.487,
+    "largest": 49.99,
+    "mean": 0.7207
+   }
+  },
+  "1.0 % limit": {
+   "coils": 615,
+   "agree_inside_last_digit": 615,
+   "misses_alpha_beta_z_ours": [],
+   "difference_ppm": {
+    "median": 17.39,
+    "largest": 100.3,
+    "mean": 0.347
+   }
+  }
+ },
+ "kedzia": {
+  "name": "Kedzia 2013, four-coil systems with Z2 = Z4 = 0",
+  "kind": "exact calculation, printed table",
+  "systems": 153,
+  "Z2_and_Z4_zero_inside_last_digit": 152,
+  "misses_d1_d2_ratio_Z2_Z4": [
+   [
+    0.26213,
+    1.12189,
+    2.16,
+    -0.06949,
+    0.1374
+   ]
+  ],
+  "centre_field_largest_difference_ppm": 8.071,
+  "one_ppm_reach_last_system": {
+   "published_axis_R": 0.11,
+   "ours_axis_R": 0.1047,
+   "published_radius_R": 0.13,
+   "ours_radius_R": 0.1263,
+   "axis_range_inside_last_digit": [
+    0.038,
+    0.1315
+   ],
+   "radius_range_inside_last_digit": [
+    0.053,
+    0.157
+   ]
+  }
+ }
+}

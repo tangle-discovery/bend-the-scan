@@ -1,0 +1,634 @@
+{
+ "name": "3 T whole-body",
+ "command": "python remix.py --field 3 --quick",
+ "quick": true,
+ "wall_s": 787,
+ "magnet_search_s": 85,
+ "rerun": [
+  "cad",
+  "page"
+ ],
+ "stages": {
+  "magnet": {
+   "state": "ok",
+   "s": 27
+  },
+  "magnet_hand": {
+   "state": "ok",
+   "s": 0
+  },
+  "magnet_fem": {
+   "state": "ok",
+   "s": 19
+  },
+  "pulls": {
+   "state": "ok",
+   "s": 67
+  },
+  "coil_errors": {
+   "state": "ok",
+   "s": 16
+  },
+  "shim": {
+   "state": "ok",
+   "s": 207
+  },
+  "sweep": {
+   "state": "ok",
+   "s": 112
+  },
+  "cryo": {
+   "state": "ok",
+   "s": 61
+  },
+  "quench": {
+   "state": "ok",
+   "s": 88
+  },
+  "quench_M": {
+   "state": "ok",
+   "s": 86
+  },
+  "quench_S": {
+   "state": "ok",
+   "s": 60
+  },
+  "vent": {
+   "state": "ok",
+   "s": 57
+  },
+  "stress": {
+   "state": "ok",
+   "s": 129
+  },
+  "stress_fem": {
+   "state": "skip",
+   "s": 0
+  },
+  "vessels": {
+   "state": "ok",
+   "s": 27
+  },
+  "stress_sum": {
+   "state": "skip",
+   "s": 0
+  },
+  "proof": {
+   "state": "ok",
+   "s": 34
+  },
+  "safety": {
+   "state": "ok",
+   "s": 252
+  },
+  "drift": {
+   "state": "ok",
+   "s": 4
+  },
+  "gradient": {
+   "state": "ok",
+   "s": 105
+  },
+  "grad_nums": {
+   "state": "ok",
+   "s": 107
+  },
+  "sequence": {
+   "state": "ok",
+   "s": 1
+  },
+  "radio": {
+   "state": "ok",
+   "s": 44
+  },
+  "nerves": {
+   "state": "ok",
+   "s": 33
+  },
+  "noise": {
+   "state": "ok",
+   "s": 55
+  },
+  "grad_fem": {
+   "state": "skip",
+   "s": 0
+  },
+  "head_data": {
+   "state": "ok",
+   "s": 13
+  },
+  "picture": {
+   "state": "ok",
+   "s": 246
+  },
+  "rods": {
+   "state": "ok",
+   "s": 245
+  },
+  "pictures": {
+   "state": "skip",
+   "s": 0
+  },
+  "solids": {
+   "state": "skip",
+   "s": 0
+  },
+  "five": {
+   "state": "ok",
+   "s": 6
+  },
+  "cad": {
+   "state": "ok",
+   "s": 66
+  },
+  "page": {
+   "state": "ok",
+   "s": 2
+  }
+ },
+ "metrics": [
+  {
+   "name": "field",
+   "unit": "T",
+   "value": 3.0000000341130857,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 3
+  },
+  {
+   "name": "imaging sphere",
+   "unit": "cm",
+   "value": 45.0,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 3
+  },
+  {
+   "name": "opening for the patient",
+   "unit": "cm",
+   "value": 60.0,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 3
+  },
+  {
+   "name": "magnet length",
+   "unit": "m",
+   "value": 1.892,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 3
+  },
+  {
+   "name": "magnet outside diameter",
+   "unit": "m",
+   "value": 2.11978,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 3
+  },
+  {
+   "name": "cold mass",
+   "unit": "t",
+   "value": 11.114430719951772,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 3
+  },
+  {
+   "name": "wire",
+   "unit": "km",
+   "value": 90.21318295913579,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 3
+  },
+  {
+   "name": "current",
+   "unit": "A",
+   "value": 454.1354596767309,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 4
+  },
+  {
+   "name": "stored energy",
+   "unit": "MJ",
+   "value": 12.303945266436878,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 3
+  },
+  {
+   "name": "field error as designed, peak to peak",
+   "unit": "ppm",
+   "value": 6.187463413039514,
+   "low": null,
+   "high": 20,
+   "why": "more than the shim trays should have to start from",
+   "nd": 3
+  },
+  {
+   "name": "second code against the first, field at centre",
+   "unit": "ppm",
+   "value": 0.1606292335809556,
+   "low": null,
+   "high": 1000,
+   "why": "the two field codes disagree",
+   "nd": 3
+  },
+  {
+   "name": "field error as built, before shims, median",
+   "unit": "ppm",
+   "value": 498.2,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 3
+  },
+  {
+   "name": "field error after shims, median build",
+   "unit": "ppm",
+   "value": 4.076532239867731,
+   "low": null,
+   "high": 15,
+   "why": "whole-body scanners reach about 10 ppm peak to peak or better",
+   "nd": 3
+  },
+  {
+   "name": "shim steel",
+   "unit": "kg",
+   "value": 7.2567900000000005,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 3
+  },
+  {
+   "name": "5 gauss line, sideways",
+   "unit": "m",
+   "value": 2.817228848981427,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 3
+  },
+  {
+   "name": "5 gauss line, along the bore",
+   "unit": "m",
+   "value": 4.563412403709409,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 3
+  },
+  {
+   "name": "peak field on the wire",
+   "unit": "T",
+   "value": 5.319878969767314,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 3
+  },
+  {
+   "name": "load line used at 4.2 K",
+   "unit": "%",
+   "value": 68.81324334828761,
+   "low": null,
+   "high": 80,
+   "why": "too little margin: a small movement of the wire will quench it",
+   "nd": 3
+  },
+  {
+   "name": "temperature margin",
+   "unit": "K",
+   "value": 1.758877440116212,
+   "low": 1.0,
+   "high": null,
+   "why": "less than 1 K between running and quenching",
+   "nd": 3
+  },
+  {
+   "name": "peak hoop stress in a winding",
+   "unit": "MPa",
+   "value": 47.88436,
+   "low": null,
+   "high": 100,
+   "why": "above the 100 MPa yield assumed for soft copper wire: needs harder wire, thicker bands or lower current density",
+   "nd": 3
+  },
+  {
+   "name": "worst steel stress at 4 K",
+   "unit": "MPa",
+   "value": 92.45608564708373,
+   "low": null,
+   "high": 287,
+   "why": "less than 1.5 below the 431 MPa yield of 316L at 4 K",
+   "nd": 3
+  },
+  {
+   "name": "largest axial pull on a coil",
+   "unit": "kN",
+   "value": 4308.476579297428,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 3
+  },
+  {
+   "name": "hottest spot in a quench from M3, heaters fire",
+   "unit": "K",
+   "value": 92.196,
+   "low": null,
+   "high": 150,
+   "why": "hot enough for thermal stress to crack epoxy",
+   "nd": 3
+  },
+  {
+   "name": "hottest spot in a quench from M3, heaters dead",
+   "unit": "K",
+   "value": 137.29,
+   "low": null,
+   "high": 300,
+   "why": "above room temperature: the coil could be damaged",
+   "nd": 3
+  },
+  {
+   "name": "hottest spot, heaters dead, worst starting coil",
+   "unit": "K",
+   "value": 230.96,
+   "low": null,
+   "high": 300,
+   "why": "above room temperature: the coil could be damaged",
+   "nd": 3
+  },
+  {
+   "name": "voltage to ground in a quench from M3, heaters dead",
+   "unit": "V",
+   "value": 1383.1,
+   "low": null,
+   "high": 2500,
+   "why": "above the 2.5 kV the insulation is tested to",
+   "nd": 3
+  },
+  {
+   "name": "voltage to ground, heaters dead, worst starting coil",
+   "unit": "V",
+   "value": 1383.1,
+   "low": null,
+   "high": 2500,
+   "why": "above the 2.5 kV the insulation is tested to",
+   "nd": 3
+  },
+  {
+   "name": "helium pressure, worst of quench and lost vacuum",
+   "unit": "bar abs",
+   "value": 1.310828619831526,
+   "low": null,
+   "high": 3.0,
+   "why": "above the vessel design pressure",
+   "nd": 3
+  },
+  {
+   "name": "vent pipe bore",
+   "unit": "mm",
+   "value": 250.0,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 3
+  },
+  {
+   "name": "heat into the helium",
+   "unit": "W",
+   "value": 3.431441619232365,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 3
+  },
+  {
+   "name": "cold head capacity over heat load",
+   "unit": "",
+   "value": 0.4948018131607201,
+   "low": 1.0,
+   "high": null,
+   "why": "the cold head cannot keep up: helium boils away",
+   "nd": 3
+  },
+  {
+   "name": "helium inventory",
+   "unit": "L",
+   "value": 2384.4413282000405,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 4
+  },
+  {
+   "name": "vacuum vessel buckling factor",
+   "unit": "",
+   "value": 5.13240943219632,
+   "low": 3,
+   "high": null,
+   "why": "below the usual minimum of 3",
+   "nd": 3
+  },
+  {
+   "name": "helium bore tube buckling factor at 3 bar",
+   "unit": "",
+   "value": 3.6019215102231095,
+   "low": 3,
+   "high": null,
+   "why": "below the usual minimum of 3",
+   "nd": 3
+  },
+  {
+   "name": "vessel yield factor, helium",
+   "unit": "",
+   "value": 1.5030190143033582,
+   "low": 1,
+   "high": null,
+   "why": "yields in the pressure test",
+   "nd": 3
+  },
+  {
+   "name": "vessel yield factor, vacuum",
+   "unit": "",
+   "value": 2.235121818434611,
+   "low": 1.5,
+   "high": null,
+   "why": "less than 1.5 on yield",
+   "nd": 3
+  },
+  {
+   "name": "gradient strength, weakest axis",
+   "unit": "mT/m",
+   "value": 39.997,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 3
+  },
+  {
+   "name": "gradient slew at 2 kV, slowest axis",
+   "unit": "T/m/s",
+   "value": 166.12,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 3
+  },
+  {
+   "name": "gradient position error at the sphere edge",
+   "unit": "%",
+   "value": 6.7831,
+   "low": null,
+   "high": 10,
+   "why": "pictures need strong correction near the edge",
+   "nd": 3
+  },
+  {
+   "name": "gradient heat",
+   "unit": "kW",
+   "value": 17.36,
+   "low": null,
+   "high": 25,
+   "why": "more than a standard chiller loop takes",
+   "nd": 3
+  },
+  {
+   "name": "nerve limit: usable slew, X+Y+Z together",
+   "unit": "T/m/s",
+   "value": 24.18,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 3
+  },
+  {
+   "name": "nerve limit: hardware slew over first-level limit",
+   "unit": "",
+   "value": 2.682,
+   "low": null,
+   "high": 1.0,
+   "why": "the amplifier can go faster than nerves allow: software must hold it back",
+   "nd": 3
+  },
+  {
+   "name": "loudest imaging sequence",
+   "unit": "dBA",
+   "value": 99.1,
+   "low": null,
+   "high": 99,
+   "why": "above the 99 dBA limit at the ear before ear protection",
+   "nd": 3
+  },
+  {
+   "name": "Larmor frequency",
+   "unit": "MHz",
+   "value": 127.7,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 4
+  },
+  {
+   "name": "ring capacitor of the radio coil",
+   "unit": "pF",
+   "value": 29.62,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 3
+  },
+  {
+   "name": "ring capacitor with stray capacitance counted, change",
+   "unit": "%",
+   "value": 42.65249680955998,
+   "low": null,
+   "high": 20,
+   "why": "the simple radio model is past its range: real capacitors must be found on the bench or with a full-wave code",
+   "nd": 3
+  },
+  {
+   "name": "radio pulse power, 1 ms 180",
+   "unit": "kW",
+   "value": 6.133,
+   "low": null,
+   "high": 35,
+   "why": "larger than a usual 35 kW amplifier",
+   "nd": 3
+  },
+  {
+   "name": "180 pulses per second at 2 W/kg",
+   "unit": "1/s",
+   "value": 16.95,
+   "low": 10,
+   "high": null,
+   "why": "heating limits fast spin echo",
+   "nd": 3
+  },
+  {
+   "name": "signal to noise of white matter, T1 picture, head average",
+   "unit": "",
+   "value": 35.709335144575604,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 3
+  },
+  {
+   "name": "picture error after shims, worst rod",
+   "unit": "mm",
+   "value": 0.14439472898965977,
+   "low": null,
+   "high": 1.0,
+   "why": "bends the picture by more than a pixel",
+   "nd": 3
+  },
+  {
+   "name": "picture error, M3 moved 1 mm",
+   "unit": "mm",
+   "value": 38.83033856966142,
+   "low": null,
+   "high": null,
+   "why": "",
+   "nd": 3
+  },
+  {
+   "name": "parts that cannot be got in",
+   "unit": "",
+   "value": 0.0,
+   "low": null,
+   "high": 0,
+   "why": "cad/export/insertion.json names them: ",
+   "nd": 3
+  },
+  {
+   "name": "pairs of parts that collide",
+   "unit": "",
+   "value": null,
+   "low": null,
+   "high": 0,
+   "why": "cad/export/clearance.json names them",
+   "nd": 3
+  }
+ ],
+ "warnings": [
+  "cold head capacity over heat load is 0.495  (needs 1): the cold head cannot keep up: helium boils away.",
+  "nerve limit: hardware slew over first-level limit is 2.68  (limit 1): the amplifier can go faster than nerves allow: software must hold it back.",
+  "loudest imaging sequence is 99.1 dBA (limit 99): above the 99 dBA limit at the ear before ear protection.",
+  "ring capacitor with stray capacitance counted, change is 42.7 % (limit 20): the simple radio model is past its range: real capacitors must be found on the bench or with a full-wave code."
+ ]
+}

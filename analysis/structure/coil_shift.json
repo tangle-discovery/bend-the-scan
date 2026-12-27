@@ -1,0 +1,85 @@
+{
+ "S1_lengthwise": {
+  "ring_model_mm": 0.03304884027777777,
+  "screws_at_875_as_drawn_before_mm": 0.2552488402777777,
+  "screws_at_862_mm": 0.16754884027777778,
+  "used": "screws_at_862_mm",
+  "web_beside_bars_MPa": 215.68353623039243,
+  "why": "the bobbin seat lifts beside the bars and the web sags between them; two-body contact model, joint3d.py"
+ },
+ "what": "mean movement of each coil from cold to full current with tension bands fitted; -z side is the mirror image; repeatable, so machine the bobbins to allow for it",
+ "before_bands": {
+  "M1": {
+   "dr_mm": 0.14503933756294057,
+   "dz_mm_plus_side": -0.009861174055387714
+  },
+  "M2": {
+   "dr_mm": 0.12378779423412929,
+   "dz_mm_plus_side": -0.03470536368083867
+  },
+  "M3": {
+   "dr_mm": 0.12184730695850202,
+   "dz_mm_plus_side": -0.0668825558223684
+  },
+  "S1": {
+   "dr_mm": 0.49274743189102566,
+   "dz_mm_plus_side": 0.12522626963675212
+  }
+ },
+ "with_bands": {
+  "M1": {
+   "dr_mm": 0.04197304934541779,
+   "dz_mm_plus_side": -0.009419351198388659
+  },
+  "M2": {
+   "dr_mm": 0.04169079732090908,
+   "dz_mm_plus_side": -0.03281626406523008
+  },
+  "M3": {
+   "dr_mm": 0.05571023487450466,
+   "dz_mm_plus_side": -0.06649689458388375
+  },
+  "S1": {
+   "dr_mm": 0.11159870512820547,
+   "dz_mm_plus_side": 0.16754884027777778
+  }
+ },
+ "cold_contact_MPa": {
+  "M1": {
+   "mean": -2.4527364294871794,
+   "max": -1.83090925
+  },
+  "M2": {
+   "mean": -1.7368269887209302,
+   "max": -0.41039339
+  },
+  "M3": {
+   "mean": -1.6328252519318185,
+   "max": 2.411392
+  },
+  "S1": {
+   "mean": -1.2805770005347223,
+   "max": 2.3411885
+  }
+ },
+ "energised_contact_MPa": {
+  "M1": {
+   "mean": -1.7716301217948718,
+   "max": -1.26925025
+  },
+  "M2": {
+   "mean": -1.2277137310465118,
+   "max": 0.359704915
+  },
+  "M3": {
+   "mean": -0.8568157136022727,
+   "max": 3.46565575
+  },
+  "S1": {
+   "mean": -0.5021641463888887,
+   "max": 3.69058325
+  }
+ },
+ "source": "analysis/structure/ccx_coldmass.json, fem_coldmass.json",
+ "cls": "computed; winding tension left after relaxation 30 MPa assumed"
+}

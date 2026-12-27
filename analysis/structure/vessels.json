@@ -1,0 +1,160 @@
+{
+ "units": "MPa, mm",
+ "design_pressures_Pa": {
+  "vacuum_vessel_external": 101300.0,
+  "helium_vessel_internal_abs": 300000.0
+ },
+ "vacuum_hand": {
+  "shell_buckling_bar": 6.470922440479604,
+  "shell_hoop_MPa": 12.472562500000002,
+  "plate_edge_MPa": 61.81010844444447,
+  "plate_mid_MPa": 30.905054222222233,
+  "bore_hoop_MPa": 15.195,
+  "axial_push_per_end_kN": 244.32336498369284
+ },
+ "helium_hand": {
+  "bore_buckling_bar": 9.896031903263395,
+  "shell_hoop_MPa": 45.599999999999966,
+  "bore_hoop_MPa": 23.99999999999998,
+  "plate_edge_MPa": 86.39999999999985,
+  "plate_mid_MPa": 43.199999999999925
+ },
+ "vacuum_ccx": [
+  {
+   "h_mm": 5.0,
+   "elements": 825,
+   "vonMises_max_MPa": 50.47403605049632,
+   "at": [
+    0.979,
+    0.8225
+   ],
+   "plate_mid_bending_MPa": 61.56365479166602,
+   "plate_deflection_mm": 1.0461509999999998,
+   "shell_hoop_midplane_MPa": [
+    -12.471913625,
+    15.193455
+   ]
+  },
+  {
+   "h_mm": 2.5,
+   "elements": 3300,
+   "vonMises_max_MPa": 70.02247306502652,
+   "at": [
+    0.978,
+    0.8212
+   ],
+   "plate_mid_bending_MPa": 61.74724596026758,
+   "plate_deflection_mm": 1.049262,
+   "shell_hoop_midplane_MPa": [
+    -12.471911046875,
+    15.1934525
+   ]
+  },
+  {
+   "h_mm": 1.25,
+   "elements": 11840,
+   "vonMises_max_MPa": 79.54838510167637,
+   "at": [
+    0.9776,
+    0.8219
+   ],
+   "plate_mid_bending_MPa": 61.80692340637548,
+   "plate_deflection_mm": 1.0505499999999999,
+   "shell_hoop_midplane_MPa": [
+    -12.471909924107143,
+    15.193451666666666
+   ]
+  }
+ ],
+ "helium_ccx_3bar": [
+  {
+   "h_mm": 5.0,
+   "elements": 984,
+   "vonMises_max_MPa": 84.72500920102459,
+   "at": [
+    0.4785,
+    0.7625
+   ],
+   "plate_mid_bending_MPa": 97.58858898888911,
+   "plate_deflection_mm": 0.9624765000000001,
+   "shell_hoop_midplane_MPa": [
+    45.595193,
+    -23.9975819375
+   ]
+  },
+  {
+   "h_mm": 2.5,
+   "elements": 3292,
+   "vonMises_max_MPa": 106.7764342568664,
+   "at": [
+    0.475,
+    0.7638
+   ],
+   "plate_mid_bending_MPa": 97.81326315266135,
+   "plate_deflection_mm": 0.9647554,
+   "shell_hoop_midplane_MPa": [
+    45.5951930625,
+    -23.9975820625
+   ]
+  },
+  {
+   "h_mm": 1.25,
+   "elements": 11540,
+   "vonMises_max_MPa": 122.42220777474638,
+   "at": [
+    0.4746,
+    0.7631
+   ],
+   "plate_mid_bending_MPa": 97.94857433579787,
+   "plate_deflection_mm": 0.9658932,
+   "shell_hoop_midplane_MPa": [
+    45.59519288125,
+    -23.99758190625
+   ]
+  }
+ ],
+ "buckling_ccx_bar": {
+  "vacuum_shell": [
+   {
+    "nth": 36,
+    "nz": 8,
+    "p": 6.885166
+   },
+   {
+    "nth": 60,
+    "nz": 14,
+    "p": 6.83233
+   },
+   {
+    "nth": 84,
+    "nz": 18,
+    "p": 6.827104
+   }
+  ],
+  "helium_bore": [
+   {
+    "nth": 24,
+    "nz": 10,
+    "p": 11.07513
+   },
+   {
+    "nth": 40,
+    "nz": 16,
+    "p": 10.96852
+   },
+   {
+    "nth": 60,
+    "nz": 24,
+    "p": 10.95455
+   }
+  ]
+ },
+ "safety": {
+  "vacuum_shell_buckling_factor": 6.38788000047345,
+  "helium_bore_buckling_factor_at_3bar": 3.2986773010877983,
+  "vacuum_yield_factor": 2.137064124968861,
+  "helium_yield_factor_300K_strength": 1.3886369400623415,
+  "helium_yield_factor_note": "leaves out 12 mm round the inside corners, which hid the worst bending in the bore tube; use proof.json for the test case, with rounded corners and end rings",
+  "note": "yield 170 MPa is annealed 316L/304L plate minimum at room temperature; at 4 K it is about twice that or more. A buckling factor of 3 is the usual minimum for real, out-of-round shells"
+ }
+}

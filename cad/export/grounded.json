@@ -1,0 +1,695 @@
+{
+ "page": {
+  "bodies": 1347,
+  "contacts": 2603,
+  "seen_as_touching_mm": 2.0,
+  "parts_the_page_never_cuts": "^(bridge|tabletop|pedestal|feet|pads)$",
+  "end_of_the_cut_in_the_page": "Math.atan2(D.model.turret_axis[1],D.model.turret_axis[0])-.22",
+  "settings": [
+   {
+    "cut": 0.0,
+    "from_deg": 0.0,
+    "to_deg": 0.0,
+    "floating": {}
+   },
+   {
+    "cut": 0.2,
+    "from_deg": 45.9,
+    "to_deg": 57.4,
+    "floating": {}
+   },
+   {
+    "cut": 0.4,
+    "from_deg": 34.5,
+    "to_deg": 57.4,
+    "floating": {}
+   },
+   {
+    "cut": 0.6,
+    "from_deg": 23.0,
+    "to_deg": 57.4,
+    "floating": {}
+   },
+   {
+    "cut": 0.8,
+    "from_deg": 11.6,
+    "to_deg": 57.4,
+    "floating": {}
+   },
+   {
+    "cut": 1.0,
+    "from_deg": 0.1,
+    "to_deg": 57.4,
+    "floating": {}
+   },
+   {
+    "cut": 1.2,
+    "from_deg": -11.4,
+    "to_deg": 57.4,
+    "floating": {}
+   },
+   {
+    "cut": 1.4,
+    "from_deg": -22.8,
+    "to_deg": 57.4,
+    "floating": {}
+   },
+   {
+    "cut": 1.6,
+    "from_deg": -34.3,
+    "to_deg": 57.4,
+    "floating": {}
+   },
+   {
+    "cut": 1.8,
+    "from_deg": -45.7,
+    "to_deg": 57.4,
+    "floating": {}
+   },
+   {
+    "cut": 1.9,
+    "from_deg": -51.5,
+    "to_deg": 57.4,
+    "floating": {}
+   },
+   {
+    "cut": 2.0,
+    "from_deg": -57.2,
+    "to_deg": 57.4,
+    "floating": {}
+   },
+   {
+    "cut": 2.2,
+    "from_deg": -68.7,
+    "to_deg": 57.4,
+    "floating": {}
+   },
+   {
+    "cut": 2.4,
+    "from_deg": -80.1,
+    "to_deg": 57.4,
+    "floating": {}
+   },
+   {
+    "cut": 2.6,
+    "from_deg": -91.6,
+    "to_deg": 57.4,
+    "floating": {}
+   },
+   {
+    "cut": 2.8,
+    "from_deg": -103.0,
+    "to_deg": 57.4,
+    "floating": {}
+   }
+  ],
+  "seconds": 127
+ },
+ "machine": {
+  "fingerprint": "69f05a234448055e4c40f5edb3d824cb",
+  "solids": 1081,
+  "touching_mm": 0.05,
+  "magnet_stands_on_its_own_feet": true,
+  "floating": [],
+  "fasteners": [
+   {
+    "id": "bolts_keeper",
+    "how_many": 16,
+    "size": "M10 x 18.8",
+    "head_bears_on": "former_main",
+    "runs_through": [
+     "former_main",
+     "keeper_p"
+    ],
+    "grip_mm": 2.6,
+    "engagement_diameters": 1.61,
+    "ok": true,
+    "why": []
+   },
+   {
+    "id": "bolts_keeper",
+    "how_many": 16,
+    "size": "M10 x 18.8",
+    "head_bears_on": "former_main",
+    "runs_through": [
+     "former_main",
+     "keeper_m"
+    ],
+    "grip_mm": 2.6,
+    "engagement_diameters": 1.61,
+    "ok": true,
+    "why": []
+   },
+   {
+    "id": "bolts_tie",
+    "how_many": 12,
+    "size": "M20 x 60",
+    "head_bears_on": "web_p",
+    "runs_through": [
+     "web_p",
+     "tie_bars"
+    ],
+    "grip_mm": 15.0,
+    "engagement_diameters": 2.25,
+    "ok": true,
+    "why": []
+   },
+   {
+    "id": "bolts_tie",
+    "how_many": 12,
+    "size": "M20 x 60",
+    "head_bears_on": "web_m",
+    "runs_through": [
+     "web_m",
+     "tie_bars"
+    ],
+    "grip_mm": 15.0,
+    "engagement_diameters": 2.25,
+    "ok": true,
+    "why": []
+   },
+   {
+    "id": "bolts_s1",
+    "how_many": 36,
+    "size": "M12 x 27.5",
+    "head_bears_on": "web_p",
+    "runs_through": [
+     "web_p",
+     "s1_bobbin_p"
+    ],
+    "grip_mm": 15.0,
+    "engagement_diameters": 1.04,
+    "ok": true,
+    "why": []
+   },
+   {
+    "id": "bolts_s1",
+    "how_many": 36,
+    "size": "M12 x 27.5",
+    "head_bears_on": "web_m",
+    "runs_through": [
+     "web_m",
+     "s1_bobbin_m"
+    ],
+    "grip_mm": 15.0,
+    "engagement_diameters": 1.04,
+    "ok": true,
+    "why": []
+   },
+   {
+    "id": "bolts_sinks",
+    "how_many": 12,
+    "size": "M8 x 59.5",
+    "head_bears_on": "q_sinks",
+    "runs_through": [
+     "q_sinks",
+     "bus_plates"
+    ],
+    "grip_mm": 50.0,
+    "engagement_diameters": 1.16,
+    "ok": true,
+    "why": []
+   },
+   {
+    "id": "bolts_turret",
+    "how_many": 12,
+    "size": "M10 x 30.3",
+    "head_bears_on": "ch_plate",
+    "runs_through": [
+     "ch_plate",
+     "ch_sleeve"
+    ],
+    "grip_mm": 18.2,
+    "engagement_diameters": 1.13,
+    "ok": true,
+    "why": []
+   },
+   {
+    "id": "bolts_neck",
+    "how_many": 12,
+    "size": "M8 x 30",
+    "head_bears_on": "neck_top",
+    "runs_through": [
+     "neck_top",
+     "neck_he"
+    ],
+    "grip_mm": 18.0,
+    "engagement_diameters": 1.5,
+    "ok": true,
+    "why": []
+   },
+   {
+    "id": "bolts_neck",
+    "how_many": 12,
+    "size": "M8 x 30",
+    "head_bears_on": "neck_top2",
+    "runs_through": [
+     "neck_top2",
+     "neck_he2"
+    ],
+    "grip_mm": 18.0,
+    "engagement_diameters": 1.5,
+    "ok": true,
+    "why": []
+   },
+   {
+    "id": "bolts_burst",
+    "how_many": 8,
+    "size": "M12 x 40",
+    "head_bears_on": "quench_pipe",
+    "runs_through": [
+     "quench_pipe",
+     "burst"
+    ],
+    "grip_mm": 20.0,
+    "engagement_diameters": 1.67,
+    "ok": true,
+    "why": []
+   },
+   {
+    "id": "bolts_burst",
+    "how_many": 8,
+    "size": "M12 x 40",
+    "head_bears_on": "quench_pipe2",
+    "runs_through": [
+     "quench_pipe2",
+     "burst2"
+    ],
+    "grip_mm": 20.0,
+    "engagement_diameters": 1.67,
+    "ok": true,
+    "why": []
+   }
+  ],
+  "fasteners_bad": 0,
+  "named_joints": [
+   {
+    "a": "bc_rings",
+    "b": "bc_rungs",
+    "kind": "let in or welded: nylon rivets; solder",
+    "gap_mm": 0.2,
+    "limit_mm": 1.0,
+    "how_many": 32
+   },
+   {
+    "a": "bus",
+    "b": "bus_plates",
+    "kind": "G-10 clips, not drawn",
+    "gap_mm": 0.2,
+    "limit_mm": 0.25,
+    "how_many": 9
+   },
+   {
+    "a": "bus_plates",
+    "b": "pswitch",
+    "kind": "clamped with four M8 screws, not drawn",
+    "gap_mm": 0.7,
+    "limit_mm": 0.75,
+    "how_many": 1
+   },
+   {
+    "a": "ch_sleeve",
+    "b": "port_collars",
+    "kind": "let in or welded: the thin tube is laser welded to the lip",
+    "gap_mm": 0.8,
+    "limit_mm": 1.0,
+    "how_many": 1
+   },
+   {
+    "a": "coil_M1m",
+    "b": "q_heaters",
+    "kind": "foil bonded to the coil, 0.05 mm of resin",
+    "gap_mm": 0.05,
+    "limit_mm": 0.06,
+    "how_many": 2
+   },
+   {
+    "a": "coil_M1p",
+    "b": "q_heaters",
+    "kind": "foil bonded to the coil, 0.05 mm of resin",
+    "gap_mm": 0.05,
+    "limit_mm": 0.06,
+    "how_many": 2
+   },
+   {
+    "a": "coil_M2m",
+    "b": "q_heaters",
+    "kind": "foil bonded to the coil, 0.05 mm of resin",
+    "gap_mm": 0.05,
+    "limit_mm": 0.06,
+    "how_many": 2
+   },
+   {
+    "a": "coil_M2p",
+    "b": "q_heaters",
+    "kind": "foil bonded to the coil, 0.05 mm of resin",
+    "gap_mm": 0.05,
+    "limit_mm": 0.06,
+    "how_many": 2
+   },
+   {
+    "a": "coil_M3m",
+    "b": "q_heaters",
+    "kind": "foil bonded to the coil, 0.05 mm of resin",
+    "gap_mm": 0.05,
+    "limit_mm": 0.06,
+    "how_many": 2
+   },
+   {
+    "a": "coil_M3p",
+    "b": "q_heaters",
+    "kind": "foil bonded to the coil, 0.05 mm of resin",
+    "gap_mm": 0.05,
+    "limit_mm": 0.06,
+    "how_many": 2
+   },
+   {
+    "a": "coil_S1m",
+    "b": "q_heaters",
+    "kind": "foil bonded to the coil, 0.05 mm of resin",
+    "gap_mm": 0.05,
+    "limit_mm": 0.06,
+    "how_many": 2
+   },
+   {
+    "a": "coil_S1p",
+    "b": "q_heaters",
+    "kind": "foil bonded to the coil, 0.05 mm of resin",
+    "gap_mm": 0.05,
+    "limit_mm": 0.06,
+    "how_many": 2
+   },
+   {
+    "a": "cover_barrel",
+    "b": "cover_front",
+    "kind": "the hood lies in the rebate of the front cover, 0.5 mm of play",
+    "gap_mm": 0.5,
+    "limit_mm": 0.55,
+    "how_many": 1
+   },
+   {
+    "a": "doublers",
+    "b": "feet",
+    "kind": "let in or welded: 10 mm fillet weld to the doubler plate",
+    "gap_mm": 0.2,
+    "limit_mm": 1.0,
+    "how_many": 4
+   },
+   {
+    "a": "former_main",
+    "b": "he_end_p",
+    "kind": "the former rests in the lip of the end plate, 0.2 mm of play",
+    "gap_mm": 0.2,
+    "limit_mm": 0.25,
+    "how_many": 1
+   },
+   {
+    "a": "grad_X",
+    "b": "grad_leads",
+    "kind": "let in or welded: brazed, cast into the end face",
+    "gap_mm": 1.0,
+    "limit_mm": 1.0,
+    "how_many": 2
+   },
+   {
+    "a": "grad_Y",
+    "b": "grad_leads",
+    "kind": "let in or welded: brazed, cast into the end face",
+    "gap_mm": 1.0,
+    "limit_mm": 1.0,
+    "how_many": 1
+   },
+   {
+    "a": "grad_Z",
+    "b": "grad_leads",
+    "kind": "let in or welded: brazed, cast into the end face",
+    "gap_mm": 0.5,
+    "limit_mm": 1.0,
+    "how_many": 1
+   },
+   {
+    "a": "grad_body",
+    "b": "grad_mounts",
+    "kind": "wedge drawn loose, tightened once the coil is in",
+    "gap_mm": 0.5,
+    "limit_mm": 0.55,
+    "how_many": 1
+   },
+   {
+    "a": "grad_body",
+    "b": "shim_trays",
+    "kind": "drawer in its slot, held by an end screw",
+    "gap_mm": 1.0,
+    "limit_mm": 1.05,
+    "how_many": 24
+   },
+   {
+    "a": "grad_mounts",
+    "b": "vac_bore",
+    "kind": "wedge drawn loose, tightened once the coil is in",
+    "gap_mm": 0.3,
+    "limit_mm": 0.35,
+    "how_many": 8
+   },
+   {
+    "a": "he_end_m",
+    "b": "mli_he",
+    "kind": "wrapped on, 0.5 mm drawn between the blanket and the steel",
+    "gap_mm": 0.5,
+    "limit_mm": 0.55,
+    "how_many": 1
+   },
+   {
+    "a": "he_end_p",
+    "b": "mli_he",
+    "kind": "wrapped on, 0.5 mm drawn between the blanket and the steel",
+    "gap_mm": 0.5,
+    "limit_mm": 0.55,
+    "how_many": 1
+   },
+   {
+    "a": "he_shell",
+    "b": "port_rings",
+    "kind": "let in or welded: one butt weld all round, on the bench",
+    "gap_mm": 0.3,
+    "limit_mm": 1.0,
+    "how_many": 3
+   },
+   {
+    "a": "joints",
+    "b": "sink_straps",
+    "kind": "soldered",
+    "gap_mm": 0.1,
+    "limit_mm": 0.15,
+    "how_many": 6
+   },
+   {
+    "a": "mli_he",
+    "b": "mli_he",
+    "kind": "blankets taped to each other at the corners",
+    "gap_mm": 0.5,
+    "limit_mm": 0.55,
+    "how_many": 3
+   },
+   {
+    "a": "mli_shield",
+    "b": "mli_shield",
+    "kind": "blankets taped to each other at the corners",
+    "gap_mm": 0.5,
+    "limit_mm": 0.55,
+    "how_many": 3
+   },
+   {
+    "a": "mli_shield",
+    "b": "shield_bore",
+    "kind": "wrapped on, 0.5 mm drawn between the blanket and the shield",
+    "gap_mm": 0.5,
+    "limit_mm": 0.55,
+    "how_many": 1
+   },
+   {
+    "a": "mli_shield",
+    "b": "shield_end_m",
+    "kind": "wrapped on, 0.5 mm drawn between the blanket and the shield",
+    "gap_mm": 0.5,
+    "limit_mm": 0.55,
+    "how_many": 1
+   },
+   {
+    "a": "mli_shield",
+    "b": "shield_end_p",
+    "kind": "wrapped on, 0.5 mm drawn between the blanket and the shield",
+    "gap_mm": 0.5,
+    "limit_mm": 0.55,
+    "how_many": 1
+   },
+   {
+    "a": "neck_he",
+    "b": "neck_vac",
+    "kind": "let in or welded: TIG weld at both ends",
+    "gap_mm": 0.5,
+    "limit_mm": 1.0,
+    "how_many": 1
+   },
+   {
+    "a": "neck_he",
+    "b": "port_collars",
+    "kind": "let in or welded: the thin tube is laser welded to the lip",
+    "gap_mm": 0.8,
+    "limit_mm": 1.0,
+    "how_many": 1
+   },
+   {
+    "a": "neck_he2",
+    "b": "port_collars",
+    "kind": "let in or welded: the thin tube is laser welded to the lip",
+    "gap_mm": 0.8,
+    "limit_mm": 1.0,
+    "how_many": 1
+   },
+   {
+    "a": "neck_sh",
+    "b": "shield_shell",
+    "kind": "let in or welded: M5 with springs; ring soldered to the neck",
+    "gap_mm": 1.0,
+    "limit_mm": 1.0,
+    "how_many": 1
+   },
+   {
+    "a": "neck_sh2",
+    "b": "shield_shell",
+    "kind": "let in or welded: M5 with springs; ring soldered to the neck",
+    "gap_mm": 1.0,
+    "limit_mm": 1.0,
+    "how_many": 1
+   },
+   {
+    "a": "q_sinks",
+    "b": "qprot",
+    "kind": "pressed on by its clamp bar, screws not drawn",
+    "gap_mm": 0.2,
+    "limit_mm": 0.25,
+    "how_many": 3
+   },
+   {
+    "a": "q_sinks",
+    "b": "sink_straps",
+    "kind": "two M6 screws per end, not drawn",
+    "gap_mm": 0.1,
+    "limit_mm": 0.15,
+    "how_many": 5
+   },
+   {
+    "a": "s0_bobbin",
+    "b": "s0_saddles",
+    "kind": "shim ground to the measured gap, M8 clamp not drawn",
+    "gap_mm": 0.064,
+    "limit_mm": 0.07,
+    "how_many": 1
+   },
+   {
+    "a": "s0_saddles",
+    "b": "tie_bars",
+    "kind": "let in or welded: M8 clamp",
+    "gap_mm": 0.2,
+    "limit_mm": 1.0,
+    "how_many": 12
+   },
+   {
+    "a": "sh_chimney",
+    "b": "shield_shell",
+    "kind": "let in or welded: M5 screws; ring soldered to the sleeve at the first-stage le",
+    "gap_mm": 1.0,
+    "limit_mm": 1.0,
+    "how_many": 1
+   },
+   {
+    "a": "shim_iron",
+    "b": "shim_trays",
+    "kind": "let in or welded: snap lid",
+    "gap_mm": 0.5,
+    "limit_mm": 1.0,
+    "how_many": 360
+   },
+   {
+    "a": "sink_straps",
+    "b": "sink_straps",
+    "kind": "strips stacked in G-10 clips, clips not drawn",
+    "gap_mm": 0.1,
+    "limit_mm": 0.15,
+    "how_many": 8
+   }
+  ],
+  "touching_pairs": [
+   "axial_stop + he_end_m",
+   "bc_caps + bc_rings",
+   "bc_rungs + bore_liner",
+   "bore_liner + bore_rings",
+   "bore_rings + bore_rings",
+   "bore_rings + vac_bore",
+   "bridge + bridge_brackets",
+   "bridge_brackets + vac_bore",
+   "burst2 + neck_top2",
+   "bus + bus",
+   "bus_plates + lead_socket",
+   "coil_M1m + coil_insul",
+   "coil_M1p + coil_insul",
+   "coil_M2m + coil_insul",
+   "coil_M2p + coil_insul",
+   "coil_M3m + coil_insul",
+   "coil_M3p + coil_insul",
+   "coil_S0 + coil_insul",
+   "coil_S0 + q_heaters",
+   "coil_S1m + coil_insul",
+   "coil_S1p + coil_insul",
+   "coil_bands + q_heaters",
+   "coil_insul + former_main",
+   "coil_insul + s0_bobbin",
+   "coil_insul + s1_bobbin_m",
+   "coil_insul + s1_bobbin_p",
+   "coldhead + recond",
+   "cover_front + cover_studs",
+   "cover_rear + cover_studs",
+   "cover_studs + vac_end_m",
+   "cover_studs + vac_end_p",
+   "doublers + vac_shell",
+   "feet + pads",
+   "former_main + web_p",
+   "grad_X + grad_leads",
+   "grad_Y + grad_leads",
+   "grad_Z + grad_leads",
+   "grad_body + grad_cool",
+   "grad_body + grad_leads",
+   "grad_body + rf_spacers",
+   "he_bore + he_end_p",
+   "he_end_m + he_lugs",
+   "he_end_p + he_lugs",
+   "he_lugs + straps",
+   "instr + neck_top",
+   "lead_socket + leads",
+   "leads + neck_top",
+   "mli_he + recond",
+   "mli_shield + shield_tie_lugs",
+   "neck_top + relief_valve",
+   "neck_top2 + relief_valve",
+   "neck_vac + vac_shell",
+   "neck_vac2 + vac_shell",
+   "pedestal + tabletop",
+   "port_collars + port_rings",
+   "quench_pipe + relief_valve",
+   "rf_shield + rf_spacers",
+   "shield_shell + shield_tie_lugs",
+   "shield_tie_lugs + shield_ties",
+   "shield_tie_lugs + vac_shell",
+   "strap_ports + strap_washers",
+   "strap_ports + vac_shell",
+   "strap_rods + strap_washers",
+   "strap_rods + straps",
+   "turret + vac_shell",
+   "vac_bore + vac_end_p",
+   "vac_end_m + vac_relief",
+   "vac_end_m + vac_valve"
+  ],
+  "seconds": 88
+ }
+}

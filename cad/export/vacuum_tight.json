@@ -1,0 +1,75 @@
+{
+ "what": "Is the vacuum vessel closed? A clash check cannot see a hole, so this one looks for them. -> export/vacuum_tight.json; exit 1 on a leak. Round every opening cut into the vessel the space is divided into 3 mm cells. Starting from the vacuum side, all cells that are not steel are filled one from the next. If the filling comes out on the air side, beside the port, there is a way for air to get in. Gaps thinner than about 3 mm are not seen: those are the weld gaps, and grounded.py names them. The long round seams are checked in the (r, z) section. The rods, nuts and the cold head are left out: nothing may depend on them to be tight, except where a cap or a flange is named below.",
+ "cell_mm": 3.0,
+ "openings": [
+  {
+   "opening": "strap port at 63 degrees, z 0.637 m",
+   "cells": 403368,
+   "wet_cells_on_the_air_side": 0
+  },
+  {
+   "opening": "strap port at 117 degrees, z 0.637 m",
+   "cells": 403368,
+   "wet_cells_on_the_air_side": 0
+  },
+  {
+   "opening": "strap port at -117 degrees, z 0.637 m",
+   "cells": 403368,
+   "wet_cells_on_the_air_side": 0
+  },
+  {
+   "opening": "strap port at -63 degrees, z 0.637 m",
+   "cells": 403368,
+   "wet_cells_on_the_air_side": 0
+  },
+  {
+   "opening": "strap port at 117 degrees, z -0.637 m",
+   "cells": 403368,
+   "wet_cells_on_the_air_side": 0
+  },
+  {
+   "opening": "strap port at 63 degrees, z -0.637 m",
+   "cells": 403368,
+   "wet_cells_on_the_air_side": 0
+  },
+  {
+   "opening": "strap port at -63 degrees, z -0.637 m",
+   "cells": 403368,
+   "wet_cells_on_the_air_side": 0
+  },
+  {
+   "opening": "strap port at -117 degrees, z -0.637 m",
+   "cells": 403368,
+   "wet_cells_on_the_air_side": 0
+  },
+  {
+   "opening": "tube at 70 degrees, z 0.100 m",
+   "cells": 285912,
+   "wet_cells_on_the_air_side": 0
+  },
+  {
+   "opening": "tube at 90 degrees, z -0.338 m",
+   "cells": 224422,
+   "wet_cells_on_the_air_side": 0
+  },
+  {
+   "opening": "tube at 110 degrees, z -0.338 m",
+   "cells": 224422,
+   "wet_cells_on_the_air_side": 0
+  },
+  {
+   "opening": "vac_end_m, x -0.403 y -0.597 m",
+   "cells": 371124,
+   "wet_cells_on_the_air_side": 0
+  },
+  {
+   "opening": "vac_end_m, x -0.720 y -0.300 m",
+   "cells": 118096,
+   "wet_cells_on_the_air_side": 0
+  }
+ ],
+ "seams_closed_in_section": true,
+ "seam_gap_ignored_mm": 0.6,
+ "leaks": 0,
+ "class_": "computed on the solids of cad/layout.py"
+}
